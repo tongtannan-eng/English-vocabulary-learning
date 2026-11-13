@@ -244,7 +244,7 @@ export function importBackup(
       writeLocal(THEME_STORAGE_KEY, p.theme)
       writeLocal(SPEECH_KEY, p.speechAccent)
       if (p.speechRate !== undefined) writeLocal(SPEECH_RATE_KEY, String(p.speechRate))
-      writeLocal(PREFS_KEY, JSON.stringify(p.review))
+      writeLocal(PREFS_KEY, JSON.stringify({ ...loadPrefs(), ...p.review }))
       writeLocal(UI_PREFERENCES_KEY, JSON.stringify(p.ui))
       if (p.shortcuts) writeLocal(SHORTCUTS_KEY, JSON.stringify(p.shortcuts))
       writes.push({

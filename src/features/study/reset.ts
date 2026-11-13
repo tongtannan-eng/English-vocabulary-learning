@@ -8,6 +8,7 @@ export function hasReviewWork(checkpoint: ReviewCheckpoint): boolean {
     checkpoint.result !== null ||
     checkpoint.session.cursor > 0 ||
     checkpoint.session.phase === 'retry' ||
+    checkpoint.session.phase === 'retry-choice' ||
     Object.keys(checkpoint.session.ratings).length > 0 ||
     Object.keys(checkpoint.firstAttempts).length > 0 ||
     checkpoint.shownAnswers.length > 0

@@ -238,7 +238,7 @@ export function SettingsPage({
                   <div className="setting-row">
                     <div>
                       <h3 id="mode-label">默认模式</h3>
-                      <p>英文看释义、中文回忆英文，或听音拼写。</p>
+                      <p>英文看释义、中文回忆英文、听音拼写，或两种方向各练一次。</p>
                     </div>
                     <Segmented<FrontSide>
                       aria-labelledby="mode-label"
@@ -247,6 +247,7 @@ export function SettingsPage({
                         { label: '英文', value: 'english' },
                         { label: '中文', value: 'chinese' },
                         { label: '听写', value: 'dictation' },
+                        { label: '混合', value: 'mixed' },
                       ]}
                       onChange={(front) => updatePrefs({ front })}
                     />
@@ -266,8 +267,28 @@ export function SettingsPage({
                       onChange={(order) => updatePrefs({ order })}
                     />
                   </div>
+                  <div className="setting-row">
+                    <div>
+                      <h3 id="retry-label">首轮不认识的词</h3>
+                      <p>首轮结束后可再复习一次；跳过时仍保留在生词本。</p>
+                    </div>
+                    <Segmented
+                      aria-labelledby="retry-label"
+                      value={prefs.retryMode ?? 'ask'}
+                      options={[
+                        { label: '每次询问', value: 'ask' },
+                        { label: '自动重练', value: 'auto' },
+                        { label: '跳过重练', value: 'skip' },
+                      ]}
+                      onChange={(retryMode) =>
+                        updatePrefs({
+                          retryMode: retryMode as NonNullable<ReviewPrefs['retryMode']>,
+                        })
+                      }
+                    />
+                  </div>
                   <Typography.Paragraph className="settings-note" type="secondary">
-                    复习习惯用于新开始的练习；继续未完成练习时保留原模式、实际顺序和输入内容。在复习页调整模式或顺序，也会更新这里的默认值。
+                    继续未完成练习时保留原模式、实际顺序和输入内容；重练选择使用首轮结束时的当前偏好。在复习页调整模式或顺序，也会更新这里的默认值。
                   </Typography.Paragraph>
                 </Card>
                 <Card title="发音" className="settings-card">

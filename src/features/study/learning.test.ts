@@ -58,6 +58,59 @@ function checkpoint(front: ReviewCheckpoint['front'] = 'english'): ReviewCheckpo
   }
 }
 
+describe('retry choice checkpoint', () => {
+  it('validates and restores an unanswered retry choice without changing word order', () => {
+    const saved = checkpoint()
+    saved.session = rateReview(saved.session, 'unknown', 'ask')
+    saved.session = rateReview(saved.session, 'unknown', 'ask')
+    expect(saved.session.phase).toBe('retry-choice')
+    expect(isCheckpoint(saved)).toBe(true)
+    expect(hydrateCheckpoint(saved, [deck])?.session).toEqual(saved.session)
+  })
+})
+
+describe('mixed review', () => {
+  it('records both directions while only scheduling after the second, and preserves an unknown result', () => {
+    const before: ReviewCheckpoint = { ...checkpoint('mixed'), flipped: true }
+    const word = before.session.sequence[0]!
+    const second: ReviewCheckpoint = {
+      ...before,
+      flipped: false,
+      mixedStep: 'chinese',
+      mixedFirstRating: 'unknown',
+      updatedAt: now + 1,
+    }
+    const state: StudyState = { decks: [deck], records: [], sessions: {} }
+    const first = applyReviewRating(state, word, 'unknown', { before, after: second }, now)!
+    expect(first.decks[0]!.words[0]!.reviewedAt).toBeUndefined()
+    expect(first.records).toHaveLength(1)
+    expect(first.records[0]).toMatchObject({ mode: 'english', rating: 'unknown' })
+    expect(isCheckpoint(second)).toBe(true)
+    expect(hydrateCheckpoint(second, first.decks)?.mixedStep).toBe('chinese')
+    const attempted: ReviewCheckpoint = {
+      ...second,
+      flipped: true,
+      firstAttempts: {
+        [attemptKey(second, word)]: { answer: 'apple', correct: true, assisted: false },
+      },
+    }
+    const after: ReviewCheckpoint = {
+      ...attempted,
+      mixedStep: 'english',
+      mixedFirstRating: undefined,
+      session: rateReview(second.session, 'unknown', 'ask'),
+      updatedAt: now + 2,
+    }
+    const final = applyReviewRating(first, word, 'known', { before: attempted, after }, now + 2)!
+    expect(final.decks[0]!.words[0]).toMatchObject({ familiarity: 'unknown', reviewStage: 0 })
+    expect(final.records.map((record) => [record.mode, record.rating])).toEqual([
+      ['english', 'unknown'],
+      ['chinese', 'known'],
+    ])
+    expect(new Set(final.records.map((record) => record.id)).size).toBe(2)
+  })
+})
+
 describe('spaced review and daily tasks', () => {
   it.each(['phrases', 'sentences'] as const)(
     'restores %s review and discards edited or deleted entries',

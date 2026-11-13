@@ -29,6 +29,8 @@ export interface ReviewCheckpoint {
   subtitle: string
   backPath: string
   front: FrontSide
+  mixedStep?: 'english' | 'chinese'
+  mixedFirstRating?: Familiarity
   order: ReviewOrder
   session: ReviewSession
   initialWords: ReviewWord[]
@@ -48,7 +50,7 @@ export interface LearningRecord {
   wordId: string
   english: string
   chinese: string
-  mode: FrontSide
+  mode: Exclude<FrontSide, 'mixed'>
   kind: 'recognition' | 'spelling'
   round: 'initial' | 'retry'
   rating?: Familiarity
@@ -125,7 +127,17 @@ export function getTodayWords(decks: readonly Deck[], day = todayISO()) {
 }
 
 export function attemptKey(checkpoint: ReviewCheckpoint, word: ReviewWord): string {
-  return JSON.stringify([checkpoint.session.phase, checkpoint.front, word.deckId, word.id])
+  return JSON.stringify([
+    checkpoint.session.phase,
+    effectiveFront(checkpoint),
+    word.deckId,
+    word.id,
+  ])
+}
+
+export function effectiveFront(checkpoint: ReviewCheckpoint): Exclude<FrontSide, 'mixed'> {
+  if (checkpoint.front !== 'mixed') return checkpoint.front
+  return checkpoint.session.phase === 'initial' ? (checkpoint.mixedStep ?? 'english') : 'english'
 }
 
 export function makeLearningRecord(
@@ -142,7 +154,7 @@ export function makeLearningRecord(
     wordId: word.id,
     english: word.english,
     chinese: word.chinese,
-    mode: checkpoint.front,
+    mode: effectiveFront(checkpoint),
     kind,
     round: checkpoint.session.phase === 'retry' ? 'retry' : 'initial',
     ...(typeof result === 'string'
@@ -274,12 +286,24 @@ export function applyReviewRating(
     ? (state.records.find((entry) => entry.id === record.id) ?? record)
     : null
   const spelling = context?.before.firstAttempts[attemptKey(context.before, item)]
+  const mixedEnglish =
+    context?.before.front === 'mixed' && effectiveFront(context.before) === 'english'
+  if (mixedEnglish && context?.before.session.phase === 'initial') {
+    let next = record ? { ...state, records: appendLearningRecord(state.records, record) } : state
+    if (context.after) next = withCheckpoint(next, context.before.key, context.after)
+    return next
+  }
+  const combinedRating =
+    context?.before.front === 'mixed' && context.before.mixedFirstRating === 'unknown'
+      ? 'unknown'
+      : rating
   const successful =
     (firstRecord?.rating ?? rating) === 'known' &&
+    combinedRating === 'known' &&
     (!context ||
-      context.before.front === 'english' ||
+      effectiveFront(context.before) === 'english' ||
       Boolean(spelling?.correct && !spelling.assisted))
-  const mistakes = rememberRating(state, item, rating, now)
+  const mistakes = rememberRating(state, item, combinedRating, now)
   let next: StudyState = {
     ...state,
     ...(mistakes.length ? { mistakes } : {}),
@@ -290,7 +314,7 @@ export function applyReviewRating(
             ...entry,
             updatedAt: now,
             words: entry.words.map((entry) =>
-              entry.id !== word.id ? entry : scheduleWord(entry, rating, successful, now),
+              entry.id !== word.id ? entry : scheduleWord(entry, combinedRating, successful, now),
             ),
           },
     ),
@@ -345,7 +369,7 @@ export function learningSummary(records: readonly LearningRecord[], day = todayI
 function object(value: unknown): value is Record<string, unknown> {
   return Boolean(value) && typeof value === 'object' && !Array.isArray(value)
 }
-const modes = new Set(['english', 'chinese', 'dictation'])
+const modes = new Set(['english', 'chinese', 'dictation', 'mixed'])
 function finite(value: unknown): value is number {
   return typeof value === 'number' && Number.isFinite(value)
 }
@@ -357,6 +381,7 @@ export function isLearningRecord(value: unknown): value is LearningRecord {
       (key) => typeof value[key] === 'string',
     ) &&
     modes.has(String(value.mode)) &&
+    value.mode !== 'mixed' &&
     (value.round === 'initial' || value.round === 'retry') &&
     finite(value.at) &&
     typeof value.day === 'string' &&
@@ -399,6 +424,15 @@ export function isCheckpoint(value: unknown): value is ReviewCheckpoint {
       String(value.path),
     ) &&
     modes.has(String(value.front)) &&
+    (value.mixedStep === undefined ||
+      value.mixedStep === 'english' ||
+      value.mixedStep === 'chinese') &&
+    (value.mixedFirstRating === undefined ||
+      value.mixedFirstRating === 'known' ||
+      value.mixedFirstRating === 'unknown') &&
+    (value.front !== 'mixed' ||
+      value.mixedStep !== 'chinese' ||
+      value.mixedFirstRating !== undefined) &&
     (value.order === 'sequential' || value.order === 'random') &&
     typeof value.flipped === 'boolean' &&
     finite(value.updatedAt) &&
@@ -413,7 +447,9 @@ export function isCheckpoint(value: unknown): value is ReviewCheckpoint {
     (value.randomSeen === undefined ||
       (Array.isArray(value.randomSeen) &&
         value.randomSeen.every((key) => typeof key === 'string'))) &&
-    (session.phase === 'initial' || session.phase === 'retry') &&
+    (session.phase === 'initial' ||
+      session.phase === 'retry-choice' ||
+      session.phase === 'retry') &&
     Array.isArray(session.sequence) &&
     session.sequence.length > 0 &&
     session.sequence.every(isReviewWord) &&

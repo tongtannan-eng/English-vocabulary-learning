@@ -76,9 +76,9 @@ export function StudyOverview({ state }: { state: StudyState }) {
               <div>
                 <Typography.Text strong>上次的「{resumable.title}」尚未完成</Typography.Text>
                 <Typography.Paragraph type="secondary">
-                  {resumable.session.phase === 'retry' ? '生词重练' : '首轮'} · 第{' '}
-                  {resumable.session.cursor + 1} / {resumable.session.sequence.length}{' '}
-                  个，已保留顺序和输入内容。
+                  {resumable.session.phase === 'retry-choice'
+                    ? '首轮已完成，等待选择是否重练。'
+                    : `${resumable.session.phase === 'retry' ? '生词重练' : '首轮'} · 第 ${resumable.session.cursor + 1} / ${resumable.session.sequence.length} 个，已保留顺序和输入内容。`}
                 </Typography.Paragraph>
               </div>
               <Button href={`#${resumable.path}`}>继续上次复习</Button>

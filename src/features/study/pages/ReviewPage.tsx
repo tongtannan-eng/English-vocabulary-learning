@@ -19,12 +19,13 @@ import { SpellingPractice } from '../components/SpellingPractice.tsx'
 import { formatDeckHeading } from '../../../shared/utils/format.ts'
 import {
   advanceRetry,
+  chooseRetry,
   createReviewSession,
   randomReviewBatch,
   rateReview,
   reviewWordKey,
 } from '../review.ts'
-import { attemptKey, hydrateCheckpoint, makeLearningRecord } from '../learning.ts'
+import { attemptKey, effectiveFront, hydrateCheckpoint, makeLearningRecord } from '../learning.ts'
 import type { LearningRecord, ReviewCheckpoint, ReviewRatingContext } from '../learning.ts'
 import { checkSpelling } from '../spelling.ts'
 import { navigate } from '../../../app/router.ts'
@@ -139,6 +140,7 @@ export function ReviewPage({
   const shortcuts = useSyncExternalStore(subscribeShortcuts, loadShortcuts, loadShortcuts)
   const { session, front, order, flipped } = checkpoint
   const done = session.phase === 'done'
+  const choosingRetry = session.phase === 'retry-choice'
   const word = session.sequence[session.cursor]
 
   useLayoutEffect(() => {
@@ -147,7 +149,7 @@ export function ReviewPage({
   useEffect(() => {
     document.title = `复习 · ${title}`
   }, [title])
-  useEffect(() => stopSpeaking, [session.cursor, session.phase, front])
+  useEffect(() => stopSpeaking, [session.cursor, session.phase, front, checkpoint.mixedStep])
 
   useEffect(() => {
     function flush(): string | void {
@@ -223,7 +225,14 @@ export function ReviewPage({
 
   function exposureKey(current = checkpoint): string {
     const currentWord = current.session.sequence[current.session.cursor]
-    return JSON.stringify([current.session.phase, currentWord?.deckId, currentWord?.id])
+    return current.front === 'mixed'
+      ? JSON.stringify([
+          current.session.phase,
+          effectiveFront(current),
+          currentWord?.deckId,
+          currentWord?.id,
+        ])
+      : JSON.stringify([current.session.phase, currentWord?.deckId, currentWord?.id])
   }
 
   function revealed(current = checkpoint): string[] {
@@ -231,7 +240,7 @@ export function ReviewPage({
   }
 
   function flip() {
-    if (done) return
+    if (done || choosingRetry) return
     update({
       ...checkpoint,
       flipped: !flipped,
@@ -248,9 +257,20 @@ export function ReviewPage({
   function rate(familiarity: Familiarity) {
     if (!word || !flipped || session.phase !== 'initial') return
     window.clearTimeout(saveTimerRef.current)
+    const firstMixed = front === 'mixed' && effectiveFront(checkpoint) === 'english'
+    const combinedRating =
+      front === 'mixed' && checkpoint.mixedFirstRating === 'unknown' ? 'unknown' : familiarity
     const next = {
       ...checkpoint,
-      session: rateReview(session, familiarity),
+      session: firstMixed
+        ? session
+        : rateReview(session, combinedRating, loadPrefs().retryMode ?? 'ask'),
+      ...(front === 'mixed'
+        ? {
+            mixedStep: firstMixed ? ('chinese' as const) : ('english' as const),
+            mixedFirstRating: firstMixed ? familiarity : undefined,
+          }
+        : {}),
       flipped: false,
       answer: '',
       result: null,
@@ -298,6 +318,7 @@ export function ReviewPage({
     update({
       ...checkpoint,
       session: { ...session, cursor: session.cursor - 1 },
+      ...(front === 'mixed' ? { mixedStep: 'english' as const, mixedFirstRating: undefined } : {}),
       flipped: false,
       answer: '',
       result: null,
@@ -305,7 +326,11 @@ export function ReviewPage({
   }
 
   function goNext() {
-    if (!word || done) return
+    if (!word || done || choosingRetry) return
+    if (front === 'mixed' && session.phase === 'initial') {
+      if (!flipped) flip()
+      return
+    }
     if (session.phase === 'retry') {
       if (!flipped) {
         flip()
@@ -336,11 +361,28 @@ export function ReviewPage({
     }
     update({
       ...checkpoint,
-      session: rateReview(session, rating),
+      session: rateReview(session, rating, loadPrefs().retryMode ?? 'ask'),
       flipped: false,
       answer: '',
       result: null,
     })
+  }
+
+  function resolveRetry(retry: boolean) {
+    if (checkpointRef.current.session.phase !== 'retry-choice') return
+    window.clearTimeout(saveTimerRef.current)
+    const next: ReviewCheckpoint = {
+      ...checkpoint,
+      session: chooseRetry(session, retry),
+      updatedAt: Date.now(),
+    }
+    const message = onCheckpoint(next.key, next.session.phase === 'done' ? null : next)
+    if (message) {
+      setError(message)
+      return
+    }
+    setError('')
+    adopt(next)
   }
 
   useEffect(() => {
@@ -370,7 +412,7 @@ export function ReviewPage({
         return
       }
       if (typing && !event.metaKey && !event.ctrlKey && !event.altKey && !event.shiftKey) return
-      if (done) return
+      if (done || choosingRetry) return
       const otherControl =
         target instanceof HTMLElement &&
         Boolean(target.closest('button, a, input, textarea, select, [contenteditable="true"]')) &&
@@ -418,13 +460,15 @@ export function ReviewPage({
     update({
       ...checkpoint,
       front: next,
+      mixedStep: undefined,
+      mixedFirstRating: undefined,
       flipped: false,
       answer: '',
       result: null,
       shownAnswers:
         front === 'english' || next === 'english' || flipped ? revealed() : checkpoint.shownAnswers,
     })
-    savePrefs({ front: next, order })
+    savePrefs({ ...loadPrefs(), front: next, order })
   }
 
   function applyReset(action: 'restart' | ReviewOrder) {
@@ -446,7 +490,7 @@ export function ReviewPage({
     }
     adopt(next)
     setError(
-      action !== 'restart' && !savePrefs({ front: next.front, order: next.order })
+      action !== 'restart' && !savePrefs({ ...loadPrefs(), front: next.front, order: next.order })
         ? '本轮顺序已切换，但默认顺序未能保存，请检查浏览器存储。'
         : '',
     )
@@ -496,8 +540,9 @@ export function ReviewPage({
       </main>
     )
 
-  const dictation = front === 'dictation'
-  const englishFront = front === 'english'
+  const activeFront = effectiveFront(checkpoint)
+  const dictation = activeFront === 'dictation'
+  const englishFront = activeFront === 'english'
   const frontText = word
     ? dictation
       ? '听发音，拼单词'
@@ -585,7 +630,9 @@ export function ReviewPage({
         <Typography.Text strong aria-live="polite">
           {done
             ? '完成'
-            : `${session.phase === 'retry' ? '重练 ' : ''}${session.cursor + 1} / ${total}`}
+            : choosingRetry
+              ? '首轮完成'
+              : `${session.phase === 'retry' ? '重练 ' : ''}${session.cursor + 1} / ${total}`}
         </Typography.Text>
       </header>
       {resumeNotice ? (
@@ -611,8 +658,14 @@ export function ReviewPage({
           onClick={() => setSettingsOpen((value) => !value)}
         >
           <span>
-            {front === 'english' ? '英文' : front === 'chinese' ? '中文' : '听写'} ·{' '}
-            {order === 'random' ? '随机' : '按顺序'}
+            {front === 'mixed'
+              ? `混合 · ${englishFront ? '英文' : '中文'}`
+              : front === 'english'
+                ? '英文'
+                : front === 'chinese'
+                  ? '中文'
+                  : '听写'}{' '}
+            · {order === 'random' ? '随机' : '按顺序'}
           </span>
           <span>{settingsOpen ? '收起设置' : '本轮设置'}</span>
         </button>
@@ -626,6 +679,7 @@ export function ReviewPage({
                 { label: '英文', value: 'english' },
                 { label: '中文', value: 'chinese' },
                 { label: '听写', value: 'dictation' },
+                { label: '混合', value: 'mixed' },
               ]}
               onChange={(value) => changeFront(value as FrontSide)}
             />
@@ -651,17 +705,19 @@ export function ReviewPage({
           </Typography.Text>
         </div>
       </div>
-      <Typography.Paragraph type="secondary" className="review-instruction">
-        {session.phase === 'retry'
-          ? '先回忆答案，再查看释义；重练不会改变生词状态。'
-          : dictation
-            ? '先播放发音，再输入听到的单词。'
-            : englishFront
-              ? '先回忆答案，再翻面选择是否认识。'
-              : '看中文输入英文，提交后对照拼写差异，再选择是否认识。'}
-      </Typography.Paragraph>
+      {!choosingRetry && !done ? (
+        <Typography.Paragraph type="secondary" className="review-instruction">
+          {session.phase === 'retry'
+            ? '先回忆答案，再查看释义；重练不会改变生词状态。'
+            : dictation
+              ? '先播放发音，再输入听到的单词。'
+              : englishFront
+                ? '先回忆答案，再翻面选择是否认识。'
+                : '看中文输入英文，提交后对照拼写差异，再选择是否认识。'}
+        </Typography.Paragraph>
+      ) : null}
       <Progress
-        percent={done ? 100 : (session.cursor / total) * 100}
+        percent={done || choosingRetry ? 100 : (session.cursor / total) * 100}
         showInfo={false}
         strokeColor="var(--primary)"
         railColor="var(--border)"
@@ -677,7 +733,24 @@ export function ReviewPage({
           description="先回忆再查看答案；这些词会保留在生词本，供之后复习。"
         />
       ) : null}
-      {done ? (
+      {choosingRetry ? (
+        <Flex vertical align="flex-start" gap={12} style={{ marginTop: 40 }}>
+          <Typography.Title level={3}>首轮复习完成</Typography.Title>
+          <Typography.Paragraph type="secondary">
+            有 {session.sequence.length}{' '}
+            个单词在首轮选择了不认识，已保留在生词本。现在再复习一遍吗？
+          </Typography.Paragraph>
+          <Flex gap={8} wrap>
+            <Button type="primary" onClick={() => resolveRetry(true)}>
+              再复习一遍
+            </Button>
+            <Button onClick={() => resolveRetry(false)}>暂不复习</Button>
+          </Flex>
+          <Typography.Text type="secondary">
+            可在「偏好与数据」设置以后自动重练或跳过。
+          </Typography.Text>
+        </Flex>
+      ) : done ? (
         <Flex vertical align="flex-start" gap={12} style={{ marginTop: 40 }}>
           <Typography.Title level={3}>本轮复习完成</Typography.Title>
           <Typography.Paragraph type="secondary">
@@ -801,7 +874,7 @@ export function ReviewPage({
           </div>
           {!englishFront ? (
             <SpellingPractice
-              key={`${reviewWordKey(word)}-${session.phase}-${front}`}
+              key={`${reviewWordKey(word)}-${session.phase}-${front}-${activeFront}`}
               english={word.english}
               revealed={flipped}
               answer={checkpoint.answer}

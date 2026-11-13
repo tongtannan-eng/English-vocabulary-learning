@@ -1,4 +1,4 @@
-export type FrontSide = 'english' | 'chinese' | 'dictation'
+export type FrontSide = 'english' | 'chinese' | 'dictation' | 'mixed'
 
 export type ReviewOrder = 'sequential' | 'random'
 
@@ -47,6 +47,7 @@ export interface Deck {
 export interface ReviewPrefs {
   front: FrontSide
   order: ReviewOrder
+  retryMode?: 'ask' | 'auto' | 'skip'
 }
 
 export interface DraftWord {

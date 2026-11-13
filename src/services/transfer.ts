@@ -250,8 +250,10 @@ function isBackupPreferences(value: unknown): value is BackupPreferences {
     (p.theme !== 'classic' && p.theme !== 'vivid') ||
     !['en-US', 'en-GB', 'en-AU'].includes(String(p.speechAccent)) ||
     !review ||
-    !['english', 'chinese', 'dictation'].includes(String(review.front)) ||
+    !['english', 'chinese', 'dictation', 'mixed'].includes(String(review.front)) ||
     !['sequential', 'random'].includes(String(review.order)) ||
+    (review.retryMode !== undefined &&
+      !['ask', 'auto', 'skip'].includes(String(review.retryMode))) ||
     (p.speechRate !== undefined && !isSpeechRate(p.speechRate)) ||
     (p.shortcuts !== undefined && !isShortcuts(p.shortcuts)) ||
     !isUiPreferences(p.ui) ||

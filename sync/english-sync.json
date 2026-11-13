@@ -2,9 +2,56 @@
   "kind": "english-daily-decks",
   "version": 5,
   "scope": "full",
-  "exportedAt": "2026-11-08T13:21:08.963Z",
-  "trash": [],
+  "exportedAt": "2026-11-13T07:40:30.311Z",
+  "trash": [
+    {
+      "id": "e3c12131-8f86-4569-9506-29146a6ffa5e",
+      "deck": {
+        "id": "333bb41f-6412-47e2-99ca-abb003ced5e6",
+        "date": "2026-11-10",
+        "title": "",
+        "words": [
+          {
+            "id": "58423ad1-db75-483f-9b03-9aa55476174d",
+            "english": "chew",
+            "chinese": "vt. 咀嚼, 嚼碎 vi. 咀嚼, 细想 n. 咀嚼, 咀嚼物"
+          }
+        ],
+        "createdAt": 1794293130072,
+        "updatedAt": 1794293130072
+      },
+      "deletedAt": 1794293142254,
+      "sessions": {}
+    }
+  ],
   "mistakes": [
+    {
+      "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+      "wordId": "f9d867fe-5148-4113-90cf-47edebba3527",
+      "deckDate": "2026-11-10",
+      "deckTitle": "",
+      "english": "chew",
+      "chinese": "vt. 咀嚼, 嚼碎 vi. 咀嚼, 细想 n. 咀嚼, 咀嚼物",
+      "lastUnknownAt": 1794361399885
+    },
+    {
+      "deckId": "fbd4cf5b-89f8-4d78-968d-d4af1ca506b4",
+      "wordId": "d8a89fa2-48f9-4839-a73f-bb921d04f167",
+      "deckDate": "2026-11-09",
+      "deckTitle": "",
+      "english": "bump",
+      "chinese": "n. 撞击, 肿块 vt. 碰撞 vi. 撞, 颠簸而行",
+      "lastUnknownAt": 1794278158764
+    },
+    {
+      "deckId": "3d95bb49-5b7a-48b7-937c-bea594f4880a",
+      "wordId": "5294cea3-4ed1-4e0e-b222-564c71c7fe2b",
+      "deckDate": "2026-11-08",
+      "deckTitle": "",
+      "english": "whip",
+      "chinese": "n. 鞭子, 抽打, 车夫, 搅拌器 vt. 鞭打, 搅拌, 煽动, 召集, 仓促制成 vi. 拍击, 急走, 抽打",
+      "lastUnknownAt": 1794209304789
+    },
     {
       "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
       "wordId": "8a82b5e1-3d24-4fb7-b20a-26ca6d18a92f",
@@ -160,10 +207,13 @@
     }
   ],
   "backupStatus": {
-    "exportedAt": "2026-11-08T13:21:08.963Z",
+    "exportedAt": "2026-11-13T07:40:30.311Z",
     "origin": "local",
     "snapshot": {
       "mistakes": {
+        "[\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\",\"f9d867fe-5148-4113-90cf-47edebba3527\",\"[\\\"chew\\\",\\\"vt. 咀嚼, 嚼碎 vi. 咀嚼, 细想 n. 咀嚼, 咀嚼物\\\"]\"]": "228:ed13e4de",
+        "[\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\",\"d8a89fa2-48f9-4839-a73f-bb921d04f167\",\"[\\\"bump\\\",\\\"n. 撞击, 肿块 vt. 碰撞 vi. 撞, 颠簸而行\\\"]\"]": "224:87c1c771",
+        "[\"3d95bb49-5b7a-48b7-937c-bea594f4880a\",\"5294cea3-4ed1-4e0e-b222-564c71c7fe2b\",\"[\\\"whip\\\",\\\"n. 鞭子, 抽打, 车夫, 搅拌器 vt. 鞭打, 搅拌, 煽动, 召集, 仓促制成 vi. 拍击, 急走, 抽打\\\"]\"]": "254:2510fb46",
         "[\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\",\"8a82b5e1-3d24-4fb7-b20a-26ca6d18a92f\",\"[\\\"clog\\\",\\\"n. 障碍, 脚坠 v. 障碍, 阻塞\\\"]\"]": "215:cc0b019",
         "[\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\",\"6674c09b-33df-4a14-9b23-7f49d8c550a4\",\"[\\\"swear\\\",\\\"vt. 发誓, 咒骂, 使宣誓 vi. 发誓, 诅咒 n. 诅咒, 誓言\\\"]\"]": "233:f246a824",
         "[\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\",\"1a05b345-325e-4afa-980d-850aaf6674b3\",\"[\\\"underestimate\\\",\\\"n. 低估 vt. 低估, 看轻\\\"]\"]": "221:f47bdc77",
@@ -219,11 +269,24 @@
         "[\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\",\"7e47bbdf-9184-4a8a-9b8d-915005999010\"]": "173:57a811e9",
         "[\"48ba1ee5-cdd4-421a-81bd-eb23d5881097\",\"e4072acf-71c5-48df-9490-0c1e6257e9da\"]": "223:71037191",
         "[\"48ba1ee5-cdd4-421a-81bd-eb23d5881097\",\"2f8430f1-286b-494e-9dce-a5eae3fa18d2\"]": "313:2eb9eda4",
-        "[\"776723d4-928b-47f1-a57a-e977ec587c9b\",\"539c8fea-386f-41ec-9d08-5914d0883c47\"]": "128:289c306d",
-        "[\"3d95bb49-5b7a-48b7-937c-bea594f4880a\",\"5294cea3-4ed1-4e0e-b222-564c71c7fe2b\"]": "151:c2ffbad",
-        "[\"3d95bb49-5b7a-48b7-937c-bea594f4880a\",\"4334cbae-5a9b-4b0d-9c50-c8b0000a1446\"]": "80:c03ee6c6"
+        "[\"776723d4-928b-47f1-a57a-e977ec587c9b\",\"539c8fea-386f-41ec-9d08-5914d0883c47\"]": "223:ed47f4d9",
+        "[\"3d95bb49-5b7a-48b7-937c-bea594f4880a\",\"5294cea3-4ed1-4e0e-b222-564c71c7fe2b\"]": "248:3a10631d",
+        "[\"3d95bb49-5b7a-48b7-937c-bea594f4880a\",\"4334cbae-5a9b-4b0d-9c50-c8b0000a1446\"]": "175:de236b50",
+        "[\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\",\"eff9a244-2e5f-4ccf-8f63-d4a8fdb1ceee\"]": "181:875d825c",
+        "[\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\",\"ee8af706-6d17-4c17-88c6-f608e6d42ce8\"]": "362:7cbafc5d",
+        "[\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\",\"ef681ab8-fc07-4ac4-a79a-51fea84d4eae\"]": "173:779acd37",
+        "[\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\",\"d8a89fa2-48f9-4839-a73f-bb921d04f167\"]": "265:2216aef0",
+        "[\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\",\"05f2bd25-ab37-4c04-ae4a-1db48b3b2f53\"]": "259:7aeefa86",
+        "[\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\",\"2d8bc3da-3142-44f8-bfae-b098aa3d22c7\"]": "186:d0f73c4b",
+        "[\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\",\"f9d867fe-5148-4113-90cf-47edebba3527\"]": "280:a12bf9f8",
+        "[\"f979f3d8-51d9-4919-95ce-6456f9db5476\",\"f1e20933-78f0-4458-92b7-93d05d820192\"]": "255:86fdc90f",
+        "[\"468d874c-b54b-442b-83fd-bbf3f5fa76be\",\"a3b875cd-7d47-40f0-927a-b56c22c18f61\"]": "201:c8b8cfcf",
+        "[\"4cf765bf-8a36-475f-aa41-31de3d30c191\",\"ab819f45-bce2-4518-b4a0-eaabdf226e65\"]": "101:165ecf1a",
+        "[\"4cf765bf-8a36-475f-aa41-31de3d30c191\",\"527289f7-0dc4-4627-b793-0e41ba846114\"]": "95:a6e18f8f"
       },
       "sentences": {
+        "3b3bbb94-1ad0-4ee7-a433-513f8285c18c": "177:f67ad6b2",
+        "3359477d-449c-453b-a9b5-ca6040386c8d": "169:c8127c72",
         "4c8ceeef-997e-41b7-a851-cbe01759f7c8": "158:94c8a5a8",
         "fd600411-0824-43f7-bdb7-a8164cc279d6": "147:2e6d0809",
         "80f9df2d-eba1-4ac4-90b7-43a1377a9f65": "158:58fb010c"
@@ -242,7 +305,12 @@
         "09f508c8-dadd-4ea6-a05a-a02f60f4687b": "278:89c0694a",
         "48ba1ee5-cdd4-421a-81bd-eb23d5881097": "122:e138afaa",
         "776723d4-928b-47f1-a57a-e977ec587c9b": "83:85a3cd4b",
-        "3d95bb49-5b7a-48b7-937c-bea594f4880a": "122:f24691f2"
+        "3d95bb49-5b7a-48b7-937c-bea594f4880a": "122:f24691f2",
+        "fbd4cf5b-89f8-4d78-968d-d4af1ca506b4": "200:1e480724",
+        "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1": "161:d21f4319",
+        "f979f3d8-51d9-4919-95ce-6456f9db5476": "83:984dda3d",
+        "468d874c-b54b-442b-83fd-bbf3f5fa76be": "83:62cfc019",
+        "4cf765bf-8a36-475f-aa41-31de3d30c191": "122:9f291ee9"
       },
       "records": [
         "[\"036e23a2-79f0-47fe-8648-5f7963b52dd1\",\"[\\\"initial\\\",\\\"english\\\",\\\"4a7f434c-3b30-48d1-861b-bc18bf685e8b\\\",\\\"c45304d9-4a70-4a7f-9e2b-548540114105\\\"]\",\"recognition\"]",
@@ -302,11 +370,14 @@
         "[\"3eafaaa1-c48a-40cc-a69e-538228aa6fcb\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"bdbc8e29-0ba9-4592-995b-9e352ca55787\\\"]\",\"recognition\"]",
         "[\"3eafaaa1-c48a-40cc-a69e-538228aa6fcb\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"f4d3ef4b-e870-425d-87fb-cad08eda0085\\\"]\",\"recognition\"]",
         "[\"3eafaaa1-c48a-40cc-a69e-538228aa6fcb\",\"[\\\"retry\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"31431b2b-9ce8-4b72-a68d-7ced79ee3278\\\"]\",\"recognition\"]",
+        "[\"50b281f5-7a4a-4ed9-bfcb-3aea0ee48cbe\",\"[\\\"initial\\\",\\\"english\\\",\\\"3d95bb49-5b7a-48b7-937c-bea594f4880a\\\",\\\"4334cbae-5a9b-4b0d-9c50-c8b0000a1446\\\"]\",\"recognition\"]",
+        "[\"50b281f5-7a4a-4ed9-bfcb-3aea0ee48cbe\",\"[\\\"initial\\\",\\\"english\\\",\\\"3d95bb49-5b7a-48b7-937c-bea594f4880a\\\",\\\"5294cea3-4ed1-4e0e-b222-564c71c7fe2b\\\"]\",\"recognition\"]",
         "[\"581d7142-7bc1-48c5-b32e-dab486c9aa7d\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"053d3338-dae4-4650-a3d9-c5cc7817a15b\\\"]\",\"recognition\"]",
         "[\"581d7142-7bc1-48c5-b32e-dab486c9aa7d\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"1a05b345-325e-4afa-980d-850aaf6674b3\\\"]\",\"recognition\"]",
         "[\"581d7142-7bc1-48c5-b32e-dab486c9aa7d\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"2cd4d9c2-ab23-464e-9b9c-de9587867bde\\\"]\",\"recognition\"]",
         "[\"581d7142-7bc1-48c5-b32e-dab486c9aa7d\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"5237b6fc-e182-48c7-81d1-bcb1cff85f82\\\"]\",\"recognition\"]",
         "[\"581d7142-7bc1-48c5-b32e-dab486c9aa7d\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"5f90d00d-52dd-4a6d-8555-4f866119f019\\\"]\",\"recognition\"]",
+        "[\"581dcccb-c903-4a11-b373-3d6081d24eae\",\"[\\\"initial\\\",\\\"english\\\",\\\"468d874c-b54b-442b-83fd-bbf3f5fa76be\\\",\\\"a3b875cd-7d47-40f0-927a-b56c22c18f61\\\"]\",\"recognition\"]",
         "[\"59d8f684-260f-4f1f-af85-ba464c2a2519\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"053d3338-dae4-4650-a3d9-c5cc7817a15b\\\"]\",\"recognition\"]",
         "[\"59d8f684-260f-4f1f-af85-ba464c2a2519\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"1a05b345-325e-4afa-980d-850aaf6674b3\\\"]\",\"recognition\"]",
         "[\"59d8f684-260f-4f1f-af85-ba464c2a2519\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"2cd4d9c2-ab23-464e-9b9c-de9587867bde\\\"]\",\"recognition\"]",
@@ -328,10 +399,16 @@
         "[\"77b37fe5-da02-4632-911d-018c6280d436\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"1a05b345-325e-4afa-980d-850aaf6674b3\\\"]\",\"recognition\"]",
         "[\"77b37fe5-da02-4632-911d-018c6280d436\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"5237b6fc-e182-48c7-81d1-bcb1cff85f82\\\"]\",\"recognition\"]",
         "[\"77b37fe5-da02-4632-911d-018c6280d436\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"5f90d00d-52dd-4a6d-8555-4f866119f019\\\"]\",\"recognition\"]",
+        "[\"7c781f84-926a-429f-855c-2f7d9c49738f\",\"[\\\"initial\\\",\\\"english\\\",\\\"468d874c-b54b-442b-83fd-bbf3f5fa76be\\\",\\\"a3b875cd-7d47-40f0-927a-b56c22c18f61\\\"]\",\"recognition\"]",
         "[\"8d7f2616-e1e9-4f90-8acb-76aeec4fd137\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"2c3f6b45-634a-4a0a-9a4d-ffc222e32d0c\\\"]\",\"recognition\"]",
         "[\"8d7f2616-e1e9-4f90-8acb-76aeec4fd137\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"4e2b5757-90f5-4c86-8fb6-844ccb6eb7ac\\\"]\",\"recognition\"]",
         "[\"8d7f2616-e1e9-4f90-8acb-76aeec4fd137\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"819e2378-a1af-4801-817d-4f2bcc246bd8\\\"]\",\"recognition\"]",
         "[\"8d7f2616-e1e9-4f90-8acb-76aeec4fd137\",\"[\\\"retry\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"2c3f6b45-634a-4a0a-9a4d-ffc222e32d0c\\\"]\",\"recognition\"]",
+        "[\"8df0a4d0-9250-4191-8375-092baa5c464b\",\"[\\\"initial\\\",\\\"english\\\",\\\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\\\",\\\"d8a89fa2-48f9-4839-a73f-bb921d04f167\\\"]\",\"recognition\"]",
+        "[\"8df0a4d0-9250-4191-8375-092baa5c464b\",\"[\\\"initial\\\",\\\"english\\\",\\\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\\\",\\\"ee8af706-6d17-4c17-88c6-f608e6d42ce8\\\"]\",\"recognition\"]",
+        "[\"8df0a4d0-9250-4191-8375-092baa5c464b\",\"[\\\"initial\\\",\\\"english\\\",\\\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\\\",\\\"ef681ab8-fc07-4ac4-a79a-51fea84d4eae\\\"]\",\"recognition\"]",
+        "[\"8df0a4d0-9250-4191-8375-092baa5c464b\",\"[\\\"initial\\\",\\\"english\\\",\\\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\\\",\\\"eff9a244-2e5f-4ccf-8f63-d4a8fdb1ceee\\\"]\",\"recognition\"]",
+        "[\"9626f9d6-03d7-4365-8864-94254b8bb6d0\",\"[\\\"initial\\\",\\\"english\\\",\\\"f979f3d8-51d9-4919-95ce-6456f9db5476\\\",\\\"f1e20933-78f0-4458-92b7-93d05d820192\\\"]\",\"recognition\"]",
         "[\"9bb0fca5-e404-4e58-b32c-e612e594f69a\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"31431b2b-9ce8-4b72-a68d-7ced79ee3278\\\"]\",\"recognition\"]",
         "[\"9bb0fca5-e404-4e58-b32c-e612e594f69a\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"44371687-c83d-4fa4-9c52-b6a134aea087\\\"]\",\"recognition\"]",
         "[\"9bb0fca5-e404-4e58-b32c-e612e594f69a\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"bdbc8e29-0ba9-4592-995b-9e352ca55787\\\"]\",\"recognition\"]",
@@ -346,6 +423,9 @@
         "[\"9fcee3a0-5b27-4039-a151-480c013095e5\",\"[\\\"initial\\\",\\\"english\\\",\\\"48ba1ee5-cdd4-421a-81bd-eb23d5881097\\\",\\\"e4072acf-71c5-48df-9490-0c1e6257e9da\\\"]\",\"recognition\"]",
         "[\"a0b28d86-e924-4fa1-884e-df7aeaf120de\",\"[\\\"initial\\\",\\\"english\\\",\\\"48ba1ee5-cdd4-421a-81bd-eb23d5881097\\\",\\\"2f8430f1-286b-494e-9dce-a5eae3fa18d2\\\"]\",\"recognition\"]",
         "[\"a0b28d86-e924-4fa1-884e-df7aeaf120de\",\"[\\\"initial\\\",\\\"english\\\",\\\"48ba1ee5-cdd4-421a-81bd-eb23d5881097\\\",\\\"e4072acf-71c5-48df-9490-0c1e6257e9da\\\"]\",\"recognition\"]",
+        "[\"a98511ca-40eb-4123-9995-b2656784d0eb\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"05f2bd25-ab37-4c04-ae4a-1db48b3b2f53\\\"]\",\"recognition\"]",
+        "[\"a98511ca-40eb-4123-9995-b2656784d0eb\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"2d8bc3da-3142-44f8-bfae-b098aa3d22c7\\\"]\",\"recognition\"]",
+        "[\"ba76eeed-ef7f-4b66-beee-fc46a25b8ad9\",\"[\\\"initial\\\",\\\"english\\\",\\\"776723d4-928b-47f1-a57a-e977ec587c9b\\\",\\\"539c8fea-386f-41ec-9d08-5914d0883c47\\\"]\",\"recognition\"]",
         "[\"c0967de7-cf0b-40a7-a2d3-90eb84be6be5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"053d3338-dae4-4650-a3d9-c5cc7817a15b\\\"]\",\"recognition\"]",
         "[\"c0967de7-cf0b-40a7-a2d3-90eb84be6be5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"1a05b345-325e-4afa-980d-850aaf6674b3\\\"]\",\"recognition\"]",
         "[\"c0967de7-cf0b-40a7-a2d3-90eb84be6be5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"2cd4d9c2-ab23-464e-9b9c-de9587867bde\\\"]\",\"recognition\"]",
@@ -371,6 +451,9 @@
         "[\"dfe521c0-a8dc-45e4-bbae-585dc5a6caf5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"5237b6fc-e182-48c7-81d1-bcb1cff85f82\\\"]\",\"recognition\"]",
         "[\"dfe521c0-a8dc-45e4-bbae-585dc5a6caf5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"5f90d00d-52dd-4a6d-8555-4f866119f019\\\"]\",\"recognition\"]",
         "[\"dfe521c0-a8dc-45e4-bbae-585dc5a6caf5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"7e47bbdf-9184-4a8a-9b8d-915005999010\\\"]\",\"recognition\"]",
+        "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"05f2bd25-ab37-4c04-ae4a-1db48b3b2f53\\\"]\",\"recognition\"]",
+        "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"2d8bc3da-3142-44f8-bfae-b098aa3d22c7\\\"]\",\"recognition\"]",
+        "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"f9d867fe-5148-4113-90cf-47edebba3527\\\"]\",\"recognition\"]",
         "[\"fb7d53c8-21ba-4921-8dfe-a9130f715bb9\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"2c3f6b45-634a-4a0a-9a4d-ffc222e32d0c\\\"]\",\"recognition\"]",
         "[\"fb7d53c8-21ba-4921-8dfe-a9130f715bb9\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"4e2b5757-90f5-4c86-8fb6-844ccb6eb7ac\\\"]\",\"recognition\"]",
         "[\"fb7d53c8-21ba-4921-8dfe-a9130f715bb9\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"6674c09b-33df-4a14-9b23-7f49d8c550a4\\\"]\",\"recognition\"]",
@@ -389,11 +472,14 @@
         "8bad7cda-39b4-44bb-958e-ae01e6b3eaa2": "1339:24e27756"
       },
       "sessions": {
+        "deck:1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1": "2418:576d5cd7",
         "deck:4a7f434c-3b30-48d1-861b-bc18bf685e8b": "1220:76e230d5",
         "deck:269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4": "4758:f78789aa"
       },
-      "trash": {},
-      "preferences": "292:f7c1420b"
+      "trash": {
+        "e3c12131-8f86-4569-9506-29146a6ffa5e": "313:7960f50a"
+      },
+      "preferences": "311:15acf817"
     }
   },
   "decks": [
@@ -409,8 +495,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583780884,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "f4d3ef4b-e870-425d-87fb-cad08eda0085",
@@ -419,8 +505,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583752983,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "bdbc8e29-0ba9-4592-995b-9e352ca55787",
@@ -429,8 +515,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583787161,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "31431b2b-9ce8-4b72-a68d-7ced79ee3278",
@@ -439,8 +525,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583784530,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "44371687-c83d-4fa4-9c52-b6a134aea087",
@@ -449,8 +535,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583771777,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-09"
         }
       ],
       "createdAt": 1793237552219,
@@ -465,15 +551,15 @@
           "id": "cf623692-23f6-43d7-90bf-ee479b3a404a",
           "english": "rope",
           "chinese": "n. 绳, 索, 粗绳, 绞索, 决窍 vt. 捆, 缚, 绑, 圈起, 以绳将...系住 vi. 拧成绳状",
+          "familiarity": "known",
+          "reviewedAt": 1793583830412,
           "collocations": [
             "there was no way down, even with a rope"
           ],
           "notes": "test",
-          "familiarity": "known",
-          "reviewedAt": 1793583830412,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "9c386ca7-c8d2-4e7d-94b6-a7db4d2e5c2d",
@@ -482,8 +568,8 @@
           "familiarity": "known",
           "reviewedAt": 1793584527925,
           "reviewStage": 1,
-          "nextReviewDate": "2026-11-03",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-03"
         },
         {
           "id": "d9abb232-00c5-42ba-955c-ebef3c11433c",
@@ -492,8 +578,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583801713,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "3319e3a9-a8e4-412c-8a95-2fc4224cd422",
@@ -502,8 +588,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583797833,
           "reviewStage": 1,
-          "nextReviewDate": "2026-11-03",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-03"
         },
         {
           "id": "5f7b1b9a-7067-41ca-961f-c2908b4ee474",
@@ -512,8 +598,8 @@
           "familiarity": "unknown",
           "reviewedAt": 1793584522023,
           "reviewStage": 0,
-          "nextReviewDate": "2026-11-03",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-03"
         },
         {
           "id": "61a6d9b6-ed21-4974-98f3-50a5dde527d9",
@@ -522,8 +608,8 @@
           "familiarity": "unknown",
           "reviewedAt": 1793584516254,
           "reviewStage": 0,
-          "nextReviewDate": "2026-11-03",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-03"
         },
         {
           "id": "a7c80b75-5ad8-4424-86fe-210d31456d89",
@@ -532,8 +618,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583820274,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "3af214d4-9ca0-46bf-8a34-d113fde69c9a",
@@ -542,8 +628,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583815862,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-09"
         }
       ],
       "createdAt": 1793175919767,
@@ -561,8 +647,8 @@
           "familiarity": "unknown",
           "reviewedAt": 1793583380223,
           "reviewStage": 0,
-          "nextReviewDate": "2026-11-03",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-03"
         },
         {
           "id": "3dccdb46-7575-4cdf-b772-f30deb44ab79",
@@ -571,8 +657,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583392012,
           "reviewStage": 1,
-          "nextReviewDate": "2026-11-03",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-03"
         },
         {
           "id": "b42cf92e-895d-4634-bfe9-18c7ff5f105c",
@@ -581,8 +667,8 @@
           "familiarity": "known",
           "reviewedAt": 1793583385343,
           "reviewStage": 1,
-          "nextReviewDate": "2026-11-03",
-          "scheduledOn": "2026-11-02"
+          "scheduledOn": "2026-11-02",
+          "nextReviewDate": "2026-11-03"
         }
       ],
       "createdAt": 1793324438413,
@@ -603,8 +689,8 @@
           "familiarity": "known",
           "reviewedAt": 1793928978584,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "7e1579f5-7cf7-4e23-a3e8-cb50e4df5153",
@@ -616,8 +702,8 @@
           "familiarity": "known",
           "reviewedAt": 1793929048578,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "e85ad8e8-7017-4bf1-bbf4-99e89b191855",
@@ -629,8 +715,8 @@
           "familiarity": "known",
           "reviewedAt": 1793928971358,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "8e032564-e4f4-4f1e-897c-09400afe0f75",
@@ -642,8 +728,8 @@
           "familiarity": "unknown",
           "reviewedAt": 1793928948304,
           "reviewStage": 0,
-          "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-07"
         }
       ],
       "createdAt": 1793588010374,
@@ -661,35 +747,35 @@
           "familiarity": "known",
           "reviewedAt": 1793945515029,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-13",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-13"
         },
         {
           "id": "819e2378-a1af-4801-817d-4f2bcc246bd8",
           "english": "brief",
           "chinese": "n. 摘要, 简报 a. 简短的, 短暂的 vt. 对...作简报, 摘要, 节录",
-          "collocations": [
-            "We had a very long meeting yesterday. However, today's meeting is brief! It will only be five minutes."
-          ],
-          "notes": "short",
           "familiarity": "known",
           "reviewedAt": 1793945507214,
           "reviewStage": 3,
+          "scheduledOn": "2026-11-06",
           "nextReviewDate": "2026-11-13",
-          "scheduledOn": "2026-11-06"
+          "collocations": [
+            "We had a very long meeting yesterday. However, today's meeting is brief! It will only be five minutes."
+          ],
+          "notes": "short"
         },
         {
           "id": "2c3f6b45-634a-4a0a-9a4d-ffc222e32d0c",
           "english": "contribute",
           "chinese": "vt. 有助于, 捐助, 投稿 vi. 出力, 捐献, 投稿",
-          "collocations": [
-            "the staff who contribute to your sports pages are doing a splendid job"
-          ],
           "familiarity": "known",
           "reviewedAt": 1793945520923,
           "reviewStage": 2,
+          "scheduledOn": "2026-11-06",
           "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-06"
+          "collocations": [
+            "the staff who contribute to your sports pages are doing a splendid job"
+          ]
         },
         {
           "id": "d1240487-4708-4f3b-bf07-27c3ed84b169",
@@ -698,22 +784,22 @@
           "familiarity": "known",
           "reviewedAt": 1793945511809,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "8a82b5e1-3d24-4fb7-b20a-26ca6d18a92f",
           "english": "clog",
           "chinese": "n. 障碍, 脚坠 v. 障碍, 阻塞",
-          "collocations": [
-            "tourists clog the roads in summer"
-          ],
-          "notes": "",
           "familiarity": "unknown",
           "reviewedAt": 1793945486982,
           "reviewStage": 0,
+          "scheduledOn": "2026-11-06",
           "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "collocations": [
+            "tourists clog the roads in summer"
+          ],
+          "notes": ""
         },
         {
           "id": "6674c09b-33df-4a14-9b23-7f49d8c550a4",
@@ -725,8 +811,8 @@
           "familiarity": "known",
           "reviewedAt": 1793945501658,
           "reviewStage": 1,
-          "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-07"
         }
       ],
       "createdAt": 1793669480037,
@@ -747,8 +833,8 @@
           "familiarity": "known",
           "reviewedAt": 1793928984558,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "fb55c4a3-6a03-48e5-9004-df5cb03c6b4f",
@@ -761,8 +847,8 @@
           "familiarity": "unknown",
           "reviewedAt": 1793929043242,
           "reviewStage": 0,
-          "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-07"
         }
       ],
       "createdAt": 1793772673402,
@@ -780,8 +866,8 @@
           "familiarity": "known",
           "reviewedAt": 1793928551383,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "5237b6fc-e182-48c7-81d1-bcb1cff85f82",
@@ -790,34 +876,34 @@
           "familiarity": "known",
           "reviewedAt": 1793928567040,
           "reviewStage": 1,
-          "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-07"
         },
         {
           "id": "1a05b345-325e-4afa-980d-850aaf6674b3",
           "english": "underestimate",
           "chinese": "n. 低估 vt. 低估, 看轻",
-          "collocations": [
-            "I underestimated the impact of moving home."
-          ],
           "familiarity": "unknown",
           "reviewedAt": 1793929078042,
           "reviewStage": 0,
+          "scheduledOn": "2026-11-06",
           "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "collocations": [
+            "I underestimated the impact of moving home."
+          ]
         },
         {
           "id": "053d3338-dae4-4650-a3d9-c5cc7817a15b",
           "english": "capacity",
           "chinese": "n. 容量, 能力, 才能, 资格",
-          "collocations": [
-            "The stadium's seating capacity"
-          ],
           "familiarity": "known",
           "reviewedAt": 1793928539216,
           "reviewStage": 1,
+          "scheduledOn": "2026-11-06",
           "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "collocations": [
+            "The stadium's seating capacity"
+          ]
         },
         {
           "id": "2cd4d9c2-ab23-464e-9b9c-de9587867bde",
@@ -826,8 +912,8 @@
           "familiarity": "known",
           "reviewedAt": 1793928558626,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09"
         },
         {
           "id": "7e47bbdf-9184-4a8a-9b8d-915005999010",
@@ -836,8 +922,8 @@
           "familiarity": "known",
           "reviewedAt": 1793928956316,
           "reviewStage": 1,
-          "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-07"
         }
       ],
       "createdAt": 1793841906828,
@@ -855,22 +941,22 @@
           "familiarity": "known",
           "reviewedAt": 1793945422807,
           "reviewStage": 1,
-          "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-07"
         },
         {
           "id": "2f8430f1-286b-494e-9dce-a5eae3fa18d2",
           "english": "pause",
           "chinese": "n. 暂停, 中止, 停顿, 间歇, 踌躇, 休止符 vi. 暂停, 中止, 停顿, 踌躇",
-          "collocations": [
-            "she dropped me outside during a brief pause in the rain"
-          ],
-          "notes": "同义词：suspend",
           "familiarity": "known",
           "reviewedAt": 1793945429462,
           "reviewStage": 1,
+          "scheduledOn": "2026-11-06",
           "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06"
+          "collocations": [
+            "she dropped me outside during a brief pause in the rain"
+          ],
+          "notes": "同义词：suspend"
         }
       ],
       "createdAt": 1793931400979,
@@ -884,11 +970,16 @@
         {
           "id": "539c8fea-386f-41ec-9d08-5914d0883c47",
           "english": "negative",
-          "chinese": "n. 否定, 否定语, 负数, 底片 a. 否定的, 消极的, 负的, 阴性的 n. 负数, 负值"
+          "chinese": "n. 否定, 否定语, 负数, 底片 a. 否定的, 消极的, 负的, 阴性的 n. 负数, 负值",
+          "familiarity": "known",
+          "reviewedAt": 1794209335511,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-09",
+          "nextReviewDate": "2026-11-10"
         }
       ],
       "createdAt": 1794017676077,
-      "updatedAt": 1794017676077
+      "updatedAt": 1794209335511
     },
     {
       "id": "3d95bb49-5b7a-48b7-937c-bea594f4880a",
@@ -899,19 +990,202 @@
           "id": "5294cea3-4ed1-4e0e-b222-564c71c7fe2b",
           "english": "whip",
           "chinese": "n. 鞭子, 抽打, 车夫, 搅拌器 vt. 鞭打, 搅拌, 煽动, 召集, 仓促制成 vi. 拍击, 急走, 抽打",
-          "notes": "动词：flog"
+          "notes": "动词：flog",
+          "familiarity": "unknown",
+          "reviewedAt": 1794209304789,
+          "reviewStage": 0,
+          "scheduledOn": "2026-11-09",
+          "nextReviewDate": "2026-11-10"
         },
         {
           "id": "4334cbae-5a9b-4b0d-9c50-c8b0000a1446",
           "english": "frog",
-          "chinese": "n. 青蛙"
+          "chinese": "n. 青蛙",
+          "familiarity": "known",
+          "reviewedAt": 1794209316918,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-09",
+          "nextReviewDate": "2026-11-10"
         }
       ],
       "createdAt": 1794100909356,
-      "updatedAt": 1794101050170
+      "updatedAt": 1794209316918
+    },
+    {
+      "id": "fbd4cf5b-89f8-4d78-968d-d4af1ca506b4",
+      "date": "2026-11-09",
+      "title": "",
+      "words": [
+        {
+          "id": "eff9a244-2e5f-4ccf-8f63-d4a8fdb1ceee",
+          "english": "keychain",
+          "chinese": "钥匙链、钥匙扣",
+          "familiarity": "known",
+          "reviewedAt": 1794278175966,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-10",
+          "nextReviewDate": "2026-11-11"
+        },
+        {
+          "id": "ee8af706-6d17-4c17-88c6-f608e6d42ce8",
+          "english": "vanish",
+          "chinese": "vi. 消失, 不见, 成为零",
+          "notes": "vanish 语气更强，强调完全、突然且常带有神秘色彩地消失，不留任何蛛丝马迹；disappear 则是普通用词，语气较平和，强调从视线或脑海中消失，可能是暂时的、突然的或永久的。例如“He vanished without trace”突出神秘感，而“The little dog disappeared”只是陈述小狗不见了。",
+          "familiarity": "known",
+          "reviewedAt": 1794278171790,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-10",
+          "nextReviewDate": "2026-11-11"
+        },
+        {
+          "id": "ef681ab8-fc07-4ac4-a79a-51fea84d4eae",
+          "english": "ton",
+          "chinese": "n. 吨",
+          "familiarity": "known",
+          "reviewedAt": 1794278165542,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-10",
+          "nextReviewDate": "2026-11-11"
+        },
+        {
+          "id": "d8a89fa2-48f9-4839-a73f-bb921d04f167",
+          "english": "bump",
+          "chinese": "n. 撞击, 肿块 vt. 碰撞 vi. 撞, 颠簸而行",
+          "collocations": [
+            "she had to bump the wheelchair down the steps"
+          ],
+          "familiarity": "unknown",
+          "reviewedAt": 1794278158764,
+          "reviewStage": 0,
+          "scheduledOn": "2026-11-10",
+          "nextReviewDate": "2026-11-11"
+        }
+      ],
+      "createdAt": 1794209481630,
+      "updatedAt": 1794278175966
+    },
+    {
+      "id": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+      "date": "2026-11-10",
+      "title": "",
+      "words": [
+        {
+          "id": "05f2bd25-ab37-4c04-ae4a-1db48b3b2f53",
+          "english": "insult",
+          "chinese": "n. 侮辱, 无礼, 损害 vt. 损害, 侮辱, 攻击",
+          "familiarity": "known",
+          "reviewedAt": 1794361292054,
+          "reviewStage": 2,
+          "scheduledOn": "2026-11-11",
+          "nextReviewDate": "2026-11-14",
+          "collocations": [
+            "the present offer is an absolute insult"
+          ]
+        },
+        {
+          "id": "2d8bc3da-3142-44f8-bfae-b098aa3d22c7",
+          "english": "fireworks",
+          "chinese": "n. 烟火, 激烈争论",
+          "familiarity": "known",
+          "reviewedAt": 1794361285561,
+          "reviewStage": 2,
+          "scheduledOn": "2026-11-11",
+          "nextReviewDate": "2026-11-14"
+        },
+        {
+          "id": "f9d867fe-5148-4113-90cf-47edebba3527",
+          "english": "chew",
+          "chinese": "vt. 咀嚼, 嚼碎 vi. 咀嚼, 细想 n. 咀嚼, 咀嚼物",
+          "collocations": [
+            "the dog was enjoying a quiet chew of his bone"
+          ],
+          "notes": "",
+          "familiarity": "unknown",
+          "reviewedAt": 1794361399885,
+          "reviewStage": 0,
+          "scheduledOn": "2026-11-11",
+          "nextReviewDate": "2026-11-12"
+        }
+      ],
+      "createdAt": 1794278387666,
+      "updatedAt": 1794361399885
+    },
+    {
+      "id": "f979f3d8-51d9-4919-95ce-6456f9db5476",
+      "date": "2026-11-11",
+      "title": "",
+      "words": [
+        {
+          "id": "f1e20933-78f0-4458-92b7-93d05d820192",
+          "english": "gum",
+          "chinese": "n. 树胶, 橡皮, 橡皮糖, 牙床, 老天 vt. 涂以树胶, 用胶粘, 使有粘性 vi. 分泌树胶, 发粘",
+          "collocations": [
+            "chewing gum"
+          ],
+          "familiarity": "known",
+          "reviewedAt": 1794453927818,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-12",
+          "nextReviewDate": "2026-11-13"
+        }
+      ],
+      "createdAt": 1794361710725,
+      "updatedAt": 1794453927818
+    },
+    {
+      "id": "468d874c-b54b-442b-83fd-bbf3f5fa76be",
+      "date": "2026-11-12",
+      "title": "",
+      "words": [
+        {
+          "id": "a3b875cd-7d47-40f0-927a-b56c22c18f61",
+          "english": "multiple",
+          "chinese": "n. 倍数, 并联 a. 多样的, 许多的, 多功能的",
+          "familiarity": "known",
+          "reviewedAt": 1794554114982,
+          "reviewStage": 2,
+          "scheduledOn": "2026-11-13",
+          "nextReviewDate": "2026-11-16"
+        }
+      ],
+      "createdAt": 1794452028613,
+      "updatedAt": 1794554114982
+    },
+    {
+      "id": "4cf765bf-8a36-475f-aa41-31de3d30c191",
+      "date": "2026-11-13",
+      "title": "",
+      "words": [
+        {
+          "id": "ab819f45-bce2-4518-b4a0-eaabdf226e65",
+          "english": "guilty",
+          "chinese": "a. 犯罪的, 有过失的, 自觉有错的, 心虚的"
+        },
+        {
+          "id": "527289f7-0dc4-4627-b793-0e41ba846114",
+          "english": "criticize",
+          "chinese": "v. 批评, 吹毛求疵, 非难"
+        }
+      ],
+      "createdAt": 1794555119189,
+      "updatedAt": 1794555409521
     }
   ],
   "sentences": [
+    {
+      "id": "3b3bbb94-1ad0-4ee7-a433-513f8285c18c",
+      "english": "Don't worry, it's nothing serious.\nDon't worry it's not a big deal",
+      "chinese": "别担心，这没什么大不了的。",
+      "createdAt": 1794449787686,
+      "updatedAt": 1794449787686
+    },
+    {
+      "id": "3359477d-449c-453b-a9b5-ca6040386c8d",
+      "english": "I saw you using my headphones, but they're broken now!",
+      "chinese": "我看见你在用我的耳机，现在耳机坏了！",
+      "createdAt": 1794211537372,
+      "updatedAt": 1794211537372
+    },
     {
       "id": "4c8ceeef-997e-41b7-a851-cbe01759f7c8",
       "english": "I am an adult so I can do anything I want",
@@ -2896,9 +3170,338 @@
       "rating": "known",
       "at": 1793945520923,
       "day": "2026-11-06"
+    },
+    {
+      "id": "[\"50b281f5-7a4a-4ed9-bfcb-3aea0ee48cbe\",\"[\\\"initial\\\",\\\"english\\\",\\\"3d95bb49-5b7a-48b7-937c-bea594f4880a\\\",\\\"5294cea3-4ed1-4e0e-b222-564c71c7fe2b\\\"]\",\"recognition\"]",
+      "sessionId": "50b281f5-7a4a-4ed9-bfcb-3aea0ee48cbe",
+      "deckId": "3d95bb49-5b7a-48b7-937c-bea594f4880a",
+      "wordId": "5294cea3-4ed1-4e0e-b222-564c71c7fe2b",
+      "english": "whip",
+      "chinese": "n. 鞭子, 抽打, 车夫, 搅拌器 vt. 鞭打, 搅拌, 煽动, 召集, 仓促制成 vi. 拍击, 急走, 抽打",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1794209304789,
+      "day": "2026-11-09"
+    },
+    {
+      "id": "[\"50b281f5-7a4a-4ed9-bfcb-3aea0ee48cbe\",\"[\\\"initial\\\",\\\"english\\\",\\\"3d95bb49-5b7a-48b7-937c-bea594f4880a\\\",\\\"4334cbae-5a9b-4b0d-9c50-c8b0000a1446\\\"]\",\"recognition\"]",
+      "sessionId": "50b281f5-7a4a-4ed9-bfcb-3aea0ee48cbe",
+      "deckId": "3d95bb49-5b7a-48b7-937c-bea594f4880a",
+      "wordId": "4334cbae-5a9b-4b0d-9c50-c8b0000a1446",
+      "english": "frog",
+      "chinese": "n. 青蛙",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794209316918,
+      "day": "2026-11-09"
+    },
+    {
+      "id": "[\"ba76eeed-ef7f-4b66-beee-fc46a25b8ad9\",\"[\\\"initial\\\",\\\"english\\\",\\\"776723d4-928b-47f1-a57a-e977ec587c9b\\\",\\\"539c8fea-386f-41ec-9d08-5914d0883c47\\\"]\",\"recognition\"]",
+      "sessionId": "ba76eeed-ef7f-4b66-beee-fc46a25b8ad9",
+      "deckId": "776723d4-928b-47f1-a57a-e977ec587c9b",
+      "wordId": "539c8fea-386f-41ec-9d08-5914d0883c47",
+      "english": "negative",
+      "chinese": "n. 否定, 否定语, 负数, 底片 a. 否定的, 消极的, 负的, 阴性的 n. 负数, 负值",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794209335511,
+      "day": "2026-11-09"
+    },
+    {
+      "id": "[\"8df0a4d0-9250-4191-8375-092baa5c464b\",\"[\\\"initial\\\",\\\"english\\\",\\\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\\\",\\\"d8a89fa2-48f9-4839-a73f-bb921d04f167\\\"]\",\"recognition\"]",
+      "sessionId": "8df0a4d0-9250-4191-8375-092baa5c464b",
+      "deckId": "fbd4cf5b-89f8-4d78-968d-d4af1ca506b4",
+      "wordId": "d8a89fa2-48f9-4839-a73f-bb921d04f167",
+      "english": "bump",
+      "chinese": "n. 撞击, 肿块 vt. 碰撞 vi. 撞, 颠簸而行",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1794278158764,
+      "day": "2026-11-10"
+    },
+    {
+      "id": "[\"8df0a4d0-9250-4191-8375-092baa5c464b\",\"[\\\"initial\\\",\\\"english\\\",\\\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\\\",\\\"ef681ab8-fc07-4ac4-a79a-51fea84d4eae\\\"]\",\"recognition\"]",
+      "sessionId": "8df0a4d0-9250-4191-8375-092baa5c464b",
+      "deckId": "fbd4cf5b-89f8-4d78-968d-d4af1ca506b4",
+      "wordId": "ef681ab8-fc07-4ac4-a79a-51fea84d4eae",
+      "english": "ton",
+      "chinese": "n. 吨",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794278165542,
+      "day": "2026-11-10"
+    },
+    {
+      "id": "[\"8df0a4d0-9250-4191-8375-092baa5c464b\",\"[\\\"initial\\\",\\\"english\\\",\\\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\\\",\\\"ee8af706-6d17-4c17-88c6-f608e6d42ce8\\\"]\",\"recognition\"]",
+      "sessionId": "8df0a4d0-9250-4191-8375-092baa5c464b",
+      "deckId": "fbd4cf5b-89f8-4d78-968d-d4af1ca506b4",
+      "wordId": "ee8af706-6d17-4c17-88c6-f608e6d42ce8",
+      "english": "vanish",
+      "chinese": "vi. 消失, 不见, 成为零",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794278171790,
+      "day": "2026-11-10"
+    },
+    {
+      "id": "[\"8df0a4d0-9250-4191-8375-092baa5c464b\",\"[\\\"initial\\\",\\\"english\\\",\\\"fbd4cf5b-89f8-4d78-968d-d4af1ca506b4\\\",\\\"eff9a244-2e5f-4ccf-8f63-d4a8fdb1ceee\\\"]\",\"recognition\"]",
+      "sessionId": "8df0a4d0-9250-4191-8375-092baa5c464b",
+      "deckId": "fbd4cf5b-89f8-4d78-968d-d4af1ca506b4",
+      "wordId": "eff9a244-2e5f-4ccf-8f63-d4a8fdb1ceee",
+      "english": "keychain",
+      "chinese": "钥匙链、钥匙扣",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794278175966,
+      "day": "2026-11-10"
+    },
+    {
+      "id": "[\"a98511ca-40eb-4123-9995-b2656784d0eb\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"05f2bd25-ab37-4c04-ae4a-1db48b3b2f53\\\"]\",\"recognition\"]",
+      "sessionId": "a98511ca-40eb-4123-9995-b2656784d0eb",
+      "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+      "wordId": "05f2bd25-ab37-4c04-ae4a-1db48b3b2f53",
+      "english": "insult",
+      "chinese": "n. 侮辱, 无礼, 损害 vt. 损害, 侮辱, 攻击",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794292467538,
+      "day": "2026-11-10"
+    },
+    {
+      "id": "[\"a98511ca-40eb-4123-9995-b2656784d0eb\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"2d8bc3da-3142-44f8-bfae-b098aa3d22c7\\\"]\",\"recognition\"]",
+      "sessionId": "a98511ca-40eb-4123-9995-b2656784d0eb",
+      "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+      "wordId": "2d8bc3da-3142-44f8-bfae-b098aa3d22c7",
+      "english": "fireworks",
+      "chinese": "n. 烟火, 激烈争论",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794292474190,
+      "day": "2026-11-10"
+    },
+    {
+      "id": "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"2d8bc3da-3142-44f8-bfae-b098aa3d22c7\\\"]\",\"recognition\"]",
+      "sessionId": "e5fe6faa-7f94-4557-9f96-7adb08ff35d4",
+      "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+      "wordId": "2d8bc3da-3142-44f8-bfae-b098aa3d22c7",
+      "english": "fireworks",
+      "chinese": "n. 烟火, 激烈争论",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794361285561,
+      "day": "2026-11-11"
+    },
+    {
+      "id": "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"05f2bd25-ab37-4c04-ae4a-1db48b3b2f53\\\"]\",\"recognition\"]",
+      "sessionId": "e5fe6faa-7f94-4557-9f96-7adb08ff35d4",
+      "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+      "wordId": "05f2bd25-ab37-4c04-ae4a-1db48b3b2f53",
+      "english": "insult",
+      "chinese": "n. 侮辱, 无礼, 损害 vt. 损害, 侮辱, 攻击",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794361292054,
+      "day": "2026-11-11"
+    },
+    {
+      "id": "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"f9d867fe-5148-4113-90cf-47edebba3527\\\"]\",\"recognition\"]",
+      "sessionId": "e5fe6faa-7f94-4557-9f96-7adb08ff35d4",
+      "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+      "wordId": "f9d867fe-5148-4113-90cf-47edebba3527",
+      "english": "chew",
+      "chinese": "vt. 咀嚼, 嚼碎 vi. 咀嚼, 细想 n. 咀嚼, 咀嚼物",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1794361399885,
+      "day": "2026-11-11"
+    },
+    {
+      "id": "[\"9626f9d6-03d7-4365-8864-94254b8bb6d0\",\"[\\\"initial\\\",\\\"english\\\",\\\"f979f3d8-51d9-4919-95ce-6456f9db5476\\\",\\\"f1e20933-78f0-4458-92b7-93d05d820192\\\"]\",\"recognition\"]",
+      "sessionId": "9626f9d6-03d7-4365-8864-94254b8bb6d0",
+      "deckId": "f979f3d8-51d9-4919-95ce-6456f9db5476",
+      "wordId": "f1e20933-78f0-4458-92b7-93d05d820192",
+      "english": "gum",
+      "chinese": "n. 树胶, 橡皮, 橡皮糖, 牙床, 老天 vt. 涂以树胶, 用胶粘, 使有粘性 vi. 分泌树胶, 发粘",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794453927818,
+      "day": "2026-11-12"
+    },
+    {
+      "id": "[\"581dcccb-c903-4a11-b373-3d6081d24eae\",\"[\\\"initial\\\",\\\"english\\\",\\\"468d874c-b54b-442b-83fd-bbf3f5fa76be\\\",\\\"a3b875cd-7d47-40f0-927a-b56c22c18f61\\\"]\",\"recognition\"]",
+      "sessionId": "581dcccb-c903-4a11-b373-3d6081d24eae",
+      "deckId": "468d874c-b54b-442b-83fd-bbf3f5fa76be",
+      "wordId": "a3b875cd-7d47-40f0-927a-b56c22c18f61",
+      "english": "multiple",
+      "chinese": "n. 倍数, 并联 a. 多样的, 许多的, 多功能的",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794453940189,
+      "day": "2026-11-12"
+    },
+    {
+      "id": "[\"7c781f84-926a-429f-855c-2f7d9c49738f\",\"[\\\"initial\\\",\\\"english\\\",\\\"468d874c-b54b-442b-83fd-bbf3f5fa76be\\\",\\\"a3b875cd-7d47-40f0-927a-b56c22c18f61\\\"]\",\"recognition\"]",
+      "sessionId": "7c781f84-926a-429f-855c-2f7d9c49738f",
+      "deckId": "468d874c-b54b-442b-83fd-bbf3f5fa76be",
+      "wordId": "a3b875cd-7d47-40f0-927a-b56c22c18f61",
+      "english": "multiple",
+      "chinese": "n. 倍数, 并联 a. 多样的, 许多的, 多功能的",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1794554114982,
+      "day": "2026-11-13"
     }
   ],
   "sessions": {
+    "deck:1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1": {
+      "id": "0054083d-4f19-4309-ad0d-3cc757fcc9ea",
+      "key": "deck:1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+      "path": "/review/1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+      "title": "11月10日",
+      "subtitle": "2026年11月10日 星期二",
+      "backPath": "/",
+      "front": "english",
+      "order": "random",
+      "session": {
+        "phase": "initial",
+        "sequence": [
+          {
+            "id": "2d8bc3da-3142-44f8-bfae-b098aa3d22c7",
+            "english": "fireworks",
+            "chinese": "n. 烟火, 激烈争论",
+            "familiarity": "known",
+            "reviewedAt": 1794361285561,
+            "reviewStage": 2,
+            "scheduledOn": "2026-11-11",
+            "nextReviewDate": "2026-11-14",
+            "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+            "deckDate": "2026-11-10",
+            "deckTitle": ""
+          },
+          {
+            "id": "05f2bd25-ab37-4c04-ae4a-1db48b3b2f53",
+            "english": "insult",
+            "chinese": "n. 侮辱, 无礼, 损害 vt. 损害, 侮辱, 攻击",
+            "familiarity": "known",
+            "reviewedAt": 1794361292054,
+            "reviewStage": 2,
+            "scheduledOn": "2026-11-11",
+            "nextReviewDate": "2026-11-14",
+            "collocations": [
+              "the present offer is an absolute insult"
+            ],
+            "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+            "deckDate": "2026-11-10",
+            "deckTitle": ""
+          },
+          {
+            "id": "f9d867fe-5148-4113-90cf-47edebba3527",
+            "english": "chew",
+            "chinese": "vt. 咀嚼, 嚼碎 vi. 咀嚼, 细想 n. 咀嚼, 咀嚼物",
+            "collocations": [
+              "the dog was enjoying a quiet chew of his bone"
+            ],
+            "notes": "",
+            "familiarity": "unknown",
+            "reviewedAt": 1794361399885,
+            "reviewStage": 0,
+            "scheduledOn": "2026-11-11",
+            "nextReviewDate": "2026-11-12",
+            "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+            "deckDate": "2026-11-10",
+            "deckTitle": ""
+          }
+        ],
+        "cursor": 0,
+        "ratings": {},
+        "initialCount": 3,
+        "retryCount": 0
+      },
+      "initialWords": [
+        {
+          "id": "05f2bd25-ab37-4c04-ae4a-1db48b3b2f53",
+          "english": "insult",
+          "chinese": "n. 侮辱, 无礼, 损害 vt. 损害, 侮辱, 攻击",
+          "familiarity": "known",
+          "reviewedAt": 1794361292054,
+          "reviewStage": 2,
+          "scheduledOn": "2026-11-11",
+          "nextReviewDate": "2026-11-14",
+          "collocations": [
+            "the present offer is an absolute insult"
+          ],
+          "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+          "deckDate": "2026-11-10",
+          "deckTitle": ""
+        },
+        {
+          "id": "2d8bc3da-3142-44f8-bfae-b098aa3d22c7",
+          "english": "fireworks",
+          "chinese": "n. 烟火, 激烈争论",
+          "familiarity": "known",
+          "reviewedAt": 1794361285561,
+          "reviewStage": 2,
+          "scheduledOn": "2026-11-11",
+          "nextReviewDate": "2026-11-14",
+          "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+          "deckDate": "2026-11-10",
+          "deckTitle": ""
+        },
+        {
+          "id": "f9d867fe-5148-4113-90cf-47edebba3527",
+          "english": "chew",
+          "chinese": "vt. 咀嚼, 嚼碎 vi. 咀嚼, 细想 n. 咀嚼, 咀嚼物",
+          "collocations": [
+            "the dog was enjoying a quiet chew of his bone"
+          ],
+          "notes": "",
+          "familiarity": "unknown",
+          "reviewedAt": 1794361399885,
+          "reviewStage": 0,
+          "scheduledOn": "2026-11-11",
+          "nextReviewDate": "2026-11-12",
+          "deckId": "1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1",
+          "deckDate": "2026-11-10",
+          "deckTitle": ""
+        }
+      ],
+      "flipped": false,
+      "answer": "",
+      "result": null,
+      "firstAttempts": {},
+      "shownAnswers": [],
+      "updatedAt": 1794361409198
+    },
     "deck:4a7f434c-3b30-48d1-861b-bc18bf685e8b": {
       "id": "036e23a2-79f0-47fe-8648-5f7963b52dd1",
       "key": "deck:4a7f434c-3b30-48d1-861b-bc18bf685e8b",
@@ -2921,8 +3524,8 @@
             "familiarity": "known",
             "reviewedAt": 1793928984558,
             "reviewStage": 2,
-            "nextReviewDate": "2026-11-09",
             "scheduledOn": "2026-11-06",
+            "nextReviewDate": "2026-11-09",
             "deckId": "4a7f434c-3b30-48d1-861b-bc18bf685e8b",
             "deckDate": "2026-11-04",
             "deckTitle": ""
@@ -2944,8 +3547,8 @@
           "familiarity": "known",
           "reviewedAt": 1793928984558,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
           "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09",
           "deckId": "4a7f434c-3b30-48d1-861b-bc18bf685e8b",
           "deckDate": "2026-11-04",
           "deckTitle": ""
@@ -2976,15 +3579,15 @@
             "id": "8a82b5e1-3d24-4fb7-b20a-26ca6d18a92f",
             "english": "clog",
             "chinese": "n. 障碍, 脚坠 v. 障碍, 阻塞",
+            "familiarity": "unknown",
+            "reviewedAt": 1793945486982,
+            "reviewStage": 0,
+            "scheduledOn": "2026-11-06",
+            "nextReviewDate": "2026-11-07",
             "collocations": [
               "tourists clog the roads in summer"
             ],
             "notes": "",
-            "familiarity": "unknown",
-            "reviewedAt": 1793945486982,
-            "reviewStage": 0,
-            "nextReviewDate": "2026-11-07",
-            "scheduledOn": "2026-11-06",
             "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
             "deckDate": "2026-11-03",
             "deckTitle": ""
@@ -2999,8 +3602,8 @@
             "familiarity": "known",
             "reviewedAt": 1793945501658,
             "reviewStage": 1,
-            "nextReviewDate": "2026-11-07",
             "scheduledOn": "2026-11-06",
+            "nextReviewDate": "2026-11-07",
             "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
             "deckDate": "2026-11-03",
             "deckTitle": ""
@@ -3009,15 +3612,15 @@
             "id": "819e2378-a1af-4801-817d-4f2bcc246bd8",
             "english": "brief",
             "chinese": "n. 摘要, 简报 a. 简短的, 短暂的 vt. 对...作简报, 摘要, 节录",
+            "familiarity": "known",
+            "reviewedAt": 1793945507214,
+            "reviewStage": 3,
+            "scheduledOn": "2026-11-06",
+            "nextReviewDate": "2026-11-13",
             "collocations": [
               "We had a very long meeting yesterday. However, today's meeting is brief! It will only be five minutes."
             ],
             "notes": "short",
-            "familiarity": "known",
-            "reviewedAt": 1793945507214,
-            "reviewStage": 3,
-            "nextReviewDate": "2026-11-13",
-            "scheduledOn": "2026-11-06",
             "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
             "deckDate": "2026-11-03",
             "deckTitle": ""
@@ -3029,8 +3632,8 @@
             "familiarity": "known",
             "reviewedAt": 1793945511809,
             "reviewStage": 2,
-            "nextReviewDate": "2026-11-09",
             "scheduledOn": "2026-11-06",
+            "nextReviewDate": "2026-11-09",
             "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
             "deckDate": "2026-11-03",
             "deckTitle": ""
@@ -3042,8 +3645,8 @@
             "familiarity": "known",
             "reviewedAt": 1793945515029,
             "reviewStage": 3,
-            "nextReviewDate": "2026-11-13",
             "scheduledOn": "2026-11-06",
+            "nextReviewDate": "2026-11-13",
             "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
             "deckDate": "2026-11-03",
             "deckTitle": ""
@@ -3052,14 +3655,14 @@
             "id": "2c3f6b45-634a-4a0a-9a4d-ffc222e32d0c",
             "english": "contribute",
             "chinese": "vt. 有助于, 捐助, 投稿 vi. 出力, 捐献, 投稿",
-            "collocations": [
-              "the staff who contribute to your sports pages are doing a splendid job"
-            ],
             "familiarity": "known",
             "reviewedAt": 1793945520923,
             "reviewStage": 2,
-            "nextReviewDate": "2026-11-09",
             "scheduledOn": "2026-11-06",
+            "nextReviewDate": "2026-11-09",
+            "collocations": [
+              "the staff who contribute to your sports pages are doing a splendid job"
+            ],
             "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
             "deckDate": "2026-11-03",
             "deckTitle": ""
@@ -3078,8 +3681,8 @@
           "familiarity": "known",
           "reviewedAt": 1793945515029,
           "reviewStage": 3,
-          "nextReviewDate": "2026-11-13",
           "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-13",
           "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
           "deckDate": "2026-11-03",
           "deckTitle": ""
@@ -3088,15 +3691,15 @@
           "id": "819e2378-a1af-4801-817d-4f2bcc246bd8",
           "english": "brief",
           "chinese": "n. 摘要, 简报 a. 简短的, 短暂的 vt. 对...作简报, 摘要, 节录",
+          "familiarity": "known",
+          "reviewedAt": 1793945507214,
+          "reviewStage": 3,
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-13",
           "collocations": [
             "We had a very long meeting yesterday. However, today's meeting is brief! It will only be five minutes."
           ],
           "notes": "short",
-          "familiarity": "known",
-          "reviewedAt": 1793945507214,
-          "reviewStage": 3,
-          "nextReviewDate": "2026-11-13",
-          "scheduledOn": "2026-11-06",
           "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
           "deckDate": "2026-11-03",
           "deckTitle": ""
@@ -3105,14 +3708,14 @@
           "id": "2c3f6b45-634a-4a0a-9a4d-ffc222e32d0c",
           "english": "contribute",
           "chinese": "vt. 有助于, 捐助, 投稿 vi. 出力, 捐献, 投稿",
-          "collocations": [
-            "the staff who contribute to your sports pages are doing a splendid job"
-          ],
           "familiarity": "known",
           "reviewedAt": 1793945520923,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
           "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09",
+          "collocations": [
+            "the staff who contribute to your sports pages are doing a splendid job"
+          ],
           "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
           "deckDate": "2026-11-03",
           "deckTitle": ""
@@ -3124,8 +3727,8 @@
           "familiarity": "known",
           "reviewedAt": 1793945511809,
           "reviewStage": 2,
-          "nextReviewDate": "2026-11-09",
           "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-09",
           "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
           "deckDate": "2026-11-03",
           "deckTitle": ""
@@ -3134,15 +3737,15 @@
           "id": "8a82b5e1-3d24-4fb7-b20a-26ca6d18a92f",
           "english": "clog",
           "chinese": "n. 障碍, 脚坠 v. 障碍, 阻塞",
+          "familiarity": "unknown",
+          "reviewedAt": 1793945486982,
+          "reviewStage": 0,
+          "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-07",
           "collocations": [
             "tourists clog the roads in summer"
           ],
           "notes": "",
-          "familiarity": "unknown",
-          "reviewedAt": 1793945486982,
-          "reviewStage": 0,
-          "nextReviewDate": "2026-11-07",
-          "scheduledOn": "2026-11-06",
           "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
           "deckDate": "2026-11-03",
           "deckTitle": ""
@@ -3157,8 +3760,8 @@
           "familiarity": "known",
           "reviewedAt": 1793945501658,
           "reviewStage": 1,
-          "nextReviewDate": "2026-11-07",
           "scheduledOn": "2026-11-06",
+          "nextReviewDate": "2026-11-07",
           "deckId": "269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4",
           "deckDate": "2026-11-03",
           "deckTitle": ""
@@ -3236,7 +3839,8 @@
     "speechRate": 0.9,
     "review": {
       "front": "english",
-      "order": "random"
+      "order": "random",
+      "retryMode": "auto"
     },
     "ui": {
       "collapsedPanels": [
@@ -3260,7 +3864,9 @@
       "endDate": "",
       "status": "all",
       "page": 1,
-      "collapsedMonths": [],
+      "collapsedMonths": [
+        "2026-10"
+      ],
       "expandedDeckIds": [],
       "scrollY": 0
     }

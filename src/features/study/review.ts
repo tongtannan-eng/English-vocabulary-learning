@@ -67,7 +67,7 @@ export function reviewWordKey(word: ReviewWord): string {
 }
 
 export interface ReviewSession {
-  phase: 'initial' | 'retry' | 'done'
+  phase: 'initial' | 'retry-choice' | 'retry' | 'done'
   sequence: ReviewWord[]
   cursor: number
   ratings: Record<string, Familiarity>
@@ -89,7 +89,11 @@ export function createReviewSession(
   }
 }
 
-export function rateReview(session: ReviewSession, familiarity: Familiarity): ReviewSession {
+export function rateReview(
+  session: ReviewSession,
+  familiarity: Familiarity,
+  retryMode: 'ask' | 'auto' | 'skip' = 'auto',
+): ReviewSession {
   const word = session.sequence[session.cursor]
   if (!word || session.phase !== 'initial') return session
   const ratings = { ...session.ratings, [reviewWordKey(word)]: familiarity }
@@ -99,16 +103,24 @@ export function rateReview(session: ReviewSession, familiarity: Familiarity): Re
 
   const retry = session.sequence.filter((item) => ratings[reviewWordKey(item)] === 'unknown')
   if (retry.length > 0) {
+    if (retryMode === 'skip') return { ...session, phase: 'done', ratings }
     return {
       ...session,
-      phase: 'retry',
+      phase: retryMode === 'ask' ? 'retry-choice' : 'retry',
       sequence: retry,
       cursor: 0,
       ratings,
-      retryCount: retry.length,
+      retryCount: retryMode === 'auto' ? retry.length : 0,
     }
   }
   return { ...session, phase: 'done', ratings }
+}
+
+export function chooseRetry(session: ReviewSession, retry: boolean): ReviewSession {
+  if (session.phase !== 'retry-choice') return session
+  return retry
+    ? { ...session, phase: 'retry', retryCount: session.sequence.length }
+    : { ...session, phase: 'done' }
 }
 
 /** Reviewing an answer again must not change its first rating. */

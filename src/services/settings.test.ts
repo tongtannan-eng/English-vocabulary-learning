@@ -70,6 +70,32 @@ describe('global learning preferences', () => {
     importBackup({ decks: [] })
     expect(JSON.parse(values.get(PREFS_KEY)!)).toEqual({ front: 'dictation', order: 'random' })
   })
+  it('restores retry preferences and preserves them when old backups omit the field', () => {
+    savePrefs({ front: 'english', order: 'sequential', retryMode: 'auto' })
+    const saved = createBackup()
+    savePrefs({ front: 'english', order: 'sequential', retryMode: 'skip' })
+    const parsed = parseDeckFile(JSON.stringify(saved))
+    if ('error' in parsed) throw new Error(parsed.error)
+    expect(importBackup(parsed)).not.toHaveProperty('error')
+    expect(loadPrefs().retryMode).toBe('auto')
+    const legacy = {
+      ...saved,
+      preferences: { ...saved.preferences!, review: { front: 'chinese', order: 'random' } },
+    }
+    const old = parseDeckFile(JSON.stringify(legacy))
+    if ('error' in old) throw new Error(old.error)
+    expect(importBackup(old)).not.toHaveProperty('error')
+    expect(loadPrefs()).toEqual({ front: 'chinese', order: 'random', retryMode: 'auto' })
+  })
+  it('restores the mixed review preference from a full backup', () => {
+    expect(savePrefs({ front: 'mixed', order: 'random' })).toBe(true)
+    const saved = createBackup()
+    savePrefs({ front: 'english', order: 'sequential' })
+    const parsed = parseDeckFile(JSON.stringify(saved))
+    if ('error' in parsed) throw new Error(parsed.error)
+    expect(importBackup(parsed)).not.toHaveProperty('error')
+    expect(loadPrefs()).toEqual({ front: 'mixed', order: 'random' })
+  })
   it('backs up the reminder preference, preserves it when toggling panels and handles failures', () => {
     const baseline = createBackup()
     expect(saveBackupReminder('weekly')).toBe(true)

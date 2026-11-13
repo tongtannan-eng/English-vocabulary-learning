@@ -3,6 +3,7 @@ import { normalizeDraft } from '../decks/deck.ts'
 import { getMonthRange, getWeekRange, shiftMonth, shiftWeek } from '../../shared/utils/format.ts'
 import {
   advanceRetry,
+  chooseRetry,
   collectReviewWords,
   collectUnfamiliarWords,
   createReviewSession,
@@ -105,6 +106,33 @@ describe('weekly collection', () => {
 
 describe('recognition and one extra pass', () => {
   const words = collectReviewWords([deck('today', '2026-10-29', ['apple', 'book', 'cat'])])
+
+  it('asks after the first round and keeps first ratings when starting or skipping retry', () => {
+    let session = createReviewSession(words, 'sequential')
+    session = rateReview(session, 'unknown', 'ask')
+    session = rateReview(session, 'known', 'ask')
+    session = rateReview(session, 'unknown', 'ask')
+    expect(session.phase).toBe('retry-choice')
+    expect(session.sequence.map((word) => word.english)).toEqual(['apple', 'cat'])
+    expect(chooseRetry(session, true)).toMatchObject({
+      phase: 'retry',
+      retryCount: 2,
+      ratings: session.ratings,
+    })
+    expect(chooseRetry(session, false)).toMatchObject({
+      phase: 'done',
+      retryCount: 0,
+      ratings: session.ratings,
+    })
+    expect(rateReview(session, 'known', 'ask')).toBe(session)
+  })
+
+  it('automatically retries or skips according to the selected preference', () => {
+    const start = createReviewSession([words[0]!], 'sequential')
+    expect(rateReview(start, 'unknown', 'auto')).toMatchObject({ phase: 'retry', retryCount: 1 })
+    expect(rateReview(start, 'unknown', 'skip')).toMatchObject({ phase: 'done', retryCount: 0 })
+    expect(rateReview(start, 'known', 'ask').phase).toBe('done')
+  })
 
   it('defers unknown words until all initial cards are rated, then repeats only once', () => {
     let session = createReviewSession(words, 'sequential')

@@ -118,8 +118,14 @@ export function loadPrefs(): ReviewPrefs {
     if (!raw) return fallback
     const parsed = JSON.parse(raw) as Partial<ReviewPrefs>
     return {
-      front: parsed.front === 'chinese' || parsed.front === 'dictation' ? parsed.front : 'english',
+      front:
+        parsed.front === 'chinese' || parsed.front === 'dictation' || parsed.front === 'mixed'
+          ? parsed.front
+          : 'english',
       order: parsed.order === 'random' ? 'random' : 'sequential',
+      ...(parsed.retryMode === 'ask' || parsed.retryMode === 'auto' || parsed.retryMode === 'skip'
+        ? { retryMode: parsed.retryMode }
+        : {}),
     }
   } catch {
     return fallback
