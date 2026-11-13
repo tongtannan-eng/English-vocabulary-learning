@@ -1,0 +1,42 @@
+README.md
+  h_645a92a2764a6f 24,27
+src/features/settings/pages/SettingsPage.tsx
+  h_645a92a2764a6f 241,250,270-289,291
+src/features/study/components/StudyOverview.tsx
+  h_645a92a2764a6f 79-81
+src/features/study/learning.test.ts
+  h_645a92a2764a6f 61-113
+src/features/study/learning.ts
+  h_645a92a2764a6f 32-33,53,130-140,157,289-299,302,304,306,317,372,384,427-435,450-452
+src/features/study/pages/ReviewPage.tsx
+  h_645a92a2764a6f 22,28,143,152,228-235,243,260-262,265-273,321,329-333,364,371-387,415,463-464,471,493,543-545,633-635,661-668,682,708-718,720,736-753,877
+src/features/study/reset.ts
+  h_645a92a2764a6f 11
+src/features/study/review.test.ts
+  h_645a92a2764a6f 6,110-136
+src/features/study/review.ts
+  h_645a92a2764a6f 70,92-96,106,109,113,119-125
+src/services/backup.ts
+  h_645a92a2764a6f 247
+src/services/settings.test.ts
+  h_645a92a2764a6f 73-98
+src/services/storage.ts
+  h_645a92a2764a6f 121-124,126-128
+src/services/transfer.ts
+  h_645a92a2764a6f 253,255-256
+src/shared/types.ts
+  h_645a92a2764a6f 1,50
+sync/english-sync.json
+  h_645a92a2764a6f 5-26,28-54,210,214-216,272-285,288-289,308-313,373-374,380,402,407-411,426-428,454-456,475,479-482,498-499,508-509,518-519,528-529,538-539,554-555,561-562,571-572,581-582,591-592,601-602,611-612,621-622,631-632,650-651,660-661,670-671,692-693,705-706,718-719,731-732,750-751,760,762-765,774,776-778,787-788,797,799-802,814-815,836-837,850-851,869-870,879-880,889,891-893,902,904-906,915-916,925-926,944-945,954,956-959,973-978,982,993-998,1003-1008,1012-1171,1175-1188,3173-3382,3386-3504,3528,3551,3586-3590,3606,3619-3623,3636,3649,3662-3665,3685,3698-3702,3715-3718,3731,3744-3748,3764,3842-3843,3867-3869
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "05dcecb65be4330033ce7d4129c03911f17e1e80",
+  "prompts": {},
+  "humans": {
+    "h_645a92a2764a6f": {
+      "author": "tongtannan.ttn <tongtannan.ttn@digital-engine.com>"
+    }
+  }
+}
