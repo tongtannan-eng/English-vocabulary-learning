@@ -1,0 +1,49 @@
+src/features/entries/TextEntryPage.tsx
+  s_b4533f33d3afc6::t_acb14efc6eb905 7
+  s_b4533f33d3afc6::t_1a2059064e30c7 141,147-151
+  s_b4533f33d3afc6::t_d2d5b90b322bda 6
+  s_b4533f33d3afc6::t_8469dfd0dd9373 48-49
+  s_b4533f33d3afc6::t_511be79a86f32e 29-31
+  s_b4533f33d3afc6::t_c2447d3a313ee8 199-207
+src/features/sentences/englishVariants.test.ts
+  s_b4533f33d3afc6::t_7c91091f4423b8 1-13
+src/features/sentences/sentences.test.ts
+  s_b4533f33d3afc6::t_ccb1ce52ca9b3f 28-29
+src/features/sentences/pages/SentencePage.tsx
+  s_b4533f33d3afc6::t_6c149e025215c4 17,19-21
+src/features/sentences/englishVariants.ts
+  s_b4533f33d3afc6::t_957d59d2cb43aa 1-11
+src/styles/sentences.css
+  s_b4533f33d3afc6::t_3673bf6a14d0b0 28-33,67-68
+  s_b4533f33d3afc6::t_46fe85d8460dcd 22-27,34-66
+src/features/entries/EnglishVariantRows.tsx
+  s_b4533f33d3afc6::t_f5caae6a15120d 31-32,34-40
+  s_b4533f33d3afc6::t_6e89884d22f4bd 1-30,33,41-45
+src/features/sentences/sentences.ts
+  s_b4533f33d3afc6::t_14309e1b63cbc8 53
+  s_b4533f33d3afc6::t_886fe39e1f19fd 2
+  s_b4533f33d3afc6::t_a5fe34db20ed19 32
+src/features/study/pages/TextRandomReviewPage.tsx
+  s_b4533f33d3afc6::t_656be5b6d20222 68
+  s_b4533f33d3afc6::t_561630f9f47d31 16-17
+  s_b4533f33d3afc6::t_4711889b92e857 65-67
+  s_b4533f33d3afc6::t_0a23e7df34eeb8 140-145
+  s_b4533f33d3afc6::t_123727718679cf 146-147,156
+  s_b4533f33d3afc6::t_b3b75410ccc8b6 175-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1db495f19eca5277f266ef0177a9f7d9931a5ed1",
+  "prompts": {},
+  "sessions": {
+    "s_b4533f33d3afc6": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1227ccc8-ecd8-4daa-b749-e927ff52f5cb",
+        "model": "composer-2.5"
+      },
+      "human_author": "tongtannan.ttn <tongtannan.ttn@digital-engine.com>"
+    }
+  }
+}
