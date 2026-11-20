@@ -3,6 +3,8 @@ import { App as AntApp, Button, Input, Popconfirm, Table, Typography } from 'ant
 import { TopBar } from '../../shared/components/TopBar.tsx'
 import { entryErrorMessage } from './entryValidation.ts'
 import { editorShortcut } from '../../services/editorShortcuts.ts'
+import { EnglishVariantRows } from './EnglishVariantRows.tsx'
+import { SpeakButton } from '../study/components/SpeakButton.tsx'
 
 interface TextEntry {
   id: string
@@ -24,6 +26,9 @@ interface Props<T extends TextEntry> {
   add: (items: readonly T[], english: string, chinese: string) => T[] | null
   update: (items: readonly T[], id: string, english: string, chinese: string) => T[] | null
   remove: (items: readonly T[], id: string) => T[]
+  /** When true, each non-empty English line is one expression with its own speak button. */
+  englishByLine?: boolean
+  englishFieldHint?: string
 }
 
 export function TextEntryPage<T extends TextEntry>({
@@ -40,6 +45,8 @@ export function TextEntryPage<T extends TextEntry>({
   add,
   update,
   remove,
+  englishByLine = false,
+  englishFieldHint,
 }: Props<T>) {
   const { message: feedback } = AntApp.useApp()
   const [english, setEnglish] = useState('')
@@ -131,12 +138,17 @@ export function TextEntryPage<T extends TextEntry>({
             <Input.TextArea
               allowClear
               value={english}
-              autoSize={{ minRows: 2, maxRows: 6 }}
+              autoSize={{ minRows: englishByLine ? 3 : 2, maxRows: englishByLine ? 8 : 6 }}
               maxLength={1000}
               aria-required="true"
               placeholder={englishPlaceholder}
               onChange={(event) => setEnglish(event.target.value)}
             />
+            {englishFieldHint ? (
+              <Typography.Text type="secondary" className="entry-field-hint">
+                {englishFieldHint}
+              </Typography.Text>
+            ) : null}
           </label>
           <label>
             <span className="field-label">中文</span>
@@ -184,7 +196,15 @@ export function TextEntryPage<T extends TextEntry>({
             {
               title: englishLabel,
               dataIndex: 'english',
-              render: (text: string) => <span lang="en">{text}</span>,
+              render: (text: string) =>
+                englishByLine ? (
+                  <EnglishVariantRows english={text} />
+                ) : (
+                  <div className="entry-english-cell">
+                    <span lang="en">{text}</span>
+                    {text.trim() ? <SpeakButton english={text} size="small" /> : null}
+                  </div>
+                ),
             },
             {
               title: '中文',

@@ -1,4 +1,5 @@
 import type { Sentence } from '../../shared/types.ts'
+import { normalizeEnglishVariants } from './englishVariants.ts'
 
 export function isSentence(value: unknown): value is Sentence {
   if (!value || typeof value !== 'object' || Array.isArray(value)) return false
@@ -28,7 +29,7 @@ export function addSentence(
   chinese: string,
   now = Date.now(),
 ): Sentence[] | null {
-  const text = english.trim()
+  const text = normalizeEnglishVariants(english)
   if (!text || !chinese.trim()) return null
   return [
     {
@@ -49,7 +50,7 @@ export function updateSentence(
   chinese: string,
   now = Date.now(),
 ): Sentence[] | null {
-  const text = english.trim()
+  const text = normalizeEnglishVariants(english)
   const current = sentences.find((item) => item.id === id)
   if (!current || !text || !chinese.trim()) return null
   return sentences.map((item) =>

@@ -13,6 +13,8 @@ import {
   textReviewDeck,
 } from '../review.ts'
 import type { TextReviewKind } from '../review.ts'
+import { EnglishVariantRows } from '../../entries/EnglishVariantRows.tsx'
+import { splitEnglishVariants } from '../../sentences/englishVariants.ts'
 import { SpeakButton } from '../components/SpeakButton.tsx'
 
 export function TextRandomReviewPage({
@@ -60,6 +62,10 @@ export function TextRandomReviewPage({
   const { session } = checkpoint
   const done = session.phase === 'done'
   const word = session.sequence[session.cursor]
+  const englishVariants = word ? splitEnglishVariants(word.english) : []
+  const englishPreview =
+    englishVariants.length > 0 ? englishVariants.join('；') : (word?.english ?? '')
+  const sentenceMultiLine = kind === 'sentences' && englishVariants.length > 1
   const remaining = words.filter(
     (item) => !(checkpoint.randomSeen ?? []).includes(reviewWordKey(item)),
   ).length
@@ -131,8 +137,14 @@ export function TextRandomReviewPage({
           <div className="review-source">
             <Typography.Text type="secondary">{label}</Typography.Text>
           </div>
-          <div className="flashcard-scene">
-            <SpeakButton english={word.english} className="speak-button" />
+          <div
+            className={
+              sentenceMultiLine ? 'flashcard-scene has-english-variants' : 'flashcard-scene'
+            }
+          >
+            {!sentenceMultiLine ? (
+              <SpeakButton english={word.english} className="speak-button" />
+            ) : null}
             <div
               className="flashcard"
               role="button"
@@ -141,7 +153,7 @@ export function TextRandomReviewPage({
               aria-label={
                 checkpoint.flipped
                   ? `中文：${word.chinese || '未填写中文'}，点击翻回英文`
-                  : `英文：${word.english}，点击查看中文`
+                  : `英文：${englishPreview}，点击查看中文`
               }
               onClick={() => {
                 const selection = window.getSelection()
@@ -160,13 +172,23 @@ export function TextRandomReviewPage({
               >
                 <div className="face face-front" aria-hidden={checkpoint.flipped}>
                   <span className="face-kicker">英文</span>
-                  <span
-                    className={`face-text ${word.english.length > 60 ? 'is-long' : 'is-medium'}`}
-                    lang="en"
-                  >
-                    {word.english}
+                  {sentenceMultiLine ? (
+                    <EnglishVariantRows
+                      english={word.english}
+                      listClassName="entry-english-variants is-review"
+                      buttonSize="middle"
+                    />
+                  ) : (
+                    <span
+                      className={`face-text ${word.english.length > 60 ? 'is-long' : 'is-medium'}`}
+                      lang="en"
+                    >
+                      {englishVariants[0] ?? word.english}
+                    </span>
+                  )}
+                  <span className="face-hint">
+                    {sentenceMultiLine ? '每种说法可分别朗读 · 点击卡片查看中文' : '点击卡片查看中文'}
                   </span>
-                  <span className="face-hint">点击卡片查看中文</span>
                 </div>
                 <div className="face face-back" aria-hidden={!checkpoint.flipped}>
                   <span className="face-kicker">中文</span>

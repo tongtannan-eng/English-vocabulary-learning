@@ -25,6 +25,8 @@ describe('sentence table', () => {
       createdAt: 2,
       updatedAt: 2,
     })
+    const multi = addSentence([], '  One.\n\nTwo.  ', '两种说法', 3)
+    expect(multi?.[0]?.english).toBe('One.\nTwo.')
     expect(addSentence([], '   ', '')).toBeNull()
     expect(addSentence([], 'Hello.', '   ')).toBeNull()
     expect(updateSentence(added!, added![0]!.id, 'Hello.', ' ')).toBeNull()

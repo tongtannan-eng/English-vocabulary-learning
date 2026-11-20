@@ -19,6 +19,53 @@
   vertical-align: top;
 }
 
+.entry-field-hint {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+}
+
+.entry-english-cell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.entry-english-variants {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.entry-english-variant {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+}
+
+.entry-english-variant > span {
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+
+.entry-english-variants.is-review {
+  width: 100%;
+  text-align: left;
+  margin-top: 8px;
+}
+
+.flashcard-scene.has-english-variants .entry-english-variant > span {
+  font-size: inherit;
+}
+
 .entry-row-actions {
   display: flex;
   gap: 4px;
