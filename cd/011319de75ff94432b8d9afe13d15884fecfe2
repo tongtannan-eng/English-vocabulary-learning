@@ -1,0 +1,31 @@
+src/features/study/pages/ReviewPage.tsx
+  s_b4533f33d3afc6::t_4f693c6095a1a0 582-603
+AGENTS.md
+  s_b4533f33d3afc6::t_86b9511baaed7c 28
+src/styles/base.css
+  s_b4533f33d3afc6::t_6ef5328f0c025a 42-50
+.cursor/rules/project.mdc
+  s_b4533f33d3afc6::t_d634e9c161a8d9 24
+.devin/rules/project.md
+  s_b4533f33d3afc6::t_ba7cb0f694e151 34
+.github/copilot-instructions.md
+  s_b4533f33d3afc6::t_41ba310d6e4d48 30
+.windsurf/rules/project.md
+  s_b4533f33d3afc6::t_388149cb5955a2 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cd011319de75ff94432b8d9afe13d15884fecfe2",
+  "prompts": {},
+  "sessions": {
+    "s_b4533f33d3afc6": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1227ccc8-ecd8-4daa-b749-e927ff52f5cb",
+        "model": "composer-2.5"
+      },
+      "human_author": "tongtannan.ttn <tongtannan.ttn@digital-engine.com>"
+    }
+  }
+}
