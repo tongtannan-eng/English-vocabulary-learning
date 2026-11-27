@@ -579,22 +579,28 @@ export function ReviewPage({
         onCancel={() => setEditOpen(false)}
         onOk={saveWordDetails}
       >
-        <label htmlFor="review-collocations">常用搭配或例句（每行一条）</label>
-        <Input.TextArea
-          allowClear
-          id="review-collocations"
-          rows={4}
-          value={editCollocations}
-          onChange={(event) => setEditCollocations(event.target.value)}
-        />
-        <label htmlFor="review-notes">个人备注</label>
-        <Input.TextArea
-          allowClear
-          id="review-notes"
-          rows={4}
-          value={editNotes}
-          onChange={(event) => setEditNotes(event.target.value)}
-        />
+        <div className="stack modal-form-fields">
+          <label className="modal-form-field" htmlFor="review-collocations">
+            <span className="field-label">常用搭配或例句（每行一条）</span>
+            <Input.TextArea
+              allowClear
+              id="review-collocations"
+              rows={4}
+              value={editCollocations}
+              onChange={(event) => setEditCollocations(event.target.value)}
+            />
+          </label>
+          <label className="modal-form-field" htmlFor="review-notes">
+            <span className="field-label">个人备注</span>
+            <Input.TextArea
+              allowClear
+              id="review-notes"
+              rows={4}
+              value={editNotes}
+              onChange={(event) => setEditNotes(event.target.value)}
+            />
+          </label>
+        </div>
         {editError ? <Alert type="error" showIcon title={editError} /> : null}
       </Modal>
       <Modal

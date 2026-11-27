@@ -39,6 +39,15 @@ body {
   gap: 12px;
 }
 
+.modal-form-fields {
+  gap: 16px;
+}
+
+.modal-form-field {
+  display: block;
+  margin: 0;
+}
+
 .field-label {
   display: block;
   margin-bottom: 6px;

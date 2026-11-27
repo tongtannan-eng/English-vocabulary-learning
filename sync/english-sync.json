@@ -2,7 +2,7 @@
   "kind": "english-daily-decks",
   "version": 5,
   "scope": "full",
-  "exportedAt": "2026-11-20T09:56:50.172Z",
+  "exportedAt": "2026-11-27T09:58:53.180Z",
   "trash": [
     {
       "id": "e3c12131-8f86-4569-9506-29146a6ffa5e",
@@ -25,6 +25,24 @@
     }
   ],
   "mistakes": [
+    {
+      "deckId": "23474cb4-35b4-4059-9185-8d0d7a8d0ebc",
+      "wordId": "cf4af376-f1bb-481e-a625-1d8b90cccaa8",
+      "deckDate": "2026-11-26",
+      "deckTitle": "",
+      "english": "astonish",
+      "chinese": "vt. 使惊讶",
+      "lastUnknownAt": 1795748355842
+    },
+    {
+      "deckId": "c1c5e4ec-fbab-4de2-b27a-62456d7e2078",
+      "wordId": "abcd9d67-cd8a-4f63-a632-659dae4cf9d0",
+      "deckDate": "2026-11-25",
+      "deckTitle": "",
+      "english": "strategy",
+      "chinese": "n. 战略, 策略",
+      "lastUnknownAt": 1795658798878
+    },
     {
       "deckId": "0af07316-fc75-4d33-ac1d-262ae0c75704",
       "wordId": "921ddb94-305f-46ca-b86c-fdb188f015f8",
@@ -225,10 +243,12 @@
     }
   ],
   "backupStatus": {
-    "exportedAt": "2026-11-20T09:56:50.172Z",
+    "exportedAt": "2026-11-27T09:58:53.180Z",
     "origin": "local",
     "snapshot": {
       "mistakes": {
+        "[\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\",\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\",\"[\\\"astonish\\\",\\\"vt. 使惊讶\\\"]\"]": "207:25cee8ca",
+        "[\"c1c5e4ec-fbab-4de2-b27a-62456d7e2078\",\"abcd9d67-cd8a-4f63-a632-659dae4cf9d0\",\"[\\\"strategy\\\",\\\"n. 战略, 策略\\\"]\"]": "209:20becc2c",
         "[\"0af07316-fc75-4d33-ac1d-262ae0c75704\",\"921ddb94-305f-46ca-b86c-fdb188f015f8\",\"[\\\"tolerate\\\",\\\"vt. 宽容, 容许, 有耐力\\\"]\"]": "215:49fbabc4",
         "[\"7c99d809-de62-4fe6-971a-121bfcd919a3\",\"22ba2bf7-cc7d-4267-93bb-dd67d80ce5b5\",\"[\\\"rip\\\",\\\"n. 裂痕, 破绽, 拉裂, 浪子, 巨浪 vi. 被拉开, 裂开, 猛冲 vt. 撕, 扯, 劈\\\"]\"]": "244:a2ba6396",
         "[\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\",\"f9d867fe-5148-4113-90cf-47edebba3527\",\"[\\\"chew\\\",\\\"vt. 咀嚼, 嚼碎 vi. 咀嚼, 细想 n. 咀嚼, 咀嚼物\\\"]\"]": "228:ed13e4de",
@@ -307,10 +327,16 @@
         "[\"14f52689-38c2-42fa-8bf2-c21b6698299f\",\"182c2fa9-a70b-48f3-8cc0-2006c480a3d8\"]": "131:5d3183f",
         "[\"7c99d809-de62-4fe6-971a-121bfcd919a3\",\"22ba2bf7-cc7d-4267-93bb-dd67d80ce5b5\"]": "303:219c7b10",
         "[\"7c99d809-de62-4fe6-971a-121bfcd919a3\",\"ef86ead5-1507-4694-acd2-0cca8d07828b\"]": "184:be5b7062",
-        "[\"a01996f2-a4ea-49e8-80f7-39a456be3cad\",\"7146e901-ba29-4cc9-bed8-6739de3d9545\"]": "219:68b69873",
-        "[\"a01996f2-a4ea-49e8-80f7-39a456be3cad\",\"060507a2-5b0b-4bf9-a70e-dda7c7cc62e9\"]": "227:28da8e3a",
-        "[\"0af07316-fc75-4d33-ac1d-262ae0c75704\",\"921ddb94-305f-46ca-b86c-fdb188f015f8\"]": "267:71dfc968",
-        "[\"0af07316-fc75-4d33-ac1d-262ae0c75704\",\"77683003-e3c2-4788-b8a8-1b484beeeff9\"]": "274:9c897f45"
+        "[\"a01996f2-a4ea-49e8-80f7-39a456be3cad\",\"7146e901-ba29-4cc9-bed8-6739de3d9545\"]": "287:b1944023",
+        "[\"a01996f2-a4ea-49e8-80f7-39a456be3cad\",\"060507a2-5b0b-4bf9-a70e-dda7c7cc62e9\"]": "227:19008458",
+        "[\"c1c5e4ec-fbab-4de2-b27a-62456d7e2078\",\"abcd9d67-cd8a-4f63-a632-659dae4cf9d0\"]": "251:62099953",
+        "[\"0af07316-fc75-4d33-ac1d-262ae0c75704\",\"921ddb94-305f-46ca-b86c-fdb188f015f8\"]": "314:8b850abe",
+        "[\"0af07316-fc75-4d33-ac1d-262ae0c75704\",\"77683003-e3c2-4788-b8a8-1b484beeeff9\"]": "274:9c2c2822",
+        "[\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\",\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\"]": "278:dccb50b",
+        "[\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\",\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\"]": "230:a376d8e9",
+        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"fb85b59d-ea61-4b8d-a1b1-7776e219e992\"]": "225:9642da6",
+        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"c5f57d32-a0b5-4a3d-8ab9-10a29e939751\"]": "88:4c1e54dc",
+        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"5c02ba7c-ec12-41ea-8e1e-26fd7b0312bc\"]": "118:f75384d5"
       },
       "sentences": {
         "e03a4066-18b4-41d9-8813-319f698e6f5e": "126:8ad700b2",
@@ -346,7 +372,10 @@
         "14f52689-38c2-42fa-8bf2-c21b6698299f": "83:92072596",
         "7c99d809-de62-4fe6-971a-121bfcd919a3": "122:13d77c92",
         "a01996f2-a4ea-49e8-80f7-39a456be3cad": "122:316d399b",
-        "0af07316-fc75-4d33-ac1d-262ae0c75704": "122:454b9828"
+        "c1c5e4ec-fbab-4de2-b27a-62456d7e2078": "83:b699f889",
+        "0af07316-fc75-4d33-ac1d-262ae0c75704": "122:454b9828",
+        "23474cb4-35b4-4059-9185-8d0d7a8d0ebc": "122:4547854a",
+        "4af7956c-f9ad-4f59-b6a2-29144d0fa62f": "161:e887a523"
       },
       "records": [
         "[\"036e23a2-79f0-47fe-8648-5f7963b52dd1\",\"[\\\"initial\\\",\\\"english\\\",\\\"4a7f434c-3b30-48d1-861b-bc18bf685e8b\\\",\\\"c45304d9-4a70-4a7f-9e2b-548540114105\\\"]\",\"recognition\"]",
@@ -436,6 +465,9 @@
         "[\"59d8f684-260f-4f1f-af85-ba464c2a2519\",\"[\\\"initial\\\",\\\"english\\\",\\\"9375c54d-7624-43e9-8103-02de65e5db21\\\",\\\"e85ad8e8-7017-4bf1-bbf4-99e89b191855\\\"]\",\"recognition\"]",
         "[\"5d2f5458-ee45-474c-8076-cf11429b035e\",\"[\\\"initial\\\",\\\"english\\\",\\\"a01996f2-a4ea-49e8-80f7-39a456be3cad\\\",\\\"060507a2-5b0b-4bf9-a70e-dda7c7cc62e9\\\"]\",\"recognition\"]",
         "[\"5d2f5458-ee45-474c-8076-cf11429b035e\",\"[\\\"initial\\\",\\\"english\\\",\\\"a01996f2-a4ea-49e8-80f7-39a456be3cad\\\",\\\"7146e901-ba29-4cc9-bed8-6739de3d9545\\\"]\",\"recognition\"]",
+        "[\"66368fec-6604-4c04-882c-ded2e60766f4\",\"[\\\"initial\\\",\\\"english\\\",\\\"0af07316-fc75-4d33-ac1d-262ae0c75704\\\",\\\"77683003-e3c2-4788-b8a8-1b484beeeff9\\\"]\",\"recognition\"]",
+        "[\"66368fec-6604-4c04-882c-ded2e60766f4\",\"[\\\"initial\\\",\\\"english\\\",\\\"0af07316-fc75-4d33-ac1d-262ae0c75704\\\",\\\"921ddb94-305f-46ca-b86c-fdb188f015f8\\\"]\",\"recognition\"]",
+        "[\"700a5ccd-f690-4d97-9b4e-d5cd143ac752\",\"[\\\"initial\\\",\\\"english\\\",\\\"c1c5e4ec-fbab-4de2-b27a-62456d7e2078\\\",\\\"abcd9d67-cd8a-4f63-a632-659dae4cf9d0\\\"]\",\"recognition\"]",
         "[\"77b37fe5-da02-4632-911d-018c6280d436\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"1a05b345-325e-4afa-980d-850aaf6674b3\\\"]\",\"recognition\"]",
         "[\"77b37fe5-da02-4632-911d-018c6280d436\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"5237b6fc-e182-48c7-81d1-bcb1cff85f82\\\"]\",\"recognition\"]",
         "[\"77b37fe5-da02-4632-911d-018c6280d436\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"5f90d00d-52dd-4a6d-8555-4f866119f019\\\"]\",\"recognition\"]",
@@ -467,6 +499,10 @@
         "[\"a0b28d86-e924-4fa1-884e-df7aeaf120de\",\"[\\\"initial\\\",\\\"english\\\",\\\"48ba1ee5-cdd4-421a-81bd-eb23d5881097\\\",\\\"e4072acf-71c5-48df-9490-0c1e6257e9da\\\"]\",\"recognition\"]",
         "[\"a98511ca-40eb-4123-9995-b2656784d0eb\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"05f2bd25-ab37-4c04-ae4a-1db48b3b2f53\\\"]\",\"recognition\"]",
         "[\"a98511ca-40eb-4123-9995-b2656784d0eb\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"2d8bc3da-3142-44f8-bfae-b098aa3d22c7\\\"]\",\"recognition\"]",
+        "[\"b0363df2-8702-480b-9b3d-aed3e09442d1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\\\"]\",\"recognition\"]",
+        "[\"b0363df2-8702-480b-9b3d-aed3e09442d1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\\\"]\",\"recognition\"]",
+        "[\"b8d61b7a-b1c4-4682-98f9-c0dcaf830bd5\",\"[\\\"initial\\\",\\\"english\\\",\\\"a01996f2-a4ea-49e8-80f7-39a456be3cad\\\",\\\"060507a2-5b0b-4bf9-a70e-dda7c7cc62e9\\\"]\",\"recognition\"]",
+        "[\"b8d61b7a-b1c4-4682-98f9-c0dcaf830bd5\",\"[\\\"initial\\\",\\\"english\\\",\\\"a01996f2-a4ea-49e8-80f7-39a456be3cad\\\",\\\"7146e901-ba29-4cc9-bed8-6739de3d9545\\\"]\",\"recognition\"]",
         "[\"ba76eeed-ef7f-4b66-beee-fc46a25b8ad9\",\"[\\\"initial\\\",\\\"english\\\",\\\"776723d4-928b-47f1-a57a-e977ec587c9b\\\",\\\"539c8fea-386f-41ec-9d08-5914d0883c47\\\"]\",\"recognition\"]",
         "[\"c0967de7-cf0b-40a7-a2d3-90eb84be6be5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"053d3338-dae4-4650-a3d9-c5cc7817a15b\\\"]\",\"recognition\"]",
         "[\"c0967de7-cf0b-40a7-a2d3-90eb84be6be5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"1a05b345-325e-4afa-980d-850aaf6674b3\\\"]\",\"recognition\"]",
@@ -489,6 +525,8 @@
         "[\"ce175324-0548-4a69-b0e9-4092f1db0156\",\"[\\\"retry\\\",\\\"english\\\",\\\"b8762b1a-5623-4c5d-82a5-11858cfdaaa5\\\",\\\"5f7b1b9a-7067-41ca-961f-c2908b4ee474\\\"]\",\"recognition\"]",
         "[\"ce175324-0548-4a69-b0e9-4092f1db0156\",\"[\\\"retry\\\",\\\"english\\\",\\\"b8762b1a-5623-4c5d-82a5-11858cfdaaa5\\\",\\\"61a6d9b6-ed21-4974-98f3-50a5dde527d9\\\"]\",\"recognition\"]",
         "[\"ce175324-0548-4a69-b0e9-4092f1db0156\",\"[\\\"retry\\\",\\\"english\\\",\\\"b8762b1a-5623-4c5d-82a5-11858cfdaaa5\\\",\\\"9c386ca7-c8d2-4e7d-94b6-a7db4d2e5c2d\\\"]\",\"recognition\"]",
+        "[\"d62fad43-633b-43bb-af3e-6bbeda15307e\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\\\"]\",\"recognition\"]",
+        "[\"d62fad43-633b-43bb-af3e-6bbeda15307e\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\\\"]\",\"recognition\"]",
         "[\"dfe521c0-a8dc-45e4-bbae-585dc5a6caf5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"053d3338-dae4-4650-a3d9-c5cc7817a15b\\\"]\",\"recognition\"]",
         "[\"dfe521c0-a8dc-45e4-bbae-585dc5a6caf5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"1a05b345-325e-4afa-980d-850aaf6674b3\\\"]\",\"recognition\"]",
         "[\"dfe521c0-a8dc-45e4-bbae-585dc5a6caf5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"2cd4d9c2-ab23-464e-9b9c-de9587867bde\\\"]\",\"recognition\"]",
@@ -498,6 +536,8 @@
         "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"05f2bd25-ab37-4c04-ae4a-1db48b3b2f53\\\"]\",\"recognition\"]",
         "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"2d8bc3da-3142-44f8-bfae-b098aa3d22c7\\\"]\",\"recognition\"]",
         "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"f9d867fe-5148-4113-90cf-47edebba3527\\\"]\",\"recognition\"]",
+        "[\"f8e49853-abff-482d-a71b-eedecca590a1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\\\"]\",\"recognition\"]",
+        "[\"f8e49853-abff-482d-a71b-eedecca590a1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\\\"]\",\"recognition\"]",
         "[\"fb7d53c8-21ba-4921-8dfe-a9130f715bb9\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"2c3f6b45-634a-4a0a-9a4d-ffc222e32d0c\\\"]\",\"recognition\"]",
         "[\"fb7d53c8-21ba-4921-8dfe-a9130f715bb9\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"4e2b5757-90f5-4c86-8fb6-844ccb6eb7ac\\\"]\",\"recognition\"]",
         "[\"fb7d53c8-21ba-4921-8dfe-a9130f715bb9\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"6674c09b-33df-4a14-9b23-7f49d8c550a4\\\"]\",\"recognition\"]",
@@ -513,7 +553,8 @@
         "[\"ff1f1f93-7161-4b37-be22-883e70987408\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"f4d3ef4b-e870-425d-87fb-cad08eda0085\\\"]\",\"recognition\"]"
       ],
       "drafts": {
-        "8bad7cda-39b4-44bb-958e-ae01e6b3eaa2": "1339:24e27756"
+        "8bad7cda-39b4-44bb-958e-ae01e6b3eaa2": "1339:24e27756",
+        "c1c5e4ec-fbab-4de2-b27a-62456d7e2078": "464:d640c681"
       },
       "sessions": {
         "deck:1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1": "2418:576d5cd7",
@@ -1288,24 +1329,51 @@
           "english": "plot",
           "chinese": "n. 小块土地, 地区图, 图, 阴谋, 情节 vt. 划分, 绘图, 密谋 vi. 密谋, 策划",
           "familiarity": "known",
-          "reviewedAt": 1795080511310,
-          "reviewStage": 1,
-          "scheduledOn": "2026-11-19",
-          "nextReviewDate": "2026-11-20"
+          "reviewedAt": 1795659044598,
+          "reviewStage": 2,
+          "scheduledOn": "2026-11-26",
+          "nextReviewDate": "2026-11-29",
+          "collocations": [
+            "he outlined his idea for a movie plot"
+          ],
+          "notes": ""
         },
         {
           "id": "060507a2-5b0b-4bf9-a70e-dda7c7cc62e9",
           "english": "shield",
           "chinese": "n. 盾, 防卫物, 保护者, 屏蔽 vt. 保护, 遮蔽, 屏蔽, 庇护, 挡开, 避开 vi. 起保护作用",
           "familiarity": "known",
-          "reviewedAt": 1795080515773,
-          "reviewStage": 1,
-          "scheduledOn": "2026-11-19",
-          "nextReviewDate": "2026-11-20"
+          "reviewedAt": 1795659051707,
+          "reviewStage": 2,
+          "scheduledOn": "2026-11-26",
+          "nextReviewDate": "2026-11-29"
         }
       ],
       "createdAt": 1794968144820,
-      "updatedAt": 1795080515773
+      "updatedAt": 1795659051707
+    },
+    {
+      "id": "c1c5e4ec-fbab-4de2-b27a-62456d7e2078",
+      "date": "2026-11-25",
+      "title": "",
+      "words": [
+        {
+          "id": "abcd9d67-cd8a-4f63-a632-659dae4cf9d0",
+          "english": "strategy",
+          "chinese": "n. 战略, 策略",
+          "collocations": [
+            "time to develop a economic strategy"
+          ],
+          "notes": "",
+          "familiarity": "unknown",
+          "reviewedAt": 1795658798878,
+          "reviewStage": 0,
+          "scheduledOn": "2026-11-26",
+          "nextReviewDate": "2026-11-27"
+        }
+      ],
+      "createdAt": 1795569672861,
+      "updatedAt": 1795658798878
     },
     {
       "id": "0af07316-fc75-4d33-ac1d-262ae0c75704",
@@ -1316,31 +1384,94 @@
           "id": "921ddb94-305f-46ca-b86c-fdb188f015f8",
           "english": "tolerate",
           "chinese": "vt. 宽容, 容许, 有耐力",
+          "familiarity": "known",
+          "reviewedAt": 1795658957764,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-26",
+          "nextReviewDate": "2026-11-27",
           "collocations": [
-            "lichens grow in conditions that no other plants tolerate"
-          ],
-          "familiarity": "unknown",
-          "reviewedAt": 1795168562857,
-          "reviewStage": 0,
-          "scheduledOn": "2026-11-20",
-          "nextReviewDate": "2026-11-21"
+            "lichens grow in conditions that no other plants tolerate",
+            "how was it that she could tolerate such noise?"
+          ]
         },
         {
           "id": "77683003-e3c2-4788-b8a8-1b484beeeff9",
           "english": "raise",
           "chinese": "n. 上升, 高地, 增高 vt. 升起, 举起, 唤起, 提高, 使出现, 使复活, 提出, 筹集, 饲养",
+          "familiarity": "known",
+          "reviewedAt": 1795658964646,
+          "reviewStage": 2,
+          "scheduledOn": "2026-11-26",
+          "nextReviewDate": "2026-11-29",
           "collocations": [
             "Raising children is difficult"
-          ],
-          "familiarity": "known",
-          "reviewedAt": 1795168572089,
-          "reviewStage": 1,
-          "scheduledOn": "2026-11-20",
-          "nextReviewDate": "2026-11-21"
+          ]
         }
       ],
       "createdAt": 1795080597704,
-      "updatedAt": 1795168572089
+      "updatedAt": 1795658964646
+    },
+    {
+      "id": "23474cb4-35b4-4059-9185-8d0d7a8d0ebc",
+      "date": "2026-11-26",
+      "title": "",
+      "words": [
+        {
+          "id": "c61c1dbf-66b2-4f1d-81a4-4776de653ece",
+          "english": "improve",
+          "chinese": "vt. 改良, 提高...的价值, 改善, 利用 vi. 变得更好, 增加",
+          "collocations": [
+            "I subscribed to two magazines to improve my mind"
+          ],
+          "familiarity": "known",
+          "reviewedAt": 1795772689903,
+          "reviewStage": 2,
+          "scheduledOn": "2026-11-27",
+          "nextReviewDate": "2026-11-30"
+        },
+        {
+          "id": "cf4af376-f1bb-481e-a625-1d8b90cccaa8",
+          "english": "astonish",
+          "chinese": "vt. 使惊讶",
+          "collocations": [
+            "you never fail to astonish me"
+          ],
+          "familiarity": "known",
+          "reviewedAt": 1795772687351,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-27",
+          "nextReviewDate": "2026-11-28"
+        }
+      ],
+      "createdAt": 1795657968904,
+      "updatedAt": 1795772689903
+    },
+    {
+      "id": "4af7956c-f9ad-4f59-b6a2-29144d0fa62f",
+      "date": "2026-11-27",
+      "title": "",
+      "words": [
+        {
+          "id": "fb85b59d-ea61-4b8d-a1b1-7776e219e992",
+          "english": "bound",
+          "chinese": "n. 跃, 回跳, 范围, 边界 a. 受约束的, 装有封面的, 有义务的, 关联的, 被束缚的, 准备去...的, 便秘的 vi. 跳跃, 弹起 vt. 使跳, 限制, 形成...的疆界 bind过去式和过去分词",
+          "collocations": [
+            "It is bound to happen."
+          ]
+        },
+        {
+          "id": "c5f57d32-a0b5-4a3d-8ab9-10a29e939751",
+          "english": "hometown",
+          "chinese": "n. 故乡, 家乡"
+        },
+        {
+          "id": "5c02ba7c-ec12-41ea-8e1e-26fd7b0312bc",
+          "english": "sponsor",
+          "chinese": "n. 保证人, 赞助者, 发起者, 倡议者, 教父 vt. 发起, 赞助, 倡议"
+        }
+      ],
+      "createdAt": 1795772781768,
+      "updatedAt": 1795773260259
     }
   ],
   "sentences": [
@@ -3685,6 +3816,160 @@
       "rating": "known",
       "at": 1795168572089,
       "day": "2026-11-20"
+    },
+    {
+      "id": "[\"700a5ccd-f690-4d97-9b4e-d5cd143ac752\",\"[\\\"initial\\\",\\\"english\\\",\\\"c1c5e4ec-fbab-4de2-b27a-62456d7e2078\\\",\\\"abcd9d67-cd8a-4f63-a632-659dae4cf9d0\\\"]\",\"recognition\"]",
+      "sessionId": "700a5ccd-f690-4d97-9b4e-d5cd143ac752",
+      "deckId": "c1c5e4ec-fbab-4de2-b27a-62456d7e2078",
+      "wordId": "abcd9d67-cd8a-4f63-a632-659dae4cf9d0",
+      "english": "strategy",
+      "chinese": "n. 战略, 策略",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1795658798878,
+      "day": "2026-11-26"
+    },
+    {
+      "id": "[\"66368fec-6604-4c04-882c-ded2e60766f4\",\"[\\\"initial\\\",\\\"english\\\",\\\"0af07316-fc75-4d33-ac1d-262ae0c75704\\\",\\\"921ddb94-305f-46ca-b86c-fdb188f015f8\\\"]\",\"recognition\"]",
+      "sessionId": "66368fec-6604-4c04-882c-ded2e60766f4",
+      "deckId": "0af07316-fc75-4d33-ac1d-262ae0c75704",
+      "wordId": "921ddb94-305f-46ca-b86c-fdb188f015f8",
+      "english": "tolerate",
+      "chinese": "vt. 宽容, 容许, 有耐力",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1795658957764,
+      "day": "2026-11-26"
+    },
+    {
+      "id": "[\"66368fec-6604-4c04-882c-ded2e60766f4\",\"[\\\"initial\\\",\\\"english\\\",\\\"0af07316-fc75-4d33-ac1d-262ae0c75704\\\",\\\"77683003-e3c2-4788-b8a8-1b484beeeff9\\\"]\",\"recognition\"]",
+      "sessionId": "66368fec-6604-4c04-882c-ded2e60766f4",
+      "deckId": "0af07316-fc75-4d33-ac1d-262ae0c75704",
+      "wordId": "77683003-e3c2-4788-b8a8-1b484beeeff9",
+      "english": "raise",
+      "chinese": "n. 上升, 高地, 增高 vt. 升起, 举起, 唤起, 提高, 使出现, 使复活, 提出, 筹集, 饲养",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1795658964646,
+      "day": "2026-11-26"
+    },
+    {
+      "id": "[\"b8d61b7a-b1c4-4682-98f9-c0dcaf830bd5\",\"[\\\"initial\\\",\\\"english\\\",\\\"a01996f2-a4ea-49e8-80f7-39a456be3cad\\\",\\\"7146e901-ba29-4cc9-bed8-6739de3d9545\\\"]\",\"recognition\"]",
+      "sessionId": "b8d61b7a-b1c4-4682-98f9-c0dcaf830bd5",
+      "deckId": "a01996f2-a4ea-49e8-80f7-39a456be3cad",
+      "wordId": "7146e901-ba29-4cc9-bed8-6739de3d9545",
+      "english": "plot",
+      "chinese": "n. 小块土地, 地区图, 图, 阴谋, 情节 vt. 划分, 绘图, 密谋 vi. 密谋, 策划",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1795659044598,
+      "day": "2026-11-26"
+    },
+    {
+      "id": "[\"b8d61b7a-b1c4-4682-98f9-c0dcaf830bd5\",\"[\\\"initial\\\",\\\"english\\\",\\\"a01996f2-a4ea-49e8-80f7-39a456be3cad\\\",\\\"060507a2-5b0b-4bf9-a70e-dda7c7cc62e9\\\"]\",\"recognition\"]",
+      "sessionId": "b8d61b7a-b1c4-4682-98f9-c0dcaf830bd5",
+      "deckId": "a01996f2-a4ea-49e8-80f7-39a456be3cad",
+      "wordId": "060507a2-5b0b-4bf9-a70e-dda7c7cc62e9",
+      "english": "shield",
+      "chinese": "n. 盾, 防卫物, 保护者, 屏蔽 vt. 保护, 遮蔽, 屏蔽, 庇护, 挡开, 避开 vi. 起保护作用",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1795659051707,
+      "day": "2026-11-26"
+    },
+    {
+      "id": "[\"d62fad43-633b-43bb-af3e-6bbeda15307e\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\\\"]\",\"recognition\"]",
+      "sessionId": "d62fad43-633b-43bb-af3e-6bbeda15307e",
+      "deckId": "23474cb4-35b4-4059-9185-8d0d7a8d0ebc",
+      "wordId": "cf4af376-f1bb-481e-a625-1d8b90cccaa8",
+      "english": "astonish",
+      "chinese": "vt. 使惊讶",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1795674343433,
+      "day": "2026-11-26"
+    },
+    {
+      "id": "[\"d62fad43-633b-43bb-af3e-6bbeda15307e\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\\\"]\",\"recognition\"]",
+      "sessionId": "d62fad43-633b-43bb-af3e-6bbeda15307e",
+      "deckId": "23474cb4-35b4-4059-9185-8d0d7a8d0ebc",
+      "wordId": "c61c1dbf-66b2-4f1d-81a4-4776de653ece",
+      "english": "improve",
+      "chinese": "vt. 改良, 提高...的价值, 改善, 利用 vi. 变得更好, 增加",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1795674347649,
+      "day": "2026-11-26"
+    },
+    {
+      "id": "[\"f8e49853-abff-482d-a71b-eedecca590a1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\\\"]\",\"recognition\"]",
+      "sessionId": "f8e49853-abff-482d-a71b-eedecca590a1",
+      "deckId": "23474cb4-35b4-4059-9185-8d0d7a8d0ebc",
+      "wordId": "c61c1dbf-66b2-4f1d-81a4-4776de653ece",
+      "english": "improve",
+      "chinese": "vt. 改良, 提高...的价值, 改善, 利用 vi. 变得更好, 增加",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1795748343781,
+      "day": "2026-11-27"
+    },
+    {
+      "id": "[\"f8e49853-abff-482d-a71b-eedecca590a1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\\\"]\",\"recognition\"]",
+      "sessionId": "f8e49853-abff-482d-a71b-eedecca590a1",
+      "deckId": "23474cb4-35b4-4059-9185-8d0d7a8d0ebc",
+      "wordId": "cf4af376-f1bb-481e-a625-1d8b90cccaa8",
+      "english": "astonish",
+      "chinese": "vt. 使惊讶",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1795748355842,
+      "day": "2026-11-27"
+    },
+    {
+      "id": "[\"b0363df2-8702-480b-9b3d-aed3e09442d1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\\\"]\",\"recognition\"]",
+      "sessionId": "b0363df2-8702-480b-9b3d-aed3e09442d1",
+      "deckId": "23474cb4-35b4-4059-9185-8d0d7a8d0ebc",
+      "wordId": "cf4af376-f1bb-481e-a625-1d8b90cccaa8",
+      "english": "astonish",
+      "chinese": "vt. 使惊讶",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1795772687351,
+      "day": "2026-11-27"
+    },
+    {
+      "id": "[\"b0363df2-8702-480b-9b3d-aed3e09442d1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\\\"]\",\"recognition\"]",
+      "sessionId": "b0363df2-8702-480b-9b3d-aed3e09442d1",
+      "deckId": "23474cb4-35b4-4059-9185-8d0d7a8d0ebc",
+      "wordId": "c61c1dbf-66b2-4f1d-81a4-4776de653ece",
+      "english": "improve",
+      "chinese": "vt. 改良, 提高...的价值, 改善, 利用 vi. 变得更好, 增加",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1795772689903,
+      "day": "2026-11-27"
     }
   ],
   "sessions": {
@@ -4136,6 +4421,28 @@
       "baseUpdatedAt": 1793267305688,
       "baseSignature": "{\"date\":\"2026-10-29\",\"title\":\"\",\"words\":[{\"english\":\"expect\",\"chinese\":\"vt. 预期, 盼望, 期待\",\"collocations\":\"\",\"notes\":\"\"},{\"english\":\"bowling\",\"chinese\":\"n. 保龄球\",\"collocations\":\"\",\"notes\":\"\"},{\"english\":\"toxic\",\"chinese\":\"a. 有毒的, 中毒的\",\"collocations\":\"\",\"notes\":\"\"},{\"english\":\"clue\",\"chinese\":\"n. 线索, 暗示 vt. 暗示, 提供线索\",\"collocations\":\"\",\"notes\":\"\"},{\"english\":\"rumor\",\"chinese\":\"n. 谣言, 传闻 vt. 谣传\",\"collocations\":\"\",\"notes\":\"\"}]}",
       "updatedAt": 1793268065164
+    },
+    "c1c5e4ec-fbab-4de2-b27a-62456d7e2078": {
+      "date": "2026-11-25",
+      "title": "",
+      "words": [
+        {
+          "id": "abcd9d67-cd8a-4f63-a632-659dae4cf9d0",
+          "english": "strategy",
+          "chinese": "n. 战略, 策略",
+          "collocations": "",
+          "notes": ""
+        },
+        {
+          "id": "d5a9bd03-aa13-4b1f-8512-bb782a22a881",
+          "english": "tolerate",
+          "chinese": "vt. 宽容, 容许, 有耐力"
+        }
+      ],
+      "deletedWords": [],
+      "baseUpdatedAt": 1795569672861,
+      "baseSignature": "{\"date\":\"2026-11-25\",\"title\":\"\",\"words\":[{\"english\":\"strategy\",\"chinese\":\"n. 战略, 策略\",\"collocations\":\"\",\"notes\":\"\"}]}",
+      "updatedAt": 1795600061341
     }
   },
   "preferences": {
