@@ -10,6 +10,7 @@ export function isSentence(value: unknown): value is Sentence {
     typeof item.english === 'string' &&
     item.english.trim() !== '' &&
     typeof item.chinese === 'string' &&
+    (item.category === undefined || typeof item.category === 'string') &&
     Number.isFinite(item.createdAt) &&
     Number.isFinite(item.updatedAt)
   )

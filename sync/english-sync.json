@@ -2,7 +2,7 @@
   "kind": "english-daily-decks",
   "version": 5,
   "scope": "full",
-  "exportedAt": "2026-11-27T09:58:53.180Z",
+  "exportedAt": "2026-12-04T09:47:59.689Z",
   "trash": [
     {
       "id": "e3c12131-8f86-4569-9506-29146a6ffa5e",
@@ -25,6 +25,51 @@
     }
   ],
   "mistakes": [
+    {
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "bf2f77b1-d692-48b4-8300-ef6cf4cf829e",
+      "deckDate": "2026-12-01",
+      "deckTitle": "",
+      "english": "crisis",
+      "chinese": "n. 危机, 危险期, 紧要关头",
+      "lastUnknownAt": 1796177558420
+    },
+    {
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "ff4ff2ce-74eb-41cd-a1e3-75c42444c665",
+      "deckDate": "2026-12-01",
+      "deckTitle": "",
+      "english": "tail",
+      "chinese": "n. 尾部, 后部, 辫子, 随员, 特务, 燕尾服, 踪迹, 限定继承(权) a. 在后面的, 从后面而来的, 限定继承的, 尾部的, 后部的 vt. 为...装尾, 附于其后, 尾随, 使搭牢, 跟踪, 监视 vi. 跟踪, 船尾搁浅",
+      "lastUnknownAt": 1796106322489
+    },
+    {
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "74f74448-6fa9-4573-ba9f-0fcb43c36d53",
+      "deckDate": "2026-11-30",
+      "deckTitle": "",
+      "english": "wire",
+      "chinese": "n. 电线, 电报, 电信, 铁丝网, 金属丝 vt. 用金属丝捆扎, 拍电报 vi. 打电报",
+      "lastUnknownAt": 1796032233663
+    },
+    {
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "c656642e-037f-49ab-a265-ce0db8398e8a",
+      "deckDate": "2026-11-30",
+      "deckTitle": "",
+      "english": "deposit",
+      "chinese": "n. 存款, 定金, 堆积物 vt. 存放, 堆积 vi. 沉淀",
+      "lastUnknownAt": 1796032216379
+    },
+    {
+      "deckId": "4af7956c-f9ad-4f59-b6a2-29144d0fa62f",
+      "wordId": "fb85b59d-ea61-4b8d-a1b1-7776e219e992",
+      "deckDate": "2026-11-27",
+      "deckTitle": "",
+      "english": "bound",
+      "chinese": "n. 跃, 回跳, 范围, 边界 a. 受约束的, 装有封面的, 有义务的, 关联的, 被束缚的, 准备去...的, 便秘的 vi. 跳跃, 弹起 vt. 使跳, 限制, 形成...的疆界 bind过去式和过去分词",
+      "lastUnknownAt": 1796008967031
+    },
     {
       "deckId": "23474cb4-35b4-4059-9185-8d0d7a8d0ebc",
       "wordId": "cf4af376-f1bb-481e-a625-1d8b90cccaa8",
@@ -243,10 +288,15 @@
     }
   ],
   "backupStatus": {
-    "exportedAt": "2026-11-27T09:58:53.180Z",
+    "exportedAt": "2026-12-04T09:47:59.689Z",
     "origin": "local",
     "snapshot": {
       "mistakes": {
+        "[\"124b67f6-dd16-46ac-a698-344c1263e205\",\"bf2f77b1-d692-48b4-8300-ef6cf4cf829e\",\"[\\\"crisis\\\",\\\"n. 危机, 危险期, 紧要关头\\\"]\"]": "214:299f5689",
+        "[\"124b67f6-dd16-46ac-a698-344c1263e205\",\"ff4ff2ce-74eb-41cd-a1e3-75c42444c665\",\"[\\\"tail\\\",\\\"n. 尾部, 后部, 辫子, 随员, 特务, 燕尾服, 踪迹, 限定继承(权) a. 在后面的, 从后面而来的, 限定继承的, 尾部的, 后部的 vt. 为...装尾, 附于其后, 尾随, 使搭牢, 跟踪, 监视 vi. 跟踪, 船尾搁浅\\\"]\"]": "315:5cfa55ba",
+        "[\"1138ef0a-f56f-46fd-9be6-7091015bb37a\",\"74f74448-6fa9-4573-ba9f-0fcb43c36d53\",\"[\\\"wire\\\",\\\"n. 电线, 电报, 电信, 铁丝网, 金属丝 vt. 用金属丝捆扎, 拍电报 vi. 打电报\\\"]\"]": "243:e2426e92",
+        "[\"1138ef0a-f56f-46fd-9be6-7091015bb37a\",\"c656642e-037f-49ab-a265-ce0db8398e8a\",\"[\\\"deposit\\\",\\\"n. 存款, 定金, 堆积物 vt. 存放, 堆积 vi. 沉淀\\\"]\"]": "231:1d373756",
+        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"fb85b59d-ea61-4b8d-a1b1-7776e219e992\",\"[\\\"bound\\\",\\\"n. 跃, 回跳, 范围, 边界 a. 受约束的, 装有封面的, 有义务的, 关联的, 被束缚的, 准备去...的, 便秘的 vi. 跳跃, 弹起 vt. 使跳, 限制, 形成...的疆界 bind过去式和过去分词\\\"]\"]": "304:ded8882e",
         "[\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\",\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\",\"[\\\"astonish\\\",\\\"vt. 使惊讶\\\"]\"]": "207:25cee8ca",
         "[\"c1c5e4ec-fbab-4de2-b27a-62456d7e2078\",\"abcd9d67-cd8a-4f63-a632-659dae4cf9d0\",\"[\\\"strategy\\\",\\\"n. 战略, 策略\\\"]\"]": "209:20becc2c",
         "[\"0af07316-fc75-4d33-ac1d-262ae0c75704\",\"921ddb94-305f-46ca-b86c-fdb188f015f8\",\"[\\\"tolerate\\\",\\\"vt. 宽容, 容许, 有耐力\\\"]\"]": "215:49fbabc4",
@@ -334,11 +384,144 @@
         "[\"0af07316-fc75-4d33-ac1d-262ae0c75704\",\"77683003-e3c2-4788-b8a8-1b484beeeff9\"]": "274:9c2c2822",
         "[\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\",\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\"]": "278:dccb50b",
         "[\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\",\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\"]": "230:a376d8e9",
-        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"fb85b59d-ea61-4b8d-a1b1-7776e219e992\"]": "225:9642da6",
-        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"c5f57d32-a0b5-4a3d-8ab9-10a29e939751\"]": "88:4c1e54dc",
-        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"5c02ba7c-ec12-41ea-8e1e-26fd7b0312bc\"]": "118:f75384d5"
+        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"fb85b59d-ea61-4b8d-a1b1-7776e219e992\"]": "322:c9d87d7f",
+        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"c5f57d32-a0b5-4a3d-8ab9-10a29e939751\"]": "183:340b8c71",
+        "[\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\",\"5c02ba7c-ec12-41ea-8e1e-26fd7b0312bc\"]": "213:a4192e66",
+        "[\"1138ef0a-f56f-46fd-9be6-7091015bb37a\",\"74f74448-6fa9-4573-ba9f-0fcb43c36d53\"]": "217:43e9ebcc",
+        "[\"1138ef0a-f56f-46fd-9be6-7091015bb37a\",\"d3429873-20bd-41b0-8609-d85890160e9f\"]": "196:5b4092a8",
+        "[\"1138ef0a-f56f-46fd-9be6-7091015bb37a\",\"c656642e-037f-49ab-a265-ce0db8398e8a\"]": "251:2b93e30e",
+        "[\"1138ef0a-f56f-46fd-9be6-7091015bb37a\",\"cbdb9b81-3ba0-4d37-9665-9cb5c7609009\"]": "219:7845901b",
+        "[\"1138ef0a-f56f-46fd-9be6-7091015bb37a\",\"5bdc6572-0d37-464d-9b9e-a88bdc26c8c6\"]": "189:9156fdb6",
+        "[\"124b67f6-dd16-46ac-a698-344c1263e205\",\"a7446522-a3b5-4d57-a1e2-619bdedba274\"]": "182:b5a98347",
+        "[\"124b67f6-dd16-46ac-a698-344c1263e205\",\"ff4ff2ce-74eb-41cd-a1e3-75c42444c665\"]": "289:40206ff7",
+        "[\"124b67f6-dd16-46ac-a698-344c1263e205\",\"80f1d38a-8917-4311-9e6d-73e874be3d9c\"]": "186:9fdcc5d2",
+        "[\"124b67f6-dd16-46ac-a698-344c1263e205\",\"988b13f2-b1d3-458c-a50c-8cdb6beb3209\"]": "193:812e6d7",
+        "[\"124b67f6-dd16-46ac-a698-344c1263e205\",\"bf2f77b1-d692-48b4-8300-ef6cf4cf829e\"]": "228:13202913",
+        "[\"124b67f6-dd16-46ac-a698-344c1263e205\",\"a98c3e3a-2266-4a1d-97d2-05f6bb96e839\"]": "180:f957ef75",
+        "[\"180bef00-2c22-4c53-aca1-03196e78656f\",\"ad09b857-aa14-408d-bb9b-7b9831996e73\"]": "196:589687c5",
+        "[\"180bef00-2c22-4c53-aca1-03196e78656f\",\"66455c7e-4bdd-4351-8f2e-80fcf88688c1\"]": "201:c8a17df4",
+        "[\"c9e86aab-72a1-4608-9814-db2ea3d9493c\",\"d180f697-5c07-49e5-8e1d-561222c6ce76\"]": "218:a5d29725",
+        "[\"c9e86aab-72a1-4608-9814-db2ea3d9493c\",\"5c8df53e-1c46-441f-aa22-382cbd93c04c\"]": "186:20cc9727",
+        "[\"c9e86aab-72a1-4608-9814-db2ea3d9493c\",\"fbad0029-2deb-471e-b13b-bf86ecc34d25\"]": "197:749f0e67",
+        "[\"bb0a5315-6089-40a9-ba9f-05cf8c7f6f72\",\"d4174ebe-908a-4b84-8685-9b2bd56c477f\"]": "105:f0cebcf8"
       },
       "sentences": {
+        "c42c4acb-c8cf-4bbf-83d7-55a67a2af255": "157:38d78f6d",
+        "0748ea69-16db-44b6-b369-3be38101fe88": "157:569bec40",
+        "f3631087-63a6-4518-b4ea-536bf3708a1c": "148:9de0a1f7",
+        "c5d7caff-76cc-469b-86f7-544e57f72d9a": "144:eed9820c",
+        "04c71812-90be-4c89-bde6-af5efcf48d20": "156:647900b2",
+        "10816ee2-5271-45d3-843e-5f9ad60b9321": "157:7ae57e44",
+        "8e907422-df31-432f-93be-9f92d30ebc4c": "182:cd9fb29b",
+        "7208f536-4d1b-48ea-9407-e8b25c1562b6": "170:ad38fb64",
+        "ca4abf3e-6128-4f50-9e63-753d7f86ad22": "162:ff4d0368",
+        "46f77d16-e624-4538-95a1-a67560d330d9": "160:8dd76ad4",
+        "77ea4364-cc2b-40f4-998e-5ad41da1d8ed": "159:e653fa49",
+        "c7d3b42b-3c57-4919-a4e2-91729b634055": "151:358d7fcf",
+        "4124c52f-aebd-44fc-a165-ac54e8d91dc7": "184:f37012c0",
+        "b280f236-2323-4cbb-ad61-7cdfb610c7a2": "174:ec15fc5b",
+        "5e0a77b6-f88c-449c-9eac-b1f5e38857cd": "176:f397043a",
+        "6e413159-152f-46df-a7de-a958f9864653": "176:587d4b2c",
+        "8edbb279-dcae-48d6-a0c6-f392ac382091": "159:51ea5ed0",
+        "10e05d2f-f536-4b4a-8413-3fc374b25e7b": "148:70a997e6",
+        "c4a80dfa-4896-4f86-b02f-23062d2f8830": "175:ccabd8cb",
+        "f8bc1a83-b8f6-4937-b5ef-f04e86626d22": "167:4a3889b2",
+        "54250d49-1687-467a-a199-e5187174dd7d": "144:28efbc32",
+        "32a03739-39bd-4407-99dd-fdfdf3b37a90": "161:757e032e",
+        "02e754d4-329d-475d-af92-b570b410c3e7": "150:2c4ace9a",
+        "1e4ed269-c049-4d21-b407-3b7d70594729": "155:2e6c5ba",
+        "26943faa-cc07-46f8-a39e-471cc4cf3eed": "138:d68073d7",
+        "64410b8d-ebd5-4423-8636-73050a658d0c": "146:cbd51324",
+        "f3e86528-d89f-4108-866a-656b035074e7": "156:c17fbfce",
+        "56c82fd8-d6a5-427f-9aca-0c7be87867f6": "158:11eb0bc2",
+        "ce5b98f9-3d54-47d2-8502-e20cfc94c0d1": "152:7b4a855a",
+        "d687e8a1-b294-4272-84ff-2ab29f168501": "152:e80be83f",
+        "18e1a3d8-cb10-439d-afcd-ab9fa043cdee": "145:a7660caa",
+        "a149acad-85e2-4b55-a69c-14ad8475d072": "148:9a787671",
+        "eabf5a9e-03cf-4aa2-b81f-8b632ea35a0d": "146:ddeb0819",
+        "73fc3b7d-bee1-4971-93be-c586f959ebff": "172:3abb2a3b",
+        "f03bd702-3b64-4559-a34c-6917e9ea2224": "163:2ccdf8b1",
+        "d6b31e25-068a-42e5-8708-271dfd87ae1a": "171:23f5eb0",
+        "d8bc17a5-0302-4be6-9c49-8ebaa052ba0d": "144:57f663e6",
+        "acba5e2a-86d8-43b2-a866-220877f2289c": "148:1cfa41e0",
+        "f14b8690-5b8d-4304-b6c2-1d6b3cb0a28d": "158:704cccae",
+        "40de4166-0c4f-40a7-803c-7d4c194a0b93": "141:1036284a",
+        "01246ba1-a447-4d47-bc02-9d169aa91da1": "143:9f65d932",
+        "f5baed9c-836b-4f03-b3b7-3cdf2a95b367": "143:9bf9af83",
+        "61ea7b40-4315-46a1-b68d-2d32cfa072ab": "144:4160eade",
+        "8a7f8588-37d4-4573-b423-4ecbcda21c2b": "156:8f7e72cd",
+        "ec650b3e-5f3a-4971-860b-6eb4e3f671c4": "155:e50d5106",
+        "4bbeb7db-894e-4c34-bbb9-111e92a6597d": "148:156ff33c",
+        "dc6f8c95-6246-4df1-a10c-d76ec51bbd1e": "143:b5547715",
+        "0b6007e7-9a24-412f-8a64-b71d504af406": "153:8e666e18",
+        "573aea04-75bf-4138-842e-32303221ac24": "150:d386baff",
+        "30ab8e74-e434-44f2-bc62-d0d3e54e9b2e": "166:5009729",
+        "73af8172-d3b8-4bdb-b016-1faaf8546aea": "140:250d965",
+        "d1df86a6-2fbd-420d-9901-d0937d8c00b8": "176:c6291676",
+        "001373f0-0f66-4cbb-ba2d-7edb66fdeede": "158:76485991",
+        "c5f72c54-5626-475a-95c5-cc690f4d028d": "158:9dcce242",
+        "00b67f09-087b-4396-8158-a77300c2d7fb": "151:651d1a1c",
+        "98ca7b51-44d7-49ea-a529-27a0531075ed": "157:d29b0a35",
+        "c1f7c85b-56e6-4b5f-97dc-8954346ff0fb": "175:45316da3",
+        "7111ea7b-8049-47f2-a004-761e3b2bf3d2": "141:57493080",
+        "62186de4-4e81-45a1-8228-b2685e0d76b3": "174:924dc81d",
+        "af2e67d7-4b88-4b34-8879-8f27df31d85b": "163:53ea0d41",
+        "381eff46-7008-4edd-a8a4-e7ebff6a4e09": "153:f7bb172",
+        "488389ba-07ca-42fa-91d0-9080c2dc7c69": "139:8f2ee087",
+        "0c37ba2c-d459-4717-a8ff-72451ba8f30b": "138:cf815038",
+        "8fde425b-4319-49e2-9708-25aa1b135508": "152:6876a0cf",
+        "79e25050-6a9d-45b4-baa5-d9bdb30202a4": "139:a1312f35",
+        "ec4af71b-135a-4a56-b3e9-b9e09eaf244f": "140:cd8f2c88",
+        "e7520b48-0c8c-4d9d-98dc-28d5a4bd474b": "151:3c30ef87",
+        "fb213344-13ec-48c9-b8d7-ea289be1fa0d": "152:546ad5b9",
+        "77404446-ac48-4eac-8808-40bfd0dce607": "148:3bb5dd76",
+        "5ff04e4d-0549-4d60-9bc8-296994285778": "143:2f4308e5",
+        "a945f084-306e-4a15-b035-892b0431cbca": "137:e9381f50",
+        "b874b52c-2d27-4404-9fcc-ac2d263084fc": "146:b8f0e2d9",
+        "815965c8-9741-4db2-828a-c677f0b2237f": "141:75c517b3",
+        "3153ed2b-92a3-43a9-9024-586cd8d9d997": "141:df7f18dd",
+        "28d70683-b0ce-4f88-b17d-c6e015f82077": "145:fba9b600",
+        "7062366e-6ac2-4ccf-9169-7f2b2b87efc1": "144:8d25f3a6",
+        "a4b1fae5-49ae-4f7a-adf2-44d6be2b95a5": "134:f29b7e0a",
+        "31451be0-20a3-45f2-aa30-1179d8161c64": "136:c61d3fc4",
+        "4347faf7-a8bb-442d-bd04-6e05b9c6f27a": "141:d45c62a4",
+        "3b4128e1-f708-4cc4-93c7-a68f19ec22e3": "145:a28df940",
+        "89384d8c-faec-4dcb-8906-a223c766e3de": "147:2f97024e",
+        "bdda4535-9794-4ff4-93da-596d7ba8e9d2": "137:4980b7dc",
+        "0ae786cd-2d95-4f4d-ad60-e0d409c74af4": "144:f5235e03",
+        "c69f50ca-144b-4e88-bcc3-22a884d6d359": "136:6bd4feef",
+        "b51d08a5-6f24-41f4-8120-8b95322737c7": "132:ee3c57d5",
+        "6db4391d-bb8f-400e-b80f-998c83f822c6": "137:2b860285",
+        "4de98ab4-4d07-4a1d-b7ee-b402bc853af6": "138:2e3ab637",
+        "0928ab0f-1c4c-4ad0-9f78-632da127d311": "147:ff5e77ae",
+        "affd34d2-72bc-43ab-98b1-2e981ab8a086": "146:4e53981f",
+        "40cc1992-14ea-4320-b0d0-1eceae4c8dc9": "146:43a19eed",
+        "79beb7d8-ab14-410f-871a-b14008f2feeb": "148:b6cbd353",
+        "ce695d87-8570-491b-9530-16b231ab2561": "133:848d0e2f",
+        "166e4776-43e4-49cb-b784-013d00afc4c0": "142:5e5803da",
+        "68e2b9d2-ef21-47ec-8b49-98ea3b6b9eaa": "139:1dc54f66",
+        "b8af19ce-373c-4691-8c42-98fa8e26e80a": "145:292f16b4",
+        "76050780-d608-46a8-8133-1100a347e75a": "141:7bfa00e6",
+        "2e438753-cef2-4684-a2e8-c2145d83cf17": "154:6daa5be3",
+        "4ee151ca-af58-4031-b596-e9c5792a5c9d": "152:f320daa1",
+        "5b184626-fb3d-4143-9d8d-415f660e2969": "151:79d06117",
+        "219dc424-a585-45f0-b457-822cc4cb019f": "143:3371aec0",
+        "e4a2724f-a58d-46b7-871f-4b063fe2e4e5": "147:6c64fc7a",
+        "8b8e83fb-bf71-480e-b714-0ed10117956d": "148:678f8b4a",
+        "26492bc4-c2ad-481f-a425-0cc24193d7c8": "139:f4d5d7aa",
+        "a0b30345-ee2c-4e25-980d-22cf709f8c83": "145:df1ccc13",
+        "64e5add0-91ce-4fe0-acbf-df2fe90f40a9": "153:aaf115d9",
+        "9ef9f78c-54af-4c48-a7e2-40c991473b8f": "148:d3d3169",
+        "e8fa43bc-892e-4593-a2ca-fe10c8c97284": "142:df7a5a4e",
+        "a721234e-e565-4f5a-8255-14017bd4522f": "139:e25e2291",
+        "f5ac5d4d-6d03-4fdd-8844-872686759133": "139:461a38c1",
+        "35d00433-1b17-4ef5-9a0f-36c706f790ad": "152:31353b6c",
+        "4c337a07-fff6-4812-aa3a-05a32fc0ffaf": "135:4a162205",
+        "11b8a6a8-d5d6-46a6-9af8-5b645685b938": "150:5de5b636",
+        "fc2dc82f-04fc-4769-acd2-742d65fabde7": "147:ce9513b",
+        "e572d3da-6a57-4882-86b8-67ee7cece718": "138:6c3423a5",
+        "e41b4aac-a053-4a16-9691-7a6f52506d6a": "135:2008d75b",
+        "d06bcdef-b59f-447b-80c3-f7186b17693d": "140:c644f3a6",
         "e03a4066-18b4-41d9-8813-319f698e6f5e": "126:8ad700b2",
         "3ce51954-6075-4c78-a4bd-da9ad3c77ab1": "210:d32a5c0b",
         "3b3bbb94-1ad0-4ee7-a433-513f8285c18c": "177:f67ad6b2",
@@ -348,6 +531,7 @@
         "80f9df2d-eba1-4ac4-90b7-43a1377a9f65": "158:58fb010c"
       },
       "phrases": {
+        "6c231c81-a3da-4393-b393-a35ea139c9a7": "111:6630eb88",
         "cdd291b6-5aa0-4723-a6c4-e9d4ec6b5152": "116:6899ce1b",
         "86170267-6cc2-40df-8215-b067f29b29d9": "112:5b2348ae",
         "17c15166-2759-4444-b704-dbb1cb5656c4": "106:8e3aa236"
@@ -375,9 +559,22 @@
         "c1c5e4ec-fbab-4de2-b27a-62456d7e2078": "83:b699f889",
         "0af07316-fc75-4d33-ac1d-262ae0c75704": "122:454b9828",
         "23474cb4-35b4-4059-9185-8d0d7a8d0ebc": "122:4547854a",
-        "4af7956c-f9ad-4f59-b6a2-29144d0fa62f": "161:e887a523"
+        "4af7956c-f9ad-4f59-b6a2-29144d0fa62f": "161:e887a523",
+        "1138ef0a-f56f-46fd-9be6-7091015bb37a": "239:34bd1136",
+        "124b67f6-dd16-46ac-a698-344c1263e205": "278:a7ee693f",
+        "180bef00-2c22-4c53-aca1-03196e78656f": "122:58ec0381",
+        "c9e86aab-72a1-4608-9814-db2ea3d9493c": "161:b04b8e8f",
+        "bb0a5315-6089-40a9-ba9f-05cf8c7f6f72": "83:93a5b208"
       },
       "records": [
+        "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"5bdc6572-0d37-464d-9b9e-a88bdc26c8c6\\\"]\",\"recognition\"]",
+        "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"74f74448-6fa9-4573-ba9f-0fcb43c36d53\\\"]\",\"recognition\"]",
+        "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"c656642e-037f-49ab-a265-ce0db8398e8a\\\"]\",\"recognition\"]",
+        "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"cbdb9b81-3ba0-4d37-9665-9cb5c7609009\\\"]\",\"recognition\"]",
+        "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"d3429873-20bd-41b0-8609-d85890160e9f\\\"]\",\"recognition\"]",
+        "[\"01d64dcd-2802-4e3d-8761-dc9d9be31c91\",\"[\\\"initial\\\",\\\"english\\\",\\\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\\\",\\\"5c02ba7c-ec12-41ea-8e1e-26fd7b0312bc\\\"]\",\"recognition\"]",
+        "[\"01d64dcd-2802-4e3d-8761-dc9d9be31c91\",\"[\\\"initial\\\",\\\"english\\\",\\\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\\\",\\\"c5f57d32-a0b5-4a3d-8ab9-10a29e939751\\\"]\",\"recognition\"]",
+        "[\"01d64dcd-2802-4e3d-8761-dc9d9be31c91\",\"[\\\"initial\\\",\\\"english\\\",\\\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\\\",\\\"fb85b59d-ea61-4b8d-a1b1-7776e219e992\\\"]\",\"recognition\"]",
         "[\"036e23a2-79f0-47fe-8648-5f7963b52dd1\",\"[\\\"initial\\\",\\\"english\\\",\\\"4a7f434c-3b30-48d1-861b-bc18bf685e8b\\\",\\\"c45304d9-4a70-4a7f-9e2b-548540114105\\\"]\",\"recognition\"]",
         "[\"06acdbd7-0fee-4d16-ade0-3ca1b5d224ea\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"2d232a76-952d-4d84-a0c2-6ccea24192de\\\"]\",\"recognition\"]",
         "[\"06acdbd7-0fee-4d16-ade0-3ca1b5d224ea\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"31431b2b-9ce8-4b72-a68d-7ced79ee3278\\\"]\",\"recognition\"]",
@@ -390,6 +587,11 @@
         "[\"083eb2c5-be91-4a43-827e-b558a8af28b5\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"819e2378-a1af-4801-817d-4f2bcc246bd8\\\"]\",\"recognition\"]",
         "[\"083eb2c5-be91-4a43-827e-b558a8af28b5\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"8a82b5e1-3d24-4fb7-b20a-26ca6d18a92f\\\"]\",\"recognition\"]",
         "[\"083eb2c5-be91-4a43-827e-b558a8af28b5\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"d1240487-4708-4f3b-bf07-27c3ed84b169\\\"]\",\"recognition\"]",
+        "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"5bdc6572-0d37-464d-9b9e-a88bdc26c8c6\\\"]\",\"recognition\"]",
+        "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"74f74448-6fa9-4573-ba9f-0fcb43c36d53\\\"]\",\"recognition\"]",
+        "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"c656642e-037f-49ab-a265-ce0db8398e8a\\\"]\",\"recognition\"]",
+        "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"cbdb9b81-3ba0-4d37-9665-9cb5c7609009\\\"]\",\"recognition\"]",
+        "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"d3429873-20bd-41b0-8609-d85890160e9f\\\"]\",\"recognition\"]",
         "[\"12b6e110-1163-4e2f-8ef0-c4e5ee0dab5f\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"2d232a76-952d-4d84-a0c2-6ccea24192de\\\"]\",\"recognition\"]",
         "[\"12b6e110-1163-4e2f-8ef0-c4e5ee0dab5f\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"31431b2b-9ce8-4b72-a68d-7ced79ee3278\\\"]\",\"recognition\"]",
         "[\"12b6e110-1163-4e2f-8ef0-c4e5ee0dab5f\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"44371687-c83d-4fa4-9c52-b6a134aea087\\\"]\",\"recognition\"]",
@@ -431,6 +633,8 @@
         "[\"25412ada-3ef4-47dc-9320-8d506061a188\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"f4d3ef4b-e870-425d-87fb-cad08eda0085\\\"]\",\"recognition\"]",
         "[\"3735cfff-6a9c-4c55-bda6-1783041d0144\",\"[\\\"initial\\\",\\\"english\\\",\\\"7c99d809-de62-4fe6-971a-121bfcd919a3\\\",\\\"22ba2bf7-cc7d-4267-93bb-dd67d80ce5b5\\\"]\",\"recognition\"]",
         "[\"3735cfff-6a9c-4c55-bda6-1783041d0144\",\"[\\\"initial\\\",\\\"english\\\",\\\"7c99d809-de62-4fe6-971a-121bfcd919a3\\\",\\\"ef86ead5-1507-4694-acd2-0cca8d07828b\\\"]\",\"recognition\"]",
+        "[\"39d6e6b3-9269-4046-b557-2553f9424f16\",\"[\\\"initial\\\",\\\"english\\\",\\\"180bef00-2c22-4c53-aca1-03196e78656f\\\",\\\"66455c7e-4bdd-4351-8f2e-80fcf88688c1\\\"]\",\"recognition\"]",
+        "[\"39d6e6b3-9269-4046-b557-2553f9424f16\",\"[\\\"initial\\\",\\\"english\\\",\\\"180bef00-2c22-4c53-aca1-03196e78656f\\\",\\\"ad09b857-aa14-408d-bb9b-7b9831996e73\\\"]\",\"recognition\"]",
         "[\"3eafaaa1-c48a-40cc-a69e-538228aa6fcb\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"2d232a76-952d-4d84-a0c2-6ccea24192de\\\"]\",\"recognition\"]",
         "[\"3eafaaa1-c48a-40cc-a69e-538228aa6fcb\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"31431b2b-9ce8-4b72-a68d-7ced79ee3278\\\"]\",\"recognition\"]",
         "[\"3eafaaa1-c48a-40cc-a69e-538228aa6fcb\",\"[\\\"initial\\\",\\\"english\\\",\\\"8bad7cda-39b4-44bb-958e-ae01e6b3eaa2\\\",\\\"44371687-c83d-4fa4-9c52-b6a134aea087\\\"]\",\"recognition\"]",
@@ -497,6 +701,12 @@
         "[\"9fcee3a0-5b27-4039-a151-480c013095e5\",\"[\\\"initial\\\",\\\"english\\\",\\\"48ba1ee5-cdd4-421a-81bd-eb23d5881097\\\",\\\"e4072acf-71c5-48df-9490-0c1e6257e9da\\\"]\",\"recognition\"]",
         "[\"a0b28d86-e924-4fa1-884e-df7aeaf120de\",\"[\\\"initial\\\",\\\"english\\\",\\\"48ba1ee5-cdd4-421a-81bd-eb23d5881097\\\",\\\"2f8430f1-286b-494e-9dce-a5eae3fa18d2\\\"]\",\"recognition\"]",
         "[\"a0b28d86-e924-4fa1-884e-df7aeaf120de\",\"[\\\"initial\\\",\\\"english\\\",\\\"48ba1ee5-cdd4-421a-81bd-eb23d5881097\\\",\\\"e4072acf-71c5-48df-9490-0c1e6257e9da\\\"]\",\"recognition\"]",
+        "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"80f1d38a-8917-4311-9e6d-73e874be3d9c\\\"]\",\"recognition\"]",
+        "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"988b13f2-b1d3-458c-a50c-8cdb6beb3209\\\"]\",\"recognition\"]",
+        "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"a7446522-a3b5-4d57-a1e2-619bdedba274\\\"]\",\"recognition\"]",
+        "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"a98c3e3a-2266-4a1d-97d2-05f6bb96e839\\\"]\",\"recognition\"]",
+        "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"bf2f77b1-d692-48b4-8300-ef6cf4cf829e\\\"]\",\"recognition\"]",
+        "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"ff4ff2ce-74eb-41cd-a1e3-75c42444c665\\\"]\",\"recognition\"]",
         "[\"a98511ca-40eb-4123-9995-b2656784d0eb\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"05f2bd25-ab37-4c04-ae4a-1db48b3b2f53\\\"]\",\"recognition\"]",
         "[\"a98511ca-40eb-4123-9995-b2656784d0eb\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"2d8bc3da-3142-44f8-bfae-b098aa3d22c7\\\"]\",\"recognition\"]",
         "[\"b0363df2-8702-480b-9b3d-aed3e09442d1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\\\"]\",\"recognition\"]",
@@ -527,6 +737,10 @@
         "[\"ce175324-0548-4a69-b0e9-4092f1db0156\",\"[\\\"retry\\\",\\\"english\\\",\\\"b8762b1a-5623-4c5d-82a5-11858cfdaaa5\\\",\\\"9c386ca7-c8d2-4e7d-94b6-a7db4d2e5c2d\\\"]\",\"recognition\"]",
         "[\"d62fad43-633b-43bb-af3e-6bbeda15307e\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\\\"]\",\"recognition\"]",
         "[\"d62fad43-633b-43bb-af3e-6bbeda15307e\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\\\"]\",\"recognition\"]",
+        "[\"da8fa01e-4400-43dc-8f8d-8746589bfb8d\",\"[\\\"initial\\\",\\\"english\\\",\\\"c9e86aab-72a1-4608-9814-db2ea3d9493c\\\",\\\"5c8df53e-1c46-441f-aa22-382cbd93c04c\\\"]\",\"recognition\"]",
+        "[\"da8fa01e-4400-43dc-8f8d-8746589bfb8d\",\"[\\\"initial\\\",\\\"english\\\",\\\"c9e86aab-72a1-4608-9814-db2ea3d9493c\\\",\\\"d180f697-5c07-49e5-8e1d-561222c6ce76\\\"]\",\"recognition\"]",
+        "[\"da8fa01e-4400-43dc-8f8d-8746589bfb8d\",\"[\\\"initial\\\",\\\"english\\\",\\\"c9e86aab-72a1-4608-9814-db2ea3d9493c\\\",\\\"fbad0029-2deb-471e-b13b-bf86ecc34d25\\\"]\",\"recognition\"]",
+        "[\"dc9a7bb7-98cd-45ff-a9dc-5ba59787e4cc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"74f74448-6fa9-4573-ba9f-0fcb43c36d53\\\"]\",\"recognition\"]",
         "[\"dfe521c0-a8dc-45e4-bbae-585dc5a6caf5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"053d3338-dae4-4650-a3d9-c5cc7817a15b\\\"]\",\"recognition\"]",
         "[\"dfe521c0-a8dc-45e4-bbae-585dc5a6caf5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"1a05b345-325e-4afa-980d-850aaf6674b3\\\"]\",\"recognition\"]",
         "[\"dfe521c0-a8dc-45e4-bbae-585dc5a6caf5\",\"[\\\"initial\\\",\\\"english\\\",\\\"09f508c8-dadd-4ea6-a05a-a02f60f4687b\\\",\\\"2cd4d9c2-ab23-464e-9b9c-de9587867bde\\\"]\",\"recognition\"]",
@@ -536,6 +750,10 @@
         "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"05f2bd25-ab37-4c04-ae4a-1db48b3b2f53\\\"]\",\"recognition\"]",
         "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"2d8bc3da-3142-44f8-bfae-b098aa3d22c7\\\"]\",\"recognition\"]",
         "[\"e5fe6faa-7f94-4557-9f96-7adb08ff35d4\",\"[\\\"initial\\\",\\\"english\\\",\\\"1fa636c1-f6c6-4c43-9fe7-1ea0ea8949b1\\\",\\\"f9d867fe-5148-4113-90cf-47edebba3527\\\"]\",\"recognition\"]",
+        "[\"ebac5a63-d171-4c30-986f-2c8e98841cf7\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"80f1d38a-8917-4311-9e6d-73e874be3d9c\\\"]\",\"recognition\"]",
+        "[\"ebac5a63-d171-4c30-986f-2c8e98841cf7\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"988b13f2-b1d3-458c-a50c-8cdb6beb3209\\\"]\",\"recognition\"]",
+        "[\"ebac5a63-d171-4c30-986f-2c8e98841cf7\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"a7446522-a3b5-4d57-a1e2-619bdedba274\\\"]\",\"recognition\"]",
+        "[\"ebac5a63-d171-4c30-986f-2c8e98841cf7\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"ff4ff2ce-74eb-41cd-a1e3-75c42444c665\\\"]\",\"recognition\"]",
         "[\"f8e49853-abff-482d-a71b-eedecca590a1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"c61c1dbf-66b2-4f1d-81a4-4776de653ece\\\"]\",\"recognition\"]",
         "[\"f8e49853-abff-482d-a71b-eedecca590a1\",\"[\\\"initial\\\",\\\"english\\\",\\\"23474cb4-35b4-4059-9185-8d0d7a8d0ebc\\\",\\\"cf4af376-f1bb-481e-a625-1d8b90cccaa8\\\"]\",\"recognition\"]",
         "[\"fb7d53c8-21ba-4921-8dfe-a9130f715bb9\",\"[\\\"initial\\\",\\\"english\\\",\\\"269fecd4-00b8-4ea2-84a6-7db9ffb2d8e4\\\",\\\"2c3f6b45-634a-4a0a-9a4d-ffc222e32d0c\\\"]\",\"recognition\"]",
@@ -564,7 +782,7 @@
       "trash": {
         "e3c12131-8f86-4569-9506-29146a6ffa5e": "313:7960f50a"
       },
-      "preferences": "311:15acf817"
+      "preferences": "311:f9801ae1"
     }
   },
   "decks": [
@@ -1457,24 +1675,1183 @@
           "chinese": "n. 跃, 回跳, 范围, 边界 a. 受约束的, 装有封面的, 有义务的, 关联的, 被束缚的, 准备去...的, 便秘的 vi. 跳跃, 弹起 vt. 使跳, 限制, 形成...的疆界 bind过去式和过去分词",
           "collocations": [
             "It is bound to happen."
-          ]
+          ],
+          "familiarity": "unknown",
+          "reviewedAt": 1796008967031,
+          "reviewStage": 0,
+          "scheduledOn": "2026-11-30",
+          "nextReviewDate": "2026-12-01"
         },
         {
           "id": "c5f57d32-a0b5-4a3d-8ab9-10a29e939751",
           "english": "hometown",
-          "chinese": "n. 故乡, 家乡"
+          "chinese": "n. 故乡, 家乡",
+          "familiarity": "known",
+          "reviewedAt": 1796008942608,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-30",
+          "nextReviewDate": "2026-12-01"
         },
         {
           "id": "5c02ba7c-ec12-41ea-8e1e-26fd7b0312bc",
           "english": "sponsor",
-          "chinese": "n. 保证人, 赞助者, 发起者, 倡议者, 教父 vt. 发起, 赞助, 倡议"
+          "chinese": "n. 保证人, 赞助者, 发起者, 倡议者, 教父 vt. 发起, 赞助, 倡议",
+          "familiarity": "known",
+          "reviewedAt": 1796008971065,
+          "reviewStage": 1,
+          "scheduledOn": "2026-11-30",
+          "nextReviewDate": "2026-12-01"
         }
       ],
       "createdAt": 1795772781768,
-      "updatedAt": 1795773260259
+      "updatedAt": 1796008971065
+    },
+    {
+      "id": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "date": "2026-11-30",
+      "title": "",
+      "words": [
+        {
+          "id": "74f74448-6fa9-4573-ba9f-0fcb43c36d53",
+          "english": "wire",
+          "chinese": "n. 电线, 电报, 电信, 铁丝网, 金属丝 vt. 用金属丝捆扎, 拍电报 vi. 打电报",
+          "familiarity": "known",
+          "reviewedAt": 1796091560356,
+          "reviewStage": 1,
+          "scheduledOn": "2026-12-01",
+          "nextReviewDate": "2026-12-02"
+        },
+        {
+          "id": "d3429873-20bd-41b0-8609-d85890160e9f",
+          "english": "transaction",
+          "chinese": "n. 交易, 办理, 学报, 和解协议",
+          "familiarity": "known",
+          "reviewedAt": 1796091547080,
+          "reviewStage": 2,
+          "scheduledOn": "2026-12-01",
+          "nextReviewDate": "2026-12-04"
+        },
+        {
+          "id": "c656642e-037f-49ab-a265-ce0db8398e8a",
+          "english": "deposit",
+          "chinese": "n. 存款, 定金, 堆积物 vt. 存放, 堆积 vi. 沉淀",
+          "collocations": [
+            "I'd like to make a deposit"
+          ],
+          "familiarity": "known",
+          "reviewedAt": 1796091539234,
+          "reviewStage": 1,
+          "scheduledOn": "2026-12-01",
+          "nextReviewDate": "2026-12-02"
+        },
+        {
+          "id": "cbdb9b81-3ba0-4d37-9665-9cb5c7609009",
+          "english": "shelter",
+          "chinese": "n. 庇护所, 避难所, 庇护, 隐蔽处, 掩蔽 vt. 庇护, 保护, 隐匿 vi. 躲避",
+          "familiarity": "known",
+          "reviewedAt": 1796091555317,
+          "reviewStage": 2,
+          "scheduledOn": "2026-12-01",
+          "nextReviewDate": "2026-12-04"
+        },
+        {
+          "id": "5bdc6572-0d37-464d-9b9e-a88bdc26c8c6",
+          "english": "hurricane",
+          "chinese": "n. 飓风, 暴风, 暴风雨",
+          "familiarity": "known",
+          "reviewedAt": 1796091551716,
+          "reviewStage": 2,
+          "scheduledOn": "2026-12-01",
+          "nextReviewDate": "2026-12-04"
+        }
+      ],
+      "createdAt": 1796019114108,
+      "updatedAt": 1796091560356
+    },
+    {
+      "id": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "date": "2026-12-01",
+      "title": "",
+      "words": [
+        {
+          "id": "a7446522-a3b5-4d57-a1e2-619bdedba274",
+          "english": "superhero",
+          "chinese": "n. 超级英雄",
+          "familiarity": "known",
+          "reviewedAt": 1796177574155,
+          "reviewStage": 2,
+          "scheduledOn": "2026-12-02",
+          "nextReviewDate": "2026-12-05"
+        },
+        {
+          "id": "ff4ff2ce-74eb-41cd-a1e3-75c42444c665",
+          "english": "tail",
+          "chinese": "n. 尾部, 后部, 辫子, 随员, 特务, 燕尾服, 踪迹, 限定继承(权) a. 在后面的, 从后面而来的, 限定继承的, 尾部的, 后部的 vt. 为...装尾, 附于其后, 尾随, 使搭牢, 跟踪, 监视 vi. 跟踪, 船尾搁浅",
+          "familiarity": "known",
+          "reviewedAt": 1796177577080,
+          "reviewStage": 1,
+          "scheduledOn": "2026-12-02",
+          "nextReviewDate": "2026-12-03"
+        },
+        {
+          "id": "80f1d38a-8917-4311-9e6d-73e874be3d9c",
+          "english": "patience",
+          "chinese": "n. 耐性, 忍耐，耐心",
+          "familiarity": "known",
+          "reviewedAt": 1796177579584,
+          "reviewStage": 2,
+          "scheduledOn": "2026-12-02",
+          "nextReviewDate": "2026-12-05"
+        },
+        {
+          "id": "988b13f2-b1d3-458c-a50c-8cdb6beb3209",
+          "english": "superpower",
+          "chinese": "n. 超级强权, 超级大国，超能力",
+          "familiarity": "known",
+          "reviewedAt": 1796177583333,
+          "reviewStage": 2,
+          "scheduledOn": "2026-12-02",
+          "nextReviewDate": "2026-12-05"
+        },
+        {
+          "id": "bf2f77b1-d692-48b4-8300-ef6cf4cf829e",
+          "english": "crisis",
+          "chinese": "n. 危机, 危险期, 紧要关头",
+          "collocations": [
+            "A family in crisis"
+          ],
+          "familiarity": "unknown",
+          "reviewedAt": 1796177558420,
+          "reviewStage": 0,
+          "scheduledOn": "2026-12-02",
+          "nextReviewDate": "2026-12-03"
+        },
+        {
+          "id": "a98c3e3a-2266-4a1d-97d2-05f6bb96e839",
+          "english": "antigravity",
+          "chinese": "反重力",
+          "familiarity": "known",
+          "reviewedAt": 1796177570684,
+          "reviewStage": 1,
+          "scheduledOn": "2026-12-02",
+          "nextReviewDate": "2026-12-03"
+        }
+      ],
+      "createdAt": 1796091628702,
+      "updatedAt": 1796177583333
+    },
+    {
+      "id": "180bef00-2c22-4c53-aca1-03196e78656f",
+      "date": "2026-12-02",
+      "title": "",
+      "words": [
+        {
+          "id": "ad09b857-aa14-408d-bb9b-7b9831996e73",
+          "english": "feather",
+          "chinese": "n. 羽毛 vi. 长羽毛 vt. 用羽毛装饰",
+          "familiarity": "known",
+          "reviewedAt": 1796279451204,
+          "reviewStage": 1,
+          "scheduledOn": "2026-12-03",
+          "nextReviewDate": "2026-12-04"
+        },
+        {
+          "id": "66455c7e-4bdd-4351-8f2e-80fcf88688c1",
+          "english": "wolf",
+          "chinese": "n. 狼, 残忍贪婪之人, 极度穷困 vt. 狼吞虎咽, 大吃",
+          "familiarity": "known",
+          "reviewedAt": 1796279447069,
+          "reviewStage": 1,
+          "scheduledOn": "2026-12-03",
+          "nextReviewDate": "2026-12-04"
+        }
+      ],
+      "createdAt": 1796179607163,
+      "updatedAt": 1796279451204
+    },
+    {
+      "id": "c9e86aab-72a1-4608-9814-db2ea3d9493c",
+      "date": "2026-12-03",
+      "title": "",
+      "words": [
+        {
+          "id": "d180f697-5c07-49e5-8e1d-561222c6ce76",
+          "english": "buffet",
+          "chinese": "n. 自助餐, 小卖部, 碗橱, 殴打, 冲击 vt. 连续打, 冲击, 搏斗 vi. 奋斗",
+          "familiarity": "known",
+          "reviewedAt": 1796351012075,
+          "reviewStage": 1,
+          "scheduledOn": "2026-12-04",
+          "nextReviewDate": "2026-12-05"
+        },
+        {
+          "id": "5c8df53e-1c46-441f-aa22-382cbd93c04c",
+          "english": "lettuce",
+          "chinese": "n. 莴苣, 生菜, 纸币",
+          "familiarity": "known",
+          "reviewedAt": 1796351018038,
+          "reviewStage": 1,
+          "scheduledOn": "2026-12-04",
+          "nextReviewDate": "2026-12-05"
+        },
+        {
+          "id": "fbad0029-2deb-471e-b13b-bf86ecc34d25",
+          "english": "planet",
+          "chinese": "n. 行星, 命运星辰, 杰出的人, 重大影响的事",
+          "familiarity": "known",
+          "reviewedAt": 1796351008485,
+          "reviewStage": 1,
+          "scheduledOn": "2026-12-04",
+          "nextReviewDate": "2026-12-05"
+        }
+      ],
+      "createdAt": 1796279484961,
+      "updatedAt": 1796351018038
+    },
+    {
+      "id": "bb0a5315-6089-40a9-ba9f-05cf8c7f6f72",
+      "date": "2026-12-04",
+      "title": "",
+      "words": [
+        {
+          "id": "d4174ebe-908a-4b84-8685-9b2bd56c477f",
+          "english": "audit",
+          "chinese": "n. 审计, 查帐 vt. 查(帐), 旁听 vi. 查账"
+        }
+      ],
+      "createdAt": 1796375447506,
+      "updatedAt": 1796375447506
     }
   ],
   "sentences": [
+    {
+      "id": "c42c4acb-c8cf-4bbf-83d7-55a67a2af255",
+      "english": "I'd like to check in for my flight.",
+      "chinese": "我想办理航班值机。",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "0748ea69-16db-44b6-b369-3be38101fe88",
+      "english": "I'd like to check this bag, please.",
+      "chinese": "我想托运这件行李。",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "f3631087-63a6-4518-b4ea-536bf3708a1c",
+      "english": "I have two bags to check.",
+      "chinese": "我有两件行李要托运。",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "c5d7caff-76cc-469b-86f7-544e57f72d9a",
+      "english": "Is this bag too heavy?",
+      "chinese": "这件行李超重了吗？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "04c71812-90be-4c89-bde6-af5efcf48d20",
+      "english": "How much is the extra baggage fee?",
+      "chinese": "超额行李费是多少？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "10816ee2-5271-45d3-843e-5f9ad60b9321",
+      "english": "Can I take this bag on the plane?",
+      "chinese": "这个包可以带上飞机吗？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "8e907422-df31-432f-93be-9f92d30ebc4c",
+      "english": "Can I check my bag through to my final destination?",
+      "chinese": "我的行李可以直接托运到最终目的地吗？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "7208f536-4d1b-48ea-9407-e8b25c1562b6",
+      "english": "Do I need to collect my bag during my layover?",
+      "chinese": "转机时我需要取行李吗？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "ca4abf3e-6128-4f50-9e63-753d7f86ad22",
+      "english": "Could you put us together, please?",
+      "chinese": "可以把我们的座位安排在一起吗？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "46f77d16-e624-4538-95a1-a67560d330d9",
+      "english": "Where can I drop off my checked bag?",
+      "chinese": "我在哪里办理行李托运？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "77ea4364-cc2b-40f4-998e-5ad41da1d8ed",
+      "english": "Do I need to take my laptop out?",
+      "chinese": "我需要把笔记本电脑拿出来吗？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "c7d3b42b-3c57-4919-a4e2-91729b634055",
+      "english": "Do I need to take off my shoes?",
+      "chinese": "我需要脱鞋吗？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "4124c52f-aebd-44fc-a165-ac54e8d91dc7",
+      "english": "My flight has been delayed. Will I miss my connection?",
+      "chinese": "我的航班延误了，我会赶不上转机吗？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "b280f236-2323-4cbb-ad61-7cdfb610c7a2",
+      "english": "I missed my connecting flight. What should I do?",
+      "chinese": "我错过转机了，应该怎么办？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "5e0a77b6-f88c-449c-9eac-b1f5e38857cd",
+      "english": "My suitcase is damaged. Where can I report it?",
+      "chinese": "我的行李箱损坏了，在哪里可以报备？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "6e413159-152f-46df-a7de-a958f9864653",
+      "english": "My bag did not arrive. Can you help me find it?",
+      "chinese": "我的行李没有到，可以帮我查找吗？",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "8edbb279-dcae-48d6-a0c6-f392ac382091",
+      "english": "I am here on vacation for one week.",
+      "chinese": "我是来度假的，待一周。",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "10e05d2f-f536-4b4a-8413-3fc374b25e7b",
+      "english": "I am staying at this hotel.",
+      "chinese": "我住在这家酒店。",
+      "category": "机场",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "c4a80dfa-4896-4f86-b02f-23062d2f8830",
+      "english": "Do you have a table for two without a reservation?",
+      "chinese": "没有预订，还有两人桌吗？",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "f8bc1a83-b8f6-4937-b5ef-f04e86626d22",
+      "english": "We have a reservation under the name Chen.",
+      "chinese": "我们有预订，预订人姓陈。",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "54250d49-1687-467a-a199-e5187174dd7d",
+      "english": "Could we sit outside?",
+      "chinese": "我们可以坐在外面吗？",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "32a03739-39bd-4407-99dd-fdfdf3b37a90",
+      "english": "We need a few more minutes to decide.",
+      "chinese": "我们还需要几分钟点餐。",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "02e754d4-329d-475d-af92-b570b410c3e7",
+      "english": "I'd like the chicken, please.",
+      "chinese": "我想点这份鸡肉。",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "1e4ed269-c049-4d21-b407-3b7d70594729",
+      "english": "Can I have this without onions?",
+      "chinese": "这道菜可以不放洋葱吗？",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "26943faa-cc07-46f8-a39e-471cc4cf3eed",
+      "english": "Is this dish spicy?",
+      "chinese": "这道菜辣吗？",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "64410b8d-ebd5-4423-8636-73050a658d0c",
+      "english": "Does this contain dairy?",
+      "chinese": "这个含有奶制品吗？",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "f3e86528-d89f-4108-866a-656b035074e7",
+      "english": "I ordered this without onions.",
+      "chinese": "我点这道菜时说了不要洋葱。",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "56c82fd8-d6a5-427f-9aca-0c7be87867f6",
+      "english": "I think we ordered something else.",
+      "chinese": "我想我们点的不是这个。",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "ce5b98f9-3d54-47d2-8502-e20cfc94c0d1",
+      "english": "Could we have separate bills?",
+      "chinese": "我们可以分开结账吗？",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "d687e8a1-b294-4272-84ff-2ab29f168501",
+      "english": "Can you pack the rest to go?",
+      "chinese": "剩下的可以帮我打包吗？",
+      "category": "餐饮",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "18e1a3d8-cb10-439d-afcd-ab9fa043cdee",
+      "english": "Is this the final price?",
+      "chinese": "这是最终价格吗？",
+      "category": "购物",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "a149acad-85e2-4b55-a69c-14ad8475d072",
+      "english": "Is there a discount on this?",
+      "chinese": "这个有折扣吗？",
+      "category": "购物",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "eabf5a9e-03cf-4aa2-b81f-8b632ea35a0d",
+      "english": "Where is the fitting room?",
+      "chinese": "试衣间在哪里？",
+      "category": "购物",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "73fc3b7d-bee1-4971-93be-c586f959ebff",
+      "english": "This does not fit. Can I try another size?",
+      "chinese": "这件不合身，我可以试试其他尺码吗？",
+      "category": "购物",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "f03bd702-3b64-4559-a34c-6917e9ea2224",
+      "english": "Can I return this if it does not fit?",
+      "chinese": "如果不合身，我可以退货吗？",
+      "category": "购物",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "d6b31e25-068a-42e5-8708-271dfd87ae1a",
+      "english": "I would like to return this. I have the receipt.",
+      "chinese": "我想退货，我有收据。",
+      "category": "购物",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "d8bc17a5-0302-4be6-9c49-8ebaa052ba0d",
+      "english": "Can I get a tax refund?",
+      "chinese": "这个可以退税吗？",
+      "category": "购物",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "acba5e2a-86d8-43b2-a866-220877f2289c",
+      "english": "Can I have a bag, please?",
+      "chinese": "可以给我一个袋子吗？",
+      "category": "购物",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "f14b8690-5b8d-4304-b6c2-1d6b3cb0a28d",
+      "english": "The reservation is under the name Chen.",
+      "chinese": "预订人姓陈。",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "40de4166-0c4f-40a7-803c-7d4c194a0b93",
+      "english": "Is breakfast included?",
+      "chinese": "包含早餐吗？",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "01246ba1-a447-4d47-bc02-9d169aa91da1",
+      "english": "What time is breakfast?",
+      "chinese": "早餐几点开始？",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "f5baed9c-836b-4f03-b3b7-3cdf2a95b367",
+      "english": "Can I check in early?",
+      "chinese": "我可以提前入住吗？",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "61ea7b40-4315-46a1-b68d-2d32cfa072ab",
+      "english": "Can I check out late?",
+      "chinese": "我可以晚一点退房吗？",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "8a7f8588-37d4-4573-b423-4ecbcda21c2b",
+      "english": "The air conditioning is not working.",
+      "chinese": "空调不工作了。",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "ec650b3e-5f3a-4971-860b-6eb4e3f671c4",
+      "english": "There is no hot water in my room.",
+      "chinese": "我的房间没有热水。",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "4bbeb7db-894e-4c34-bbb9-111e92a6597d",
+      "english": "Could someone take a look?",
+      "chinese": "可以请人来看看吗？",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "dc6f8c95-6246-4df1-a10c-d76ec51bbd1e",
+      "english": "Could I change rooms?",
+      "chinese": "我可以换个房间吗？",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "0b6007e7-9a24-412f-8a64-b71d504af406",
+      "english": "Could you call a taxi for me?",
+      "chinese": "可以帮我叫辆出租车吗？",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "573aea04-75bf-4138-842e-32303221ac24",
+      "english": "I'd like to check out, please.",
+      "chinese": "我想办理退房。",
+      "category": "酒店",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "30ab8e74-e434-44f2-bc62-d0d3e54e9b2e",
+      "english": "Which platform does the train leave from?",
+      "chinese": "这趟火车从哪个站台出发？",
+      "category": "交通",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "73af8172-d3b8-4bdb-b016-1faaf8546aea",
+      "english": "Is this seat taken?",
+      "chinese": "这个座位有人吗？",
+      "category": "交通",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "d1df86a6-2fbd-420d-9901-d0937d8c00b8",
+      "english": "I would like a one-way ticket to the city center.",
+      "chinese": "我想买一张去市中心的单程票。",
+      "category": "交通",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "001373f0-0f66-4cbb-ba2d-7edb66fdeede",
+      "english": "Can you tell me when we get there?",
+      "chinese": "到了之后可以告诉我吗？",
+      "category": "交通",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "c5f72c54-5626-475a-95c5-cc690f4d028d",
+      "english": "How much will it cost to get there?",
+      "chinese": "去那里大概要多少钱？",
+      "category": "交通",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "00b67f09-087b-4396-8158-a77300c2d7fb",
+      "english": "Could you use the meter, please?",
+      "chinese": "请打表好吗？",
+      "category": "交通",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "98ca7b51-44d7-49ea-a529-27a0531075ed",
+      "english": "I think I left my bag in the car.",
+      "chinese": "我好像把包落在车上了。",
+      "category": "交通",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "c1f7c85b-56e6-4b5f-97dc-8954346ff0fb",
+      "english": "I lost my passport. Where is the police station?",
+      "chinese": "我的护照丢了，警察局在哪里？",
+      "category": "求助",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "7111ea7b-8049-47f2-a004-761e3b2bf3d2",
+      "english": "My phone was stolen.",
+      "chinese": "我的手机被偷了。",
+      "category": "求助",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "62186de4-4e81-45a1-8228-b2685e0d76b3",
+      "english": "I am feeling unwell. Is there a pharmacy nearby?",
+      "chinese": "我不太舒服，附近有药店吗？",
+      "category": "求助",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "af2e67d7-4b88-4b34-8879-8f27df31d85b",
+      "english": "I need help. Please call an ambulance.",
+      "chinese": "我需要帮助，请叫救护车。",
+      "category": "求助",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "381eff46-7008-4edd-a8a4-e7ebff6a4e09",
+      "english": "Could you write it down for me?",
+      "chinese": "可以帮我写下来吗？",
+      "category": "求助",
+      "createdAt": 1795925317436,
+      "updatedAt": 1795925317436
+    },
+    {
+      "id": "488389ba-07ca-42fa-91d0-9080c2dc7c69",
+      "english": "Where is check-in?",
+      "chinese": "值机柜台在哪里？",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "0c37ba2c-d459-4717-a8ff-72451ba8f30b",
+      "english": "Where is the gate?",
+      "chinese": "登机口在哪里？",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "8fde425b-4319-49e2-9708-25aa1b135508",
+      "english": "Is this the line for check-in?",
+      "chinese": "这是值机的队伍吗？",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "79e25050-6a9d-45b4-baa5-d9bdb30202a4",
+      "english": "I have a reservation.",
+      "chinese": "我有预订。",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "ec4af71b-135a-4a56-b3e9-b9e09eaf244f",
+      "english": "Here is my passport.",
+      "chinese": "这是我的护照。",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "e7520b48-0c8c-4d9d-98dc-28d5a4bd474b",
+      "english": "Can I have a window seat?",
+      "chinese": "可以给我一个靠窗的座位吗？",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "fb213344-13ec-48c9-b8d7-ea289be1fa0d",
+      "english": "Can I have an aisle seat?",
+      "chinese": "可以给我一个靠过道的座位吗？",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "77404446-ac48-4eac-8808-40bfd0dce607",
+      "english": "Where can I get my luggage?",
+      "chinese": "我在哪里取行李？",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "5ff04e4d-0549-4d60-9bc8-296994285778",
+      "english": "My luggage is missing.",
+      "chinese": "我的行李没找到。",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "a945f084-306e-4a15-b035-892b0431cbca",
+      "english": "Where is the exit?",
+      "chinese": "出口在哪里？",
+      "category": "机场",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "b874b52c-2d27-4404-9fcc-ac2d263084fc",
+      "english": "A table for two, please.",
+      "chinese": "请给我一张两人桌。",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "815965c8-9741-4db2-828a-c677f0b2237f",
+      "english": "Can I see the menu?",
+      "chinese": "可以看一下菜单吗？",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "3153ed2b-92a3-43a9-9024-586cd8d9d997",
+      "english": "What do you recommend?",
+      "chinese": "你推荐什么？",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "28d70683-b0ce-4f88-b17d-c6e015f82077",
+      "english": "I would like this, please.",
+      "chinese": "我想要这个。",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "7062366e-6ac2-4ccf-9169-7f2b2b87efc1",
+      "english": "Can I have some water?",
+      "chinese": "可以给我一些水吗？",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "a4b1fae5-49ae-4f7a-adf2-44d6be2b95a5",
+      "english": "No ice, please.",
+      "chinese": "请不要加冰。",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "31451be0-20a3-45f2-aa30-1179d8161c64",
+      "english": "Not spicy, please.",
+      "chinese": "请不要辣。",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "4347faf7-a8bb-442d-bd04-6e05b9c6f27a",
+      "english": "Does this have nuts?",
+      "chinese": "这里面有坚果吗？",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "3b4128e1-f708-4cc4-93c7-a68f19ec22e3",
+      "english": "I am allergic to peanuts.",
+      "chinese": "我对花生过敏。",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "89384d8c-faec-4dcb-8906-a223c766e3de",
+      "english": "Can I have the bill, please?",
+      "chinese": "请给我账单。",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "bdda4535-9794-4ff4-93da-596d7ba8e9d2",
+      "english": "Can I pay by card?",
+      "chinese": "可以刷卡吗？",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "0ae786cd-2d95-4f4d-ad60-e0d409c74af4",
+      "english": "Can I get this to go?",
+      "chinese": "这个可以打包带走吗？",
+      "category": "餐饮",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "c69f50ca-144b-4e88-bcc3-22a884d6d359",
+      "english": "How much is this?",
+      "chinese": "这个多少钱？",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "b51d08a5-6f24-41f4-8120-8b95322737c7",
+      "english": "How much is it?",
+      "chinese": "多少钱？",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "6db4391d-bb8f-400e-b80f-998c83f822c6",
+      "english": "Can I pay by card?",
+      "chinese": "可以刷卡吗？",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "4de98ab4-4d07-4a1d-b7ee-b402bc853af6",
+      "english": "Can I try this on?",
+      "chinese": "我可以试穿吗？",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "0928ab0f-1c4c-4ad0-9f78-632da127d311",
+      "english": "Do you have a smaller size?",
+      "chinese": "有小一号的吗？",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "affd34d2-72bc-43ab-98b1-2e981ab8a086",
+      "english": "Do you have a larger size?",
+      "chinese": "有大一号的吗？",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "40cc1992-14ea-4320-b0d0-1eceae4c8dc9",
+      "english": "Do you have another color?",
+      "chinese": "有其他颜色吗？",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "79beb7d8-ab14-410f-871a-b14008f2feeb",
+      "english": "I am just looking, thanks.",
+      "chinese": "我只是看看，谢谢。",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "ce695d87-8570-491b-9530-16b231ab2561",
+      "english": "I will take it.",
+      "chinese": "我要这个。",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "166e4776-43e4-49cb-b784-013d00afc4c0",
+      "english": "Can I have a receipt?",
+      "chinese": "可以给我收据吗？",
+      "category": "购物",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "68e2b9d2-ef21-47ec-8b49-98ea3b6b9eaa",
+      "english": "I have a reservation.",
+      "chinese": "我有预订。",
+      "category": "酒店",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "b8af19ce-373c-4691-8c42-98fa8e26e80a",
+      "english": "I would like to check in.",
+      "chinese": "我想办理入住。",
+      "category": "酒店",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "76050780-d608-46a8-8133-1100a347e75a",
+      "english": "What time is check-out?",
+      "chinese": "几点退房？",
+      "category": "酒店",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "2e438753-cef2-4684-a2e8-c2145d83cf17",
+      "english": "Can I leave my luggage here?",
+      "chinese": "我可以把行李寄存在这里吗？",
+      "category": "酒店",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "4ee151ca-af58-4031-b596-e9c5792a5c9d",
+      "english": "What is the Wi-Fi password?",
+      "chinese": "Wi-Fi 密码是什么？",
+      "category": "酒店",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "5b184626-fb3d-4143-9d8d-415f660e2969",
+      "english": "Could I have another towel?",
+      "chinese": "可以再给我一条毛巾吗？",
+      "category": "酒店",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "219dc424-a585-45f0-b457-822cc4cb019f",
+      "english": "Where is the bus stop?",
+      "chinese": "公交车站在哪里？",
+      "category": "交通",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "e4a2724f-a58d-46b7-871f-4b063fe2e4e5",
+      "english": "Where is the train station?",
+      "chinese": "火车站在哪里？",
+      "category": "交通",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "8b8e83fb-bf71-480e-b714-0ed10117956d",
+      "english": "Does this go to the airport?",
+      "chinese": "这个去机场吗？",
+      "category": "交通",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "26492bc4-c2ad-481f-a425-0cc24193d7c8",
+      "english": "One ticket, please.",
+      "chinese": "请给我一张票。",
+      "category": "交通",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "a0b30345-ee2c-4e25-980d-22cf709f8c83",
+      "english": "Where should I get off?",
+      "chinese": "我应该在哪里下车？",
+      "category": "交通",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "64e5add0-91ce-4fe0-acbf-df2fe90f40a9",
+      "english": "Please take me to this address.",
+      "chinese": "请带我去这个地址。",
+      "category": "交通",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "9ef9f78c-54af-4c48-a7e2-40c991473b8f",
+      "english": "Can you stop here, please?",
+      "chinese": "请在这里停车好吗？",
+      "category": "交通",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "e8fa43bc-892e-4593-a2ca-fe10c8c97284",
+      "english": "Where is the bathroom?",
+      "chinese": "洗手间在哪里？",
+      "category": "问路",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "a721234e-e565-4f5a-8255-14017bd4522f",
+      "english": "How do I get there?",
+      "chinese": "我怎么去那里？",
+      "category": "问路",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "f5ac5d4d-6d03-4fdd-8844-872686759133",
+      "english": "Is it far from here?",
+      "chinese": "离这里远吗？",
+      "category": "问路",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "35d00433-1b17-4ef5-9a0f-36c706f790ad",
+      "english": "Can you show me on the map?",
+      "chinese": "可以在地图上指给我看吗？",
+      "category": "问路",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "4c337a07-fff6-4812-aa3a-05a32fc0ffaf",
+      "english": "Can you help me?",
+      "chinese": "你能帮我吗？",
+      "category": "求助",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "11b8a6a8-d5d6-46a6-9af8-5b645685b938",
+      "english": "Could you speak more slowly?",
+      "chinese": "你可以说慢一点吗？",
+      "category": "求助",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "fc2dc82f-04fc-4769-acd2-742d65fabde7",
+      "english": "Could you say that again?",
+      "chinese": "你可以再说一遍吗？",
+      "category": "求助",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "e572d3da-6a57-4882-86b8-67ee7cece718",
+      "english": "I do not understand.",
+      "chinese": "我听不懂。",
+      "category": "求助",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "e41b4aac-a053-4a16-9691-7a6f52506d6a",
+      "english": "I need a doctor.",
+      "chinese": "我需要医生。",
+      "category": "求助",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
+    {
+      "id": "d06bcdef-b59f-447b-80c3-f7186b17693d",
+      "english": "Please call the police.",
+      "chinese": "请报警。",
+      "category": "求助",
+      "createdAt": 1795925151101,
+      "updatedAt": 1795925151101
+    },
     {
       "id": "e03a4066-18b4-41d9-8813-319f698e6f5e",
       "english": "Are you threatening me?",
@@ -1526,6 +2903,13 @@
     }
   ],
   "phrases": [
+    {
+      "id": "6c231c81-a3da-4393-b393-a35ea139c9a7",
+      "english": "martial arts",
+      "chinese": "武术",
+      "createdAt": 1796091779928,
+      "updatedAt": 1796091779928
+    },
     {
       "id": "cdd291b6-5aa0-4723-a6c4-e9d4ec6b5152",
       "english": "see through",
@@ -3970,6 +5354,412 @@
       "rating": "known",
       "at": 1795772689903,
       "day": "2026-11-27"
+    },
+    {
+      "id": "[\"01d64dcd-2802-4e3d-8761-dc9d9be31c91\",\"[\\\"initial\\\",\\\"english\\\",\\\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\\\",\\\"c5f57d32-a0b5-4a3d-8ab9-10a29e939751\\\"]\",\"recognition\"]",
+      "sessionId": "01d64dcd-2802-4e3d-8761-dc9d9be31c91",
+      "deckId": "4af7956c-f9ad-4f59-b6a2-29144d0fa62f",
+      "wordId": "c5f57d32-a0b5-4a3d-8ab9-10a29e939751",
+      "english": "hometown",
+      "chinese": "n. 故乡, 家乡",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796008942608,
+      "day": "2026-11-30"
+    },
+    {
+      "id": "[\"01d64dcd-2802-4e3d-8761-dc9d9be31c91\",\"[\\\"initial\\\",\\\"english\\\",\\\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\\\",\\\"fb85b59d-ea61-4b8d-a1b1-7776e219e992\\\"]\",\"recognition\"]",
+      "sessionId": "01d64dcd-2802-4e3d-8761-dc9d9be31c91",
+      "deckId": "4af7956c-f9ad-4f59-b6a2-29144d0fa62f",
+      "wordId": "fb85b59d-ea61-4b8d-a1b1-7776e219e992",
+      "english": "bound",
+      "chinese": "n. 跃, 回跳, 范围, 边界 a. 受约束的, 装有封面的, 有义务的, 关联的, 被束缚的, 准备去...的, 便秘的 vi. 跳跃, 弹起 vt. 使跳, 限制, 形成...的疆界 bind过去式和过去分词",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1796008967031,
+      "day": "2026-11-30"
+    },
+    {
+      "id": "[\"01d64dcd-2802-4e3d-8761-dc9d9be31c91\",\"[\\\"initial\\\",\\\"english\\\",\\\"4af7956c-f9ad-4f59-b6a2-29144d0fa62f\\\",\\\"5c02ba7c-ec12-41ea-8e1e-26fd7b0312bc\\\"]\",\"recognition\"]",
+      "sessionId": "01d64dcd-2802-4e3d-8761-dc9d9be31c91",
+      "deckId": "4af7956c-f9ad-4f59-b6a2-29144d0fa62f",
+      "wordId": "5c02ba7c-ec12-41ea-8e1e-26fd7b0312bc",
+      "english": "sponsor",
+      "chinese": "n. 保证人, 赞助者, 发起者, 倡议者, 教父 vt. 发起, 赞助, 倡议",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796008971065,
+      "day": "2026-11-30"
+    },
+    {
+      "id": "[\"dc9a7bb7-98cd-45ff-a9dc-5ba59787e4cc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"74f74448-6fa9-4573-ba9f-0fcb43c36d53\\\"]\",\"recognition\"]",
+      "sessionId": "dc9a7bb7-98cd-45ff-a9dc-5ba59787e4cc",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "74f74448-6fa9-4573-ba9f-0fcb43c36d53",
+      "english": "wire",
+      "chinese": "n. 电线, 电报, 电信, 铁丝网, 金属丝 vt. 用金属丝捆扎, 拍电报 vi. 打电报",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796019474560,
+      "day": "2026-11-30"
+    },
+    {
+      "id": "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"d3429873-20bd-41b0-8609-d85890160e9f\\\"]\",\"recognition\"]",
+      "sessionId": "01d599aa-855e-46c0-af09-69e8b38c557d",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "d3429873-20bd-41b0-8609-d85890160e9f",
+      "english": "transaction",
+      "chinese": "n. 交易, 办理, 学报, 和解协议",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796032207711,
+      "day": "2026-11-30"
+    },
+    {
+      "id": "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"c656642e-037f-49ab-a265-ce0db8398e8a\\\"]\",\"recognition\"]",
+      "sessionId": "01d599aa-855e-46c0-af09-69e8b38c557d",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "c656642e-037f-49ab-a265-ce0db8398e8a",
+      "english": "deposit",
+      "chinese": "n. 存款, 定金, 堆积物 vt. 存放, 堆积 vi. 沉淀",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1796032216379,
+      "day": "2026-11-30"
+    },
+    {
+      "id": "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"5bdc6572-0d37-464d-9b9e-a88bdc26c8c6\\\"]\",\"recognition\"]",
+      "sessionId": "01d599aa-855e-46c0-af09-69e8b38c557d",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "5bdc6572-0d37-464d-9b9e-a88bdc26c8c6",
+      "english": "hurricane",
+      "chinese": "n. 飓风, 暴风, 暴风雨",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796032220945,
+      "day": "2026-11-30"
+    },
+    {
+      "id": "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"cbdb9b81-3ba0-4d37-9665-9cb5c7609009\\\"]\",\"recognition\"]",
+      "sessionId": "01d599aa-855e-46c0-af09-69e8b38c557d",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "cbdb9b81-3ba0-4d37-9665-9cb5c7609009",
+      "english": "shelter",
+      "chinese": "n. 庇护所, 避难所, 庇护, 隐蔽处, 掩蔽 vt. 庇护, 保护, 隐匿 vi. 躲避",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796032225802,
+      "day": "2026-11-30"
+    },
+    {
+      "id": "[\"01d599aa-855e-46c0-af09-69e8b38c557d\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"74f74448-6fa9-4573-ba9f-0fcb43c36d53\\\"]\",\"recognition\"]",
+      "sessionId": "01d599aa-855e-46c0-af09-69e8b38c557d",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "74f74448-6fa9-4573-ba9f-0fcb43c36d53",
+      "english": "wire",
+      "chinese": "n. 电线, 电报, 电信, 铁丝网, 金属丝 vt. 用金属丝捆扎, 拍电报 vi. 打电报",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1796032233663,
+      "day": "2026-11-30"
+    },
+    {
+      "id": "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"c656642e-037f-49ab-a265-ce0db8398e8a\\\"]\",\"recognition\"]",
+      "sessionId": "0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "c656642e-037f-49ab-a265-ce0db8398e8a",
+      "english": "deposit",
+      "chinese": "n. 存款, 定金, 堆积物 vt. 存放, 堆积 vi. 沉淀",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796091539234,
+      "day": "2026-12-01"
+    },
+    {
+      "id": "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"d3429873-20bd-41b0-8609-d85890160e9f\\\"]\",\"recognition\"]",
+      "sessionId": "0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "d3429873-20bd-41b0-8609-d85890160e9f",
+      "english": "transaction",
+      "chinese": "n. 交易, 办理, 学报, 和解协议",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796091547080,
+      "day": "2026-12-01"
+    },
+    {
+      "id": "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"5bdc6572-0d37-464d-9b9e-a88bdc26c8c6\\\"]\",\"recognition\"]",
+      "sessionId": "0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "5bdc6572-0d37-464d-9b9e-a88bdc26c8c6",
+      "english": "hurricane",
+      "chinese": "n. 飓风, 暴风, 暴风雨",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796091551716,
+      "day": "2026-12-01"
+    },
+    {
+      "id": "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"cbdb9b81-3ba0-4d37-9665-9cb5c7609009\\\"]\",\"recognition\"]",
+      "sessionId": "0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "cbdb9b81-3ba0-4d37-9665-9cb5c7609009",
+      "english": "shelter",
+      "chinese": "n. 庇护所, 避难所, 庇护, 隐蔽处, 掩蔽 vt. 庇护, 保护, 隐匿 vi. 躲避",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796091555317,
+      "day": "2026-12-01"
+    },
+    {
+      "id": "[\"0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc\",\"[\\\"initial\\\",\\\"english\\\",\\\"1138ef0a-f56f-46fd-9be6-7091015bb37a\\\",\\\"74f74448-6fa9-4573-ba9f-0fcb43c36d53\\\"]\",\"recognition\"]",
+      "sessionId": "0ed13f17-9a04-4d0e-aa3b-1d13987ac7dc",
+      "deckId": "1138ef0a-f56f-46fd-9be6-7091015bb37a",
+      "wordId": "74f74448-6fa9-4573-ba9f-0fcb43c36d53",
+      "english": "wire",
+      "chinese": "n. 电线, 电报, 电信, 铁丝网, 金属丝 vt. 用金属丝捆扎, 拍电报 vi. 打电报",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796091560356,
+      "day": "2026-12-01"
+    },
+    {
+      "id": "[\"ebac5a63-d171-4c30-986f-2c8e98841cf7\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"ff4ff2ce-74eb-41cd-a1e3-75c42444c665\\\"]\",\"recognition\"]",
+      "sessionId": "ebac5a63-d171-4c30-986f-2c8e98841cf7",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "ff4ff2ce-74eb-41cd-a1e3-75c42444c665",
+      "english": "tail",
+      "chinese": "n. 尾部, 后部, 辫子, 随员, 特务, 燕尾服, 踪迹, 限定继承(权) a. 在后面的, 从后面而来的, 限定继承的, 尾部的, 后部的 vt. 为...装尾, 附于其后, 尾随, 使搭牢, 跟踪, 监视 vi. 跟踪, 船尾搁浅",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1796106322489,
+      "day": "2026-12-01"
+    },
+    {
+      "id": "[\"ebac5a63-d171-4c30-986f-2c8e98841cf7\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"988b13f2-b1d3-458c-a50c-8cdb6beb3209\\\"]\",\"recognition\"]",
+      "sessionId": "ebac5a63-d171-4c30-986f-2c8e98841cf7",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "988b13f2-b1d3-458c-a50c-8cdb6beb3209",
+      "english": "superpower",
+      "chinese": "n. 超级强权, 超级大国，超能力",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796106331324,
+      "day": "2026-12-01"
+    },
+    {
+      "id": "[\"ebac5a63-d171-4c30-986f-2c8e98841cf7\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"a7446522-a3b5-4d57-a1e2-619bdedba274\\\"]\",\"recognition\"]",
+      "sessionId": "ebac5a63-d171-4c30-986f-2c8e98841cf7",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "a7446522-a3b5-4d57-a1e2-619bdedba274",
+      "english": "superhero",
+      "chinese": "n. 超级英雄",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796106335921,
+      "day": "2026-12-01"
+    },
+    {
+      "id": "[\"ebac5a63-d171-4c30-986f-2c8e98841cf7\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"80f1d38a-8917-4311-9e6d-73e874be3d9c\\\"]\",\"recognition\"]",
+      "sessionId": "ebac5a63-d171-4c30-986f-2c8e98841cf7",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "80f1d38a-8917-4311-9e6d-73e874be3d9c",
+      "english": "patience",
+      "chinese": "n. 耐性, 忍耐，耐心",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796106344453,
+      "day": "2026-12-01"
+    },
+    {
+      "id": "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"bf2f77b1-d692-48b4-8300-ef6cf4cf829e\\\"]\",\"recognition\"]",
+      "sessionId": "a78caa60-8ea7-429e-9c85-6dd5bb144f04",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "bf2f77b1-d692-48b4-8300-ef6cf4cf829e",
+      "english": "crisis",
+      "chinese": "n. 危机, 危险期, 紧要关头",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "unknown",
+      "at": 1796177558420,
+      "day": "2026-12-02"
+    },
+    {
+      "id": "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"a98c3e3a-2266-4a1d-97d2-05f6bb96e839\\\"]\",\"recognition\"]",
+      "sessionId": "a78caa60-8ea7-429e-9c85-6dd5bb144f04",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "a98c3e3a-2266-4a1d-97d2-05f6bb96e839",
+      "english": "antigravity",
+      "chinese": "反重力",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796177570684,
+      "day": "2026-12-02"
+    },
+    {
+      "id": "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"a7446522-a3b5-4d57-a1e2-619bdedba274\\\"]\",\"recognition\"]",
+      "sessionId": "a78caa60-8ea7-429e-9c85-6dd5bb144f04",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "a7446522-a3b5-4d57-a1e2-619bdedba274",
+      "english": "superhero",
+      "chinese": "n. 超级英雄",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796177574155,
+      "day": "2026-12-02"
+    },
+    {
+      "id": "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"ff4ff2ce-74eb-41cd-a1e3-75c42444c665\\\"]\",\"recognition\"]",
+      "sessionId": "a78caa60-8ea7-429e-9c85-6dd5bb144f04",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "ff4ff2ce-74eb-41cd-a1e3-75c42444c665",
+      "english": "tail",
+      "chinese": "n. 尾部, 后部, 辫子, 随员, 特务, 燕尾服, 踪迹, 限定继承(权) a. 在后面的, 从后面而来的, 限定继承的, 尾部的, 后部的 vt. 为...装尾, 附于其后, 尾随, 使搭牢, 跟踪, 监视 vi. 跟踪, 船尾搁浅",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796177577080,
+      "day": "2026-12-02"
+    },
+    {
+      "id": "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"80f1d38a-8917-4311-9e6d-73e874be3d9c\\\"]\",\"recognition\"]",
+      "sessionId": "a78caa60-8ea7-429e-9c85-6dd5bb144f04",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "80f1d38a-8917-4311-9e6d-73e874be3d9c",
+      "english": "patience",
+      "chinese": "n. 耐性, 忍耐，耐心",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796177579584,
+      "day": "2026-12-02"
+    },
+    {
+      "id": "[\"a78caa60-8ea7-429e-9c85-6dd5bb144f04\",\"[\\\"initial\\\",\\\"english\\\",\\\"124b67f6-dd16-46ac-a698-344c1263e205\\\",\\\"988b13f2-b1d3-458c-a50c-8cdb6beb3209\\\"]\",\"recognition\"]",
+      "sessionId": "a78caa60-8ea7-429e-9c85-6dd5bb144f04",
+      "deckId": "124b67f6-dd16-46ac-a698-344c1263e205",
+      "wordId": "988b13f2-b1d3-458c-a50c-8cdb6beb3209",
+      "english": "superpower",
+      "chinese": "n. 超级强权, 超级大国，超能力",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796177583333,
+      "day": "2026-12-02"
+    },
+    {
+      "id": "[\"39d6e6b3-9269-4046-b557-2553f9424f16\",\"[\\\"initial\\\",\\\"english\\\",\\\"180bef00-2c22-4c53-aca1-03196e78656f\\\",\\\"66455c7e-4bdd-4351-8f2e-80fcf88688c1\\\"]\",\"recognition\"]",
+      "sessionId": "39d6e6b3-9269-4046-b557-2553f9424f16",
+      "deckId": "180bef00-2c22-4c53-aca1-03196e78656f",
+      "wordId": "66455c7e-4bdd-4351-8f2e-80fcf88688c1",
+      "english": "wolf",
+      "chinese": "n. 狼, 残忍贪婪之人, 极度穷困 vt. 狼吞虎咽, 大吃",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796279447069,
+      "day": "2026-12-03"
+    },
+    {
+      "id": "[\"39d6e6b3-9269-4046-b557-2553f9424f16\",\"[\\\"initial\\\",\\\"english\\\",\\\"180bef00-2c22-4c53-aca1-03196e78656f\\\",\\\"ad09b857-aa14-408d-bb9b-7b9831996e73\\\"]\",\"recognition\"]",
+      "sessionId": "39d6e6b3-9269-4046-b557-2553f9424f16",
+      "deckId": "180bef00-2c22-4c53-aca1-03196e78656f",
+      "wordId": "ad09b857-aa14-408d-bb9b-7b9831996e73",
+      "english": "feather",
+      "chinese": "n. 羽毛 vi. 长羽毛 vt. 用羽毛装饰",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796279451204,
+      "day": "2026-12-03"
+    },
+    {
+      "id": "[\"da8fa01e-4400-43dc-8f8d-8746589bfb8d\",\"[\\\"initial\\\",\\\"english\\\",\\\"c9e86aab-72a1-4608-9814-db2ea3d9493c\\\",\\\"fbad0029-2deb-471e-b13b-bf86ecc34d25\\\"]\",\"recognition\"]",
+      "sessionId": "da8fa01e-4400-43dc-8f8d-8746589bfb8d",
+      "deckId": "c9e86aab-72a1-4608-9814-db2ea3d9493c",
+      "wordId": "fbad0029-2deb-471e-b13b-bf86ecc34d25",
+      "english": "planet",
+      "chinese": "n. 行星, 命运星辰, 杰出的人, 重大影响的事",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796351008485,
+      "day": "2026-12-04"
+    },
+    {
+      "id": "[\"da8fa01e-4400-43dc-8f8d-8746589bfb8d\",\"[\\\"initial\\\",\\\"english\\\",\\\"c9e86aab-72a1-4608-9814-db2ea3d9493c\\\",\\\"d180f697-5c07-49e5-8e1d-561222c6ce76\\\"]\",\"recognition\"]",
+      "sessionId": "da8fa01e-4400-43dc-8f8d-8746589bfb8d",
+      "deckId": "c9e86aab-72a1-4608-9814-db2ea3d9493c",
+      "wordId": "d180f697-5c07-49e5-8e1d-561222c6ce76",
+      "english": "buffet",
+      "chinese": "n. 自助餐, 小卖部, 碗橱, 殴打, 冲击 vt. 连续打, 冲击, 搏斗 vi. 奋斗",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796351012075,
+      "day": "2026-12-04"
+    },
+    {
+      "id": "[\"da8fa01e-4400-43dc-8f8d-8746589bfb8d\",\"[\\\"initial\\\",\\\"english\\\",\\\"c9e86aab-72a1-4608-9814-db2ea3d9493c\\\",\\\"5c8df53e-1c46-441f-aa22-382cbd93c04c\\\"]\",\"recognition\"]",
+      "sessionId": "da8fa01e-4400-43dc-8f8d-8746589bfb8d",
+      "deckId": "c9e86aab-72a1-4608-9814-db2ea3d9493c",
+      "wordId": "5c8df53e-1c46-441f-aa22-382cbd93c04c",
+      "english": "lettuce",
+      "chinese": "n. 莴苣, 生菜, 纸币",
+      "mode": "english",
+      "kind": "recognition",
+      "round": "initial",
+      "rating": "known",
+      "at": 1796351018038,
+      "day": "2026-12-04"
     }
   ],
   "sessions": {
@@ -4458,8 +6248,8 @@
       "collapsedPanels": [
         "unfamiliar",
         "weekly",
-        "search",
-        "today"
+        "today",
+        "search"
       ]
     },
     "shortcuts": {
@@ -4476,9 +6266,9 @@
       "endDate": "",
       "status": "all",
       "page": 1,
-      "collapsedMonths": [
-        "2026-10"
-      ],
+      "pageSize": 10,
+      "dateOrder": "desc",
+      "collapsedMonths": [],
       "expandedDeckIds": [],
       "scrollY": 0
     }

@@ -1,9 +1,9 @@
-import { Button, DatePicker, Input, Select } from 'antd'
+import { Button, DatePicker, Input, Segmented, Select } from 'antd'
 import { SearchOutlined } from '@ant-design/icons'
 import dayjs from 'dayjs'
 import { useHoverPopup } from '../../../shared/hooks/useHoverPopup.ts'
 import { defaultDeckListView } from '../deckList.ts'
-import type { DeckListView, DeckStatusFilter } from '../deckList.ts'
+import type { DeckDateOrder, DeckListView, DeckStatusFilter } from '../deckList.ts'
 
 export function DeckFilters({
   view,
@@ -56,6 +56,16 @@ export function DeckFilters({
             }
           />
         </div>
+        <Segmented<DeckDateOrder>
+          className="deck-date-order"
+          aria-label="学习日期排序"
+          value={view.dateOrder}
+          options={[
+            { label: '新→旧', value: 'desc' },
+            { label: '旧→新', value: 'asc' },
+          ]}
+          onChange={(dateOrder) => updateFilters({ dateOrder })}
+        />
         <div {...statusPopup.triggerProps} className="deck-status-filter">
           <Select<DeckStatusFilter>
             style={{ width: '100%' }}

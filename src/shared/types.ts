@@ -29,6 +29,7 @@ export interface Sentence {
   id: string
   english: string
   chinese: string
+  category?: string
   createdAt: number
   updatedAt: number
 }

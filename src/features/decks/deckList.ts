@@ -1,15 +1,23 @@
 import { parseISODate } from '../../shared/utils/format.ts'
 import type { Deck } from '../../shared/types.ts'
 
-export const DECK_PAGE_SIZE = 20
+export const DECK_PAGE_SIZE_OPTIONS = [10, 20, 50, 100] as const
+export type DeckPageSize = (typeof DECK_PAGE_SIZE_OPTIONS)[number]
+export const DEFAULT_DECK_PAGE_SIZE: DeckPageSize = 20
+/** @deprecated Use {@link DEFAULT_DECK_PAGE_SIZE} or {@link DeckListView.pageSize}. */
+export const DECK_PAGE_SIZE = DEFAULT_DECK_PAGE_SIZE
+
 export type DeckStatusFilter = 'all' | 'unfamiliar' | 'unreviewed' | 'mastered'
+export type DeckDateOrder = 'desc' | 'asc'
 
 export interface DeckListView {
   query: string
   startDate: string
   endDate: string
   status: DeckStatusFilter
+  dateOrder: DeckDateOrder
   page: number
+  pageSize: DeckPageSize
   collapsedMonths: string[]
   expandedDeckIds: string[]
   scrollY: number
@@ -21,11 +29,24 @@ export function defaultDeckListView(): DeckListView {
     startDate: '',
     endDate: '',
     status: 'all',
+    dateOrder: 'desc',
     page: 1,
+    pageSize: DEFAULT_DECK_PAGE_SIZE,
     collapsedMonths: [],
     expandedDeckIds: [],
     scrollY: 0,
   }
+}
+
+export function normalizeDeckPageSize(value: unknown): DeckPageSize {
+  return typeof value === 'number' &&
+    DECK_PAGE_SIZE_OPTIONS.includes(value as DeckPageSize)
+    ? (value as DeckPageSize)
+    : DEFAULT_DECK_PAGE_SIZE
+}
+
+export function normalizeDeckDateOrder(value: unknown): DeckDateOrder {
+  return value === 'asc' ? 'asc' : 'desc'
 }
 
 export function unfamiliarWordCount(deck: Deck): number {
@@ -59,10 +80,17 @@ export function filterDeckList(decks: readonly Deck[], view: DeckListView): Deck
         .toLowerCase()
       return terms.every((term) => text.includes(term))
     })
-    .sort(
-      (a, b) =>
-        b.date.localeCompare(a.date) || b.createdAt - a.createdAt || a.id.localeCompare(b.id),
-    )
+    .sort((a, b) => {
+      const byDate =
+        view.dateOrder === 'asc'
+          ? a.date.localeCompare(b.date)
+          : b.date.localeCompare(a.date)
+      if (byDate !== 0) return byDate
+      const byCreated =
+        view.dateOrder === 'asc' ? a.createdAt - b.createdAt : b.createdAt - a.createdAt
+      if (byCreated !== 0) return byCreated
+      return view.dateOrder === 'asc' ? a.id.localeCompare(b.id) : b.id.localeCompare(a.id)
+    })
 }
 
 export function deckMonth(date: string): string {
@@ -75,8 +103,13 @@ export function formatMonth(month: string): string {
   return `${year}年${Number(number)}月`
 }
 
-export function paginateDeckList(filtered: readonly Deck[], requestedPage: number) {
-  const pageCount = Math.max(1, Math.ceil(filtered.length / DECK_PAGE_SIZE))
+export function paginateDeckList(
+  filtered: readonly Deck[],
+  requestedPage: number,
+  pageSize: number = DEFAULT_DECK_PAGE_SIZE,
+) {
+  const size = normalizeDeckPageSize(pageSize)
+  const pageCount = Math.max(1, Math.ceil(filtered.length / size))
   const safePage = Number.isFinite(requestedPage) ? Math.floor(requestedPage) : 1
   const page = Math.min(pageCount, Math.max(1, safePage))
   const monthTotals = new Map<string, number>()
@@ -85,7 +118,7 @@ export function paginateDeckList(filtered: readonly Deck[], requestedPage: numbe
     monthTotals.set(month, (monthTotals.get(month) ?? 0) + 1)
   }
   const groups: Array<{ month: string; total: number; decks: Deck[] }> = []
-  for (const deck of filtered.slice((page - 1) * DECK_PAGE_SIZE, page * DECK_PAGE_SIZE)) {
+  for (const deck of filtered.slice((page - 1) * size, page * size)) {
     const month = deckMonth(deck.date)
     const group = groups.find((item) => item.month === month)
     if (group) group.decks.push(deck)
@@ -123,6 +156,8 @@ export function parseDeckListView(raw: string | null): DeckListView {
         typeof saved.page === 'number' && Number.isFinite(saved.page)
           ? Math.max(1, Math.floor(saved.page))
           : 1,
+      pageSize: normalizeDeckPageSize(saved.pageSize),
+      dateOrder: normalizeDeckDateOrder(saved.dateOrder),
       collapsedMonths: strings(saved.collapsedMonths),
       expandedDeckIds: strings(saved.expandedDeckIds),
       scrollY:

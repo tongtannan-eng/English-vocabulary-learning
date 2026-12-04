@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import {
-  DECK_PAGE_SIZE,
+  DEFAULT_DECK_PAGE_SIZE,
   defaultDeckListView,
   filterDeckList,
+  normalizeDeckPageSize,
   paginateDeckList,
   parseDeckListView,
   unfamiliarWordCount,
@@ -93,6 +94,18 @@ describe('deck list search and filters', () => {
     expect(unfamiliarWordCount(decks[0]!)).toBe(1)
   })
 
+  it('sorts by learning date ascending or descending within the same filter result', () => {
+    const decks = [deck('3', '2026-11-01'), deck('1', '2026-10-01'), deck('2', '2026-10-29')]
+    expect(filterDeckList(decks, defaultDeckListView()).map((entry) => entry.id)).toEqual([
+      '3',
+      '2',
+      '1',
+    ])
+    expect(
+      filterDeckList(decks, { ...defaultDeckListView(), dateOrder: 'asc' }).map((entry) => entry.id),
+    ).toEqual(['1', '2', '3'])
+  })
+
   it('combines search, dates and status, and does not reorder cards when reviewing updates timestamps', () => {
     const decks = [
       deck('1', '2026-10-29', 'unknown'),
@@ -119,7 +132,7 @@ describe('monthly grouping and 20-card pages', () => {
   const sorted = filterDeckList(decks, defaultDeckListView())
 
   it('shows 20, 20 and 5 cards without omissions or duplicates across month boundaries', () => {
-    expect(DECK_PAGE_SIZE).toBe(20)
+    expect(DEFAULT_DECK_PAGE_SIZE).toBe(20)
     const pages = [1, 2, 3].map((page) => paginateDeckList(sorted, page))
     expect(
       pages.map((page) => page.groups.reduce((sum, group) => sum + group.decks.length, 0)),
@@ -146,7 +159,7 @@ describe('monthly grouping and 20-card pages', () => {
 })
 
 describe('list navigation restoration', () => {
-  it('restores filters, page, folded months, preview and scroll offset together', () => {
+  it('restores filters, page, page size, folded months, preview and scroll offset together', () => {
     const view = {
       ...defaultDeckListView(),
       query: 'apple',
@@ -154,11 +167,19 @@ describe('list navigation restoration', () => {
       endDate: '2026-10-31',
       status: 'unfamiliar' as const,
       page: 2,
+      pageSize: 50 as const,
+      dateOrder: 'asc' as const,
       collapsedMonths: ['2026-09'],
       expandedDeckIds: ['card-21'],
       scrollY: 840,
     }
     expect(parseDeckListView(JSON.stringify(view))).toEqual(view)
+  })
+
+  it('falls back to the default page size for invalid saved values', () => {
+    expect(normalizeDeckPageSize(20)).toBe(20)
+    expect(normalizeDeckPageSize(99)).toBe(20)
+    expect(parseDeckListView(JSON.stringify({ pageSize: 30 })).pageSize).toBe(20)
   })
 
   it('recovers from corrupt session data and invalid date ranges', () => {

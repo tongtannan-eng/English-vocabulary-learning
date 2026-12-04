@@ -60,6 +60,10 @@
   width: 156px;
 }
 
+.deck-date-order {
+  flex-shrink: 0;
+}
+
 .deck-results-summary {
   margin: 20px 0 12px;
   font-size: 13px;
@@ -96,6 +100,7 @@
   margin: 0;
   font-size: 14px;
   font-weight: 600;
+  line-height: 1.25;
 }
 
 .deck-month-toggle {
@@ -103,18 +108,28 @@
   align-items: center;
   width: 100%;
   gap: 10px;
-  padding: 14px 8px;
+  min-height: 42px;
+  padding: 0 12px;
   border: 0;
-  background: transparent;
-  color: inherit;
+  border-radius: 8px;
+  background: var(--header-bg);
+  color: var(--header-text);
   font: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: 1.25;
   text-align: left;
   cursor: pointer;
 }
 
 .deck-month-toggle > .anticon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   color: var(--muted);
   font-size: 11px;
+  line-height: 1;
   transition: transform 0.15s ease;
 }
 
@@ -129,9 +144,10 @@
 }
 
 .deck-month-count {
-  color: var(--muted);
+  color: var(--secondary);
   font-size: 12px;
   font-weight: 400;
+  line-height: 1.25;
 }
 
 .compact-deck-list {
@@ -247,6 +263,30 @@
   display: flex;
   justify-content: flex-end;
   margin-top: 24px;
+}
+
+.list-pagination-control.ant-pagination {
+  flex-wrap: wrap;
+  row-gap: 10px;
+  max-width: 100%;
+}
+
+.list-pagination-control .ant-pagination-total-text {
+  margin-inline-end: 0;
+}
+
+.list-pagination-control.ant-pagination:not(.ant-pagination-simple) .ant-pagination-total-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.entry-table .ant-table-pagination {
+  margin-top: 16px !important;
+}
+
+.entry-table .ant-table-pagination:has(.list-pagination-control) {
+  justify-content: center;
+  width: 100%;
 }
 
 .deck-storage-note {

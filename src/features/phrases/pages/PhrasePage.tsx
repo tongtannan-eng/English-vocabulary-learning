@@ -14,7 +14,7 @@ export function PhrasePage({
       items={phrases}
       onSave={onSave}
       title="词组"
-      description="所有词组记在同一张表里，不按天拆开。英文和中文均为必填。"
+      description="词组可按场景分类，不按天拆开。英文和中文均为必填。"
       englishLabel="英文词组"
       englishPlaceholder="例如：look forward to"
       addLabel="添加词组"

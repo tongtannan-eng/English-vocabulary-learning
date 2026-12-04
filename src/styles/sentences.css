@@ -75,3 +75,23 @@
 .entry-row-actions .ant-btn {
   padding-inline: 4px;
 }
+
+.entry-heading > div {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.entry-toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.entry-filters,
+.entry-category-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

@@ -7,11 +7,12 @@ import { EllipsisOutlined, RightOutlined } from '@ant-design/icons'
 import { App as AntApp, Alert, Button, Card, Empty, Tag, Typography } from 'antd'
 import { TopBar } from '../../../shared/components/TopBar.tsx'
 import {
-  DECK_PAGE_SIZE,
+  DECK_PAGE_SIZE_OPTIONS,
   defaultDeckListView,
   filterDeckList,
   formatMonth,
   loadDeckListView,
+  normalizeDeckPageSize,
   paginateDeckList,
   saveDeckListView,
   unfamiliarWordCount,
@@ -61,7 +62,10 @@ export function DeckList({
   const navigatingRef = useRef(false)
   const pageJumpRef = useRef(false)
   const filtered = useMemo(() => filterDeckList(decks, view), [decks, view])
-  const { page, groups } = paginateDeckList(filtered, view.page)
+  const pageSize = view.pageSize
+  const { page, pageCount, groups } = paginateDeckList(filtered, view.page, pageSize)
+  const showPagination =
+    pageCount > 1 || filtered.length > DECK_PAGE_SIZE_OPTIONS[0]
   const hasFilters = Boolean(view.query || view.startDate || view.endDate || view.status !== 'all')
 
   useEffect(() => {
@@ -150,9 +154,15 @@ export function DeckList({
     })
   }
 
-  function changePage(next: number) {
-    pageJumpRef.current = true
-    updateView({ page: next, expandedDeckIds: [] })
+  function changePage(next: number, nextPageSize: number) {
+    const normalizedSize = normalizeDeckPageSize(nextPageSize)
+    const sizeChanged = normalizedSize !== pageSize
+    if (sizeChanged || next !== page) pageJumpRef.current = true
+    updateView({
+      page: sizeChanged ? 1 : next,
+      pageSize: normalizedSize,
+      expandedDeckIds: [],
+    })
   }
 
   function confirmDelete() {
@@ -164,7 +174,7 @@ export function DeckList({
       return
     }
     updateView({
-      page: Math.min(page, Math.max(1, Math.ceil((filtered.length - 1) / DECK_PAGE_SIZE))),
+      page: Math.min(page, Math.max(1, Math.ceil((filtered.length - 1) / pageSize))),
       expandedDeckIds: view.expandedDeckIds.filter((id) => id !== pending.id),
     })
     setError('')
@@ -278,7 +288,7 @@ export function DeckList({
                 {hasFilters
                   ? `共 ${decks.length} 组，找到 ${filtered.length} 组`
                   : `共 ${decks.length} 组单词卡`}{' '}
-                · 每页 {DECK_PAGE_SIZE} 组 · 日期倒序
+                · 每页 {pageSize} 组 · {view.dateOrder === 'desc' ? '日期倒序' : '日期正序'}
               </Typography.Text>
             </div>
             {filtered.length === 0 ? (
@@ -462,11 +472,11 @@ export function DeckList({
                   )
                 })}
                 <div className="deck-pagination">
-                  {filtered.length > DECK_PAGE_SIZE ? (
+                  {showPagination ? (
                     <Suspense fallback={<span role="status">正在加载分页…</span>}>
                       <DeckPagination
                         page={page}
-                        pageSize={DECK_PAGE_SIZE}
+                        pageSize={pageSize}
                         total={filtered.length}
                         onChange={changePage}
                       />

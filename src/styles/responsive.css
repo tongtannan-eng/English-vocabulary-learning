@@ -192,6 +192,37 @@
   .deck-pagination {
     justify-content: center;
   }
+
+  .list-pagination-control.ant-pagination {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .list-pagination-control .ant-pagination-total-text {
+    flex: 0 0 100%;
+    text-align: center;
+  }
+
+  .list-pagination-control .ant-pagination-options {
+    flex: 0 0 100%;
+    display: flex;
+    justify-content: center;
+    margin-inline-start: 0 !important;
+  }
+
+  .list-pagination-control.ant-pagination:not(.ant-pagination-simple) {
+    column-gap: 4px;
+  }
+
+  .list-pagination-control.ant-pagination-simple .ant-pagination-prev,
+  .list-pagination-control.ant-pagination-simple .ant-pagination-next,
+  .list-pagination-control.ant-pagination-simple .ant-pagination-simple-pager {
+    margin-inline-end: 0;
+  }
+
+  .entry-table .ant-table-pagination:has(.list-pagination-control) {
+    justify-content: center;
+  }
   .collapsible-heading {
     gap: 10px;
     padding: 12px;

@@ -11,6 +11,7 @@ const sentence: Sentence = {
   id: 's1',
   english: 'I like apples.',
   chinese: '我喜欢苹果。',
+  category: '购物',
   createdAt: 2,
   updatedAt: 2,
 }
@@ -82,6 +83,9 @@ describe('sentence backup', () => {
     saveStudyState({ decks: [], records: [], sessions: {}, sentences: [sentence] })
     const file = createBackup()
     expect(file.sentences).toEqual([sentence])
+    expect(
+      parseDeckFile(JSON.stringify({ ...file, sentences: [{ ...sentence, category: 12 }] })),
+    ).toHaveProperty('error')
     saveStudyState({ decks: [], records: [], sessions: {}, sentences: [] })
     const parsed = parseDeckFile(JSON.stringify(file))
     if ('error' in parsed) throw new Error(parsed.error)
